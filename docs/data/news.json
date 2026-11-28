@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T10:37:17Z",
+ "generated_at": "2026-11-28T18:28:59Z",
  "count": 500,
  "items": [
   {
@@ -15,6 +15,42 @@
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "8b7c756f47eee16ee7b5ce2f9c24c7bd8ebd0dde",
+   "title": "GTA 6’s Criminal Profile Isn’t a Morality Spectrum – It’s an RPG Class System",
+   "url": "https://www.ign.com/articles/gta-6s-criminal-profile-isnt-a-morality-spectrum-its-an-rpg-class-system",
+   "source_id": "bing_rp",
+   "source_name": "IGN",
+   "domain": "ign.com",
+   "published": "2026-11-28T05:30:00Z",
+   "fetched": "2026-11-28T18:28:59Z",
+   "excerpt": "Doing violent crimes changes your criminal profile in GTA 6, but this isn't a punishment for being \"evil\" - it's a new take on the RPG class system.",
+   "tag": "CREDIVEL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "0785e2e88c07bedf8cdb8d7646c3b4df6307dc59",
+   "title": "GTA 6 Online Will Never Be as Good as GTA 5 Online & That’s Okay",
+   "url": "https://comicbook.com/gaming/feature/gta-6-online-will-never-be-as-good-as-gta-5-online-thats-okay",
+   "source_id": "bing_online",
+   "source_name": "ComicBook.com",
+   "domain": "comicbook.com",
+   "published": "2026-11-28T05:00:00Z",
+   "fetched": "2026-11-28T18:28:59Z",
+   "excerpt": "Grand Theft Auto 6's online has high expectations, but it may never truly top Grand Theft Auto 5's online chaos.",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -190,6 +226,25 @@
    "priority": null
   },
   {
+   "id": "ce4c989ea189e986a0d3089d408e5649533662d2",
+   "title": "'The unofficial port now has features the official game doesn't': video shows fudged GTA 6 multiplayer in action at 30fps with working voice chat",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOODFZUS1qdUNBeHFOV1pzN1BucHBBa1E1TWs4c2x6RFBOVzBUSFE3ekdxNkFVY2pWS1Q3TG9CVXluaWZHWGM1X1ZuempLcy00akU5eFNxQ3ZXWVVpTFIyMWlVbUdiNzlHZUxQbGVKYlVoYWRoLUxiMGE0dWtYNmxqQm9oV1E2eW16V2VzR05nMjh4LWtEVnE0U3Z0S2ZlV0J5VzktQi1EYmQ2dmlfZ2wyRUNyLVM1SGZ4ZmEyM2N4MlRTY3R4clJDWGV3a0JDck5udU1wdGd4cGNBUE8tRENUS1V2VFNfdFdHOWs2X0tyampqbE85Qm9jRGJR",
+   "source_id": "gnews_online",
+   "source_name": "TechRadar",
+   "domain": "techradar.com",
+   "published": "2026-11-27T13:11:26Z",
+   "fetched": "2026-11-28T18:28:59Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 60,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
    "id": "2336fa3f6633a510952bd1911131d99ed220520b",
    "title": "All GTA 6 Cheats—Best Grand Theft Auto 6 Cheat Codes",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaXRUaEVOazBDZ2J0ZlJqZkt4ZmtaelE2ZE43RlFmX1ZwYlVoNDNEejB3SUpoR2QyNjNwUEZKWk5JMzB2ZVk4LWR0X3V3dGNSUUtsbTRqV2VfVVBTd1czWWIzX3F3UmFOX0xNa1lQY0J6Z1lYYXlQMlE1dlBIVE5QUVl3SzdCNkU",
@@ -279,6 +334,23 @@
     "online"
    ],
    "score": 30,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "86556f5e8346af32b67a19726da5da5ad435a43d",
+   "title": "'GTA 6' Online release update: What we know about when it comes out.",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzB4dmRBVlpRMUpYZnJRX3lnZkdTczgxS2s4cW1FVGhtbExIREl6RFNYaHphY1BZNzUtWDg5RlhDVmd6cUtFdmlGVzBwQVZXeW04Y05QMFJpNGdLNjNjdkwxSWxEeV9PRjdGMnhRV093aW9pS1NBRFpIbGd3WlJjTzZR",
+   "source_id": "gnews_online",
+   "source_name": "Mashable",
+   "domain": "mashable.com",
+   "published": "2026-11-27T08:00:00Z",
+   "fetched": "2026-11-28T18:28:59Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -484,23 +556,6 @@
    "source_name": "Mashable",
    "domain": "mashable.com",
    "published": "2026-11-25T13:03:44Z",
-   "fetched": "2026-11-25T16:10:24Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "22a5092a3f163981fb450e552dff665d4df58ae6",
-   "title": "GTA 6 PC in March 2027? 1 Leak, 0 Rockstar Confirmations",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFZtR205RU4xam5uTFJ6czkxSVVCZHdISFhVMkF2Vzl0emVENG1rY0hYSlZEbE1NOFFaal9yZGJWVHlHUEFhVHVEOE1WdEkwc2ttaHE1Zi1TcjFucV9EYVVzbnBGOERoZ2luRi1pSWhkWXplb2ktVnk3QmFNV1YwbFR3Z3d5TFk0aWtldGl3Ny1pQlU",
-   "source_id": "gnews_online",
-   "source_name": "shattered.io",
-   "domain": "shattered.io",
-   "published": "2026-11-25T11:31:28Z",
    "fetched": "2026-11-25T16:10:24Z",
    "excerpt": "",
    "tag": "RUMOR",
@@ -810,6 +865,23 @@
    "fetched": "2026-11-27T19:41:48Z",
    "excerpt": "",
    "tag": "CREDIVEL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "22a5092a3f163981fb450e552dff665d4df58ae6",
+   "title": "GTA 6 PC in March 2027? 1 Leak, 0 Rockstar Confirmations",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFZtR205RU4xam5uTFJ6czkxSVVCZHdISFhVMkF2Vzl0emVENG1rY0hYSlZEbE1NOFFaal9yZGJWVHlHUEFhVHVEOE1WdEkwc2ttaHE1Zi1TcjFucV9EYVVzbnBGOERoZ2luRi1pSWhkWXplb2ktVnk3QmFNV1YwbFR3Z3d5TFk0aWtldGl3Ny1pQlU",
+   "source_id": "gnews_online",
+   "source_name": "shattered.io",
+   "domain": "shattered.io",
+   "published": "2026-11-24T15:17:09Z",
+   "fetched": "2026-11-28T18:28:59Z",
+   "excerpt": "",
+   "tag": "RUMOR",
    "topics": [],
    "score": 0,
    "lang": "en",
@@ -1989,25 +2061,6 @@
    "priority": null
   },
   {
-   "id": "1457ce5da25766e2ee80de5c77bf4b8e3bbe58d6",
-   "title": "When Is GTA 6 Coming to PC? Online Release Date Explained",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14OEtkT2NaVExKUEdXS0xUNHZwMFkzdGdPdzJuUDhTV3pYaEZSWm5Gdk9SVllPb1ZjcWE2SHd0RW82YUNyNWVuemJXTVlBa3BFMmZCTkM2VjdRdzRQZEl1NnplQ0dNemRBNEZIU0ZB",
-   "source_id": "gnews_online",
-   "source_name": "VICE",
-   "domain": "vice.com",
-   "published": "2026-11-20T14:21:12Z",
-   "fetched": "2026-11-20T15:28:03Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "data"
-   ],
-   "score": 10,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "e93e26ff1f0ba3516bd3d5ee30ab3886a813b163",
    "title": "Is GTA 6 on Nintendo Switch?",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WRWJ6czJ1Ty1DMmE4dlYwUFBtTFBlZ0hOcWkwVDI5cXM3LUM0aTNSQUtzLWpRXzZsNmFCb1d2Tjd2Q1liMjN0UTVwcEhaSHFjOW82V2ZhQndtLXhxRjFzNDV2YmZ1YzlZQ0R3bzIzdEYyNFQwdlE",
@@ -2056,6 +2109,25 @@
     "online"
    ],
    "score": 60,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "1457ce5da25766e2ee80de5c77bf4b8e3bbe58d6",
+   "title": "When Is GTA 6 Coming to PC? Online Release Date Explained",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14OEtkT2NaVExKUEdXS0xUNHZwMFkzdGdPdzJuUDhTV3pYaEZSWm5Gdk9SVllPb1ZjcWE2SHd0RW82YUNyNWVuemJXTVlBa3BFMmZCTkM2VjdRdzRQZEl1NnplQ0dNemRBNEZIU0ZB",
+   "source_id": "gnews_online",
+   "source_name": "VICE",
+   "domain": "vice.com",
+   "published": "2026-11-20T08:00:00Z",
+   "fetched": "2026-11-28T18:28:59Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "data"
+   ],
+   "score": 10,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -3317,25 +3389,6 @@
    "priority": 4
   },
   {
-   "id": "fc256712a2f4922574eeaf7a13da79a60c1572a1",
-   "title": "When does GTA 6 come out? Release date, price and platforms",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZmsydVdmR2VMaGFobzd2THBfNWg2RkZJYW42YTI1Y2NxVm9ZZHBZcEdvdzdHS2s2VHFLeGJsaWczNjZKS1RSOTJyMEFCTENXdWY2Si1pWFdOcG1mQzNwM1VMMHRCMXljMUJOZTlEUU1zTVlfdW52eTB6UkZoUWR0UVJlV0ZCbGRCbHdMaDVOLVlGTjFzUkFOeGtYZE5xaHIxMUFxNmJfSGtVS0dBY3ZaSVVjeGxBWWdIa1htY25Ka1JERTA5MjdYNEVmTQ",
-   "source_id": "gnews_online",
-   "source_name": "The Detroit News",
-   "domain": "detroitnews.com",
-   "published": "2026-11-18T15:51:00Z",
-   "fetched": "2026-11-18T18:55:22Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "data"
-   ],
-   "score": 10,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "f1daf798435d7318992f938904aebb8a22d272ed",
    "title": "GTA 6 Review: Rockstar's Vice City Is a Masterpiece I Never Want to Leave",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNUkzaUtqTzc0cmdVaTl5dlBiTlJLajJyV3lhWVNkOVZsR1dVcjRMbC0zV2FjMXRHbmMyZWRqQTJEN0hTLTZpeUc4UUQ0UU5ObGs3UWNLLVUyaTJDcHY0RmkxSklqSzkzR2VKMEQxQTFOSE1fcTJuQi1fQ0JVc0FJMGZibDkxRDJGVTRSVlZUNy0xZlpqelNSUDd6NW1rc1JnYmdua0J0cUc",
@@ -3614,6 +3667,25 @@
    "topics": [],
    "score": 0,
    "lang": "pt",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "fc256712a2f4922574eeaf7a13da79a60c1572a1",
+   "title": "When does GTA 6 come out? Release date, price and platforms",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZmsydVdmR2VMaGFobzd2THBfNWg2RkZJYW42YTI1Y2NxVm9ZZHBZcEdvdzdHS2s2VHFLeGJsaWczNjZKS1RSOTJyMEFCTENXdWY2Si1pWFdOcG1mQzNwM1VMMHRCMXljMUJOZTlEUU1zTVlfdW52eTB6UkZoUWR0UVJlV0ZCbGRCbHdMaDVOLVlGTjFzUkFOeGtYZE5xaHIxMUFxNmJfSGtVS0dBY3ZaSVVjeGxBWWdIa1htY25Ka1JERTA5MjdYNEVmTQ",
+   "source_id": "gnews_online",
+   "source_name": "The Detroit News",
+   "domain": "detroitnews.com",
+   "published": "2026-11-18T08:00:00Z",
+   "fetched": "2026-11-28T18:28:59Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "data"
+   ],
+   "score": 10,
+   "lang": "en",
    "also_on": [],
    "priority": null
   },
@@ -8316,82 +8388,6 @@
    "score": 10,
    "lang": "en",
    "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "ef116cbaf601aa6060eb817a8835056067d63fa5",
-   "title": "Lack of \"Traditional Rockstar\" Gameplay Trailer",
-   "url": "https://www.reddit.com/r/GTA6/comments/1xsv1kq/lack_of_traditional_rockstar_gameplay_trailer",
-   "source_id": "reddit_gta6",
-   "source_name": "r/GTA6",
-   "domain": "reddit.com",
-   "published": "2026-11-10T18:44:38Z",
-   "fetched": "2026-11-10T20:26:44Z",
-   "excerpt": "Is anyone else surprised by the lack of a traditional Rockstar gameplay trailer? Usually by now, we've had the gameplay trailer with a voice-over, explaining the new gameplay mechanics or setting the scene. I think RDR2 had one or two. I know GTA: V had a couple for online and…",
-   "tag": "RUMOR",
-   "topics": [
-    "trailer"
-   ],
-   "score": 20,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "101a218c30d71fd2f67c1c2858f18f0540dd6b6a",
-   "title": "Rockstar moved preload 2 days earlier to leave Thursday open",
-   "url": "https://www.reddit.com/r/GTA6/comments/1xsu7fi/rockstar_moved_preload_2_days_earlier_to_leave",
-   "source_id": "reddit_gta6",
-   "source_name": "r/GTA6",
-   "domain": "reddit.com",
-   "published": "2026-11-10T18:13:58Z",
-   "fetched": "2026-11-10T20:26:44Z",
-   "excerpt": "Preload was originally supposed to be on Thursday, but was then moved 2 days earlier (Tuesday) and had a preload trailer released with it. Could they be freeing up Thursday for something to be announced? Personally I’m fine with what we have but I find it interesting, I’d…",
-   "tag": "RUMOR",
-   "topics": [
-    "trailer"
-   ],
-   "score": 10,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "609db96beae6ae6639d768543c4a26005f3b6e8e",
-   "title": "GTA 6 datamine finds multiplayer code in the release build, hinting online mode may follow launch quickly",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOV21hRzdGUnNjaURpWDhHY0UxdDJtMXVGUWlqUEdfa0VOb2Fubi1UdkFBR0IwVi1pWDRzZUhKY1JIRUpyX3dDVUJqd3BmMlpyQkttckpuZ3VyQ3JWcFM2c1gwS2VwcGJYd2hZTG1QNlJxOEd2b0VoUnNNSmZoZVdIMkl6MXpDaUxUR2dodTdLd0Z3cGpreXJSQTM4OVdfTVhJTExaZWt1UFllV3Z2dUhyU05OdTM5UjN3VEtSaGFXemRqUQ",
-   "source_id": "gnews_online",
-   "source_name": "eGamers.io",
-   "domain": "egamers.io",
-   "published": "2026-11-10T16:21:41Z",
-   "fetched": "2026-11-10T20:26:44Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 30,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "d04285ae317d70c55dee7e40b78cd682c5598a03",
-   "title": "‘GTA 6’ officially launches next week and is available for pre-load now: Everything you need to know about the highly anticipated Rockstar game",
-   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNTUZkelpneXlKdXlMd3ZOSjdZM1pTVFZiOEEycWRyQnh4WnBvQ1RTY295aWpxeTM1ZC00NXVsQ0dvTl9KWVV4NVlMWEZIcGtfdXJENVppLVlSMXhudE03b2hQcXlkcUhnUExSb0dOb1laQWdiU1REUUN5TXRwYVdFY0o4bnoyTWFGb0tQNklwRDFJdGJ5MlFqWVE2WlJjTTdtbmZLVEhTemxFRU55QnUzeGV0d0xaWDRlcTRUaFhlSG9qLW1HS1FCck15REphSUNRY0xTa2l1RFNaWVNCS3hkUDlsSThEWm9RZExWX3ZkYTUwUEgzaFdPYlliY0NnUU9RT0s3cHRsQWU1RW54bjdNem9ZTm56UkNtWnJET3h4TG1feWFFckIxaW83V1poRzdZ",
-   "source_id": "gnews_online",
-   "source_name": "Yahoo Tech",
-   "domain": "tech.yahoo.com",
-   "published": "2026-11-10T16:15:35Z",
-   "fetched": "2026-11-11T07:17:48Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [
-    "independent.co.uk"
-   ],
    "priority": null
   },
   {
