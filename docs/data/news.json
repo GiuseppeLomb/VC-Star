@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T18:28:59Z",
+ "generated_at": "2026-11-28T23:55:46Z",
  "count": 500,
  "items": [
   {
@@ -494,6 +494,23 @@
    "priority": null
   },
   {
+   "id": "6435fa8e789f3fdf7dc4fe484b50e45906ed8666",
+   "title": "Grand Theft Auto 6 writer leaves social media following online harassment",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakFnbVNaS19jUUR3M1dDN3NTYmQyd0lhanctb3ItQi1aLTlrMVVPVkhsNDEzQXg5QXA4VkJxTEFQUldxZU1oZEItcEJFYS1ydUJJWjFHdFdJeXpjNWRMdzBqX2hHQm9sdWVFN01CWDFDQ2NGYlQ3SEsyTDFOSkxnREVZam84b0QwTFdNTm1yQ1hUdXFZdXRnNVBXYmR6cFI0Vm5UQURacWRwNVEwNnFIQW5JcGpPQQ",
+   "source_id": "gnews_online",
+   "source_name": "Video Games Chronicle",
+   "domain": "videogameschronicle.com",
+   "published": "2026-11-25T16:09:07Z",
+   "fetched": "2026-11-28T23:55:46Z",
+   "excerpt": "",
+   "tag": "CREDIVEL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
    "id": "b5b5f220841b48dbab5c8f0e435a296f8f79cd5a",
    "title": "GTA 6 no PC: projetos não oficiais já conseguem arrancar o jogo",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZbjNrR1VvSXNTVEtEc3JPeTdoUzBBLWVxMUxXVm5Ha2N6MjNXdVd2OWhZVGtPczg2ODZxMXpzTDdTbFlJU0oyeWlQWHQwR0YwSnFNbVdNTXZ2NTQtNWdXcVhQbkk3eHVXWVJna1FpWmo4Zw",
@@ -545,7 +562,9 @@
    "topics": [],
    "score": 0,
    "lang": "en",
-   "also_on": [],
+   "also_on": [
+    "pcmag.com"
+   ],
    "priority": null
   },
   {
@@ -1444,26 +1463,6 @@
    "priority": 4
   },
   {
-   "id": "0ac7f3774b088cbb0f61a97db41fcbfa38207d72",
-   "title": "‘GTA 6 Online’ Release Date: Will ‘Grand Theft Auto VI’ Have Multiplayer at Launch?",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uX0tQWUotbDEtQnhqeWRZVnIyakVyU1hzN2xVazhsTUN1OFhZQUJCYWhTQWptOTdSb3F5QlFXbGwxdU5VV2NQUDQ4TzdQRWtKSXc",
-   "source_id": "gnews_online",
-   "source_name": "IMDb",
-   "domain": "imdb.com",
-   "published": "2026-11-23T13:10:40Z",
-   "fetched": "2026-11-24T04:04:53Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "online",
-    "data"
-   ],
-   "score": 70,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "74125a7f79810ddb386f662e5cd02152cd6b4ae2",
    "title": "GTA 6 Online Could Be Bigger Than Fortnite, Bank Of America Stock Analyst Says",
    "url": "https://www.gamespot.com/articles/gta-6-online-could-be-bigger-than-fortnite-bank-of-america-stock-analyst-says",
@@ -1523,8 +1522,8 @@
    "source_id": "gnews_online",
    "source_name": "Mashable",
    "domain": "mashable.com",
-   "published": "2026-11-23T10:37:47Z",
-   "fetched": "2026-11-26T00:31:25Z",
+   "published": "2026-11-23T10:33:11Z",
+   "fetched": "2026-11-28T23:55:46Z",
    "excerpt": "",
    "tag": "RUMOR",
    "topics": [
@@ -1587,6 +1586,26 @@
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "c91921a0b415e20f1d9e1c51ecf545711ecd95e8",
+   "title": "‘GTA 6 Online’ Release Date: Will ‘Grand Theft Auto VI’ Have Multiplayer at Launch?",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE54aEZsaEhjVy1ZM2E0S2QyeGVkSlFWejZCX2ptSEhUZ3hWZlpCbldVNUp1OUx0cVZpSHlJSWdnMldnWGk1aEVPSFlJUDJSZw",
+   "source_id": "gnews_online",
+   "source_name": "IMDb",
+   "domain": "imdb.com",
+   "published": "2026-11-23T03:35:09Z",
+   "fetched": "2026-11-28T23:55:46Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online",
+    "data"
+   ],
+   "score": 70,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -8362,25 +8381,6 @@
    "published": "2026-11-10T20:47:33Z",
    "fetched": "2026-11-11T00:49:23Z",
    "excerpt": "Maybe he’s sick? I’m not sure but he looks Like he’s in his 50s in the new trailer",
-   "tag": "RUMOR",
-   "topics": [
-    "trailer"
-   ],
-   "score": 10,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "e7d9e97265dac4d414d6b2697e675f254f800703",
-   "title": "The music choices in the marketing is telling us something.",
-   "url": "https://www.reddit.com/r/GTA6/comments/1xsvjqz/the_music_choices_in_the_marketing_is_telling_us",
-   "source_id": "reddit_gta6",
-   "source_name": "r/GTA6",
-   "domain": "reddit.com",
-   "published": "2026-11-10T19:03:48Z",
-   "fetched": "2026-11-10T20:26:44Z",
-   "excerpt": "While I've never been a conspiracy theorist or one to read too much into things, after today's Pre-Load trailer featuring Blood In Your Eyes by Tove Lo, I really started to feel like Rockstar is telling us something with the music featured in the marketing. I do not feel like…",
    "tag": "RUMOR",
    "topics": [
     "trailer"
