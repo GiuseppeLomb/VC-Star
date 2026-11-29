@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T06:24:11Z",
+ "generated_at": "2026-11-29T15:46:58Z",
  "count": 500,
  "items": [
   {
@@ -19,6 +19,23 @@
     "data"
    ],
    "score": 60,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "350ac0ee6234ac357b6765aeac181369cd310195",
+   "title": "Jason Schreier says GTA 6 story and map expansions could arrive with online mode",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONEF2S2lIdEZleUU4S0g2RVU1YmloYlQ3Tnd3UVpUSEhDdmNHZTQtVmpzV21QZkFqS0FES2NJblhWc2wtVENEbERmcnQtekFES09NbG5LYnlWd3locG9pbVFFZFlmMXFZNEFIOWtVUUhNVEpoR1dHaE1LY051SEpSU1FUNDY",
+   "source_id": "gnews_online",
+   "source_name": "Mezha.net",
+   "domain": "mezha.net",
+   "published": "2026-11-29T03:11:08Z",
+   "fetched": "2026-11-29T15:46:58Z",
+   "excerpt": "",
+   "tag": "CREDIVEL",
+   "topics": [],
+   "score": 0,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -90,7 +107,9 @@
    "topics": [],
    "score": 0,
    "lang": "en",
-   "also_on": [],
+   "also_on": [
+    "tech.yahoo.com"
+   ],
    "priority": null
   },
   {
@@ -2050,23 +2069,6 @@
    "priority": null
   },
   {
-   "id": "7cd978246821a56531b16b51401898e638777d30",
-   "title": "Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPb2pVeGgtM1N3LXlGOGFWM1NJZThpVDV0eUtmMF9aZ0xDZ2dCZl96Q2liMmZSRXZtWjhDNmFqejdKTFBoOEFRb3FvUmIyRk5nbGd2TGdwYUo2ZnRtWHZNaHNNUlBtT2FRbk43SXNXUDlEOVFSMy0tdUp0eFE0SER5QzRtNmN1YXdEMmlyVV9mM3dpVHVyUC01RnI3aHFpTnE5UDVxamNndUcxUGMta3J6em5VeFFYbUdEa1BPU3NYMVZVNTJqbDRvT1N5WUpJRmFsU3Zab043OWlFNVZVTEFmS2xTNW9pdHZGaWxVeHlrVHlBbWlickE",
-   "source_id": "taketwo_press",
-   "source_name": "Business Wire",
-   "domain": "businesswire.com",
-   "published": "2026-11-20T19:20:00Z",
-   "fetched": "2026-11-21T03:18:10Z",
-   "excerpt": "",
-   "tag": "OFICIAL",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": 4
-  },
-  {
    "id": "04e10a9d84e06ee6c37da00612f37ee6754a07cd",
    "title": "Official PlayStation Podcast Episode 553: Peak Gaming",
    "url": "https://blog.playstation.com/2026/11/20/official-playstation-podcast-episode-553-peak-gaming",
@@ -2115,6 +2117,25 @@
     "rp"
    ],
    "score": 100,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "33e5674e19b5ed209924fd0b22abb8b45b64f969",
+   "title": "When the heck is GTA 6 going to release on PC?",
+   "url": "https://www.msn.com/en-us/news/other/when-the-heck-is-gta-6-going-to-release-on-pc/ar-AA26xv3N",
+   "source_id": "bing_fivem",
+   "source_name": "PC Gamer on MSN",
+   "domain": "msn.com",
+   "published": "2026-11-20T12:17:40Z",
+   "fetched": "2026-11-29T15:46:58Z",
+   "excerpt": "We're expecting to wait about a year, and for Rockstar to keep playing coy about the PC version.",
+   "tag": "RUMOR",
+   "topics": [
+    "pc"
+   ],
+   "score": 20,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -2171,6 +2192,23 @@
    "lang": "en",
    "also_on": [],
    "priority": null
+  },
+  {
+   "id": "7cd978246821a56531b16b51401898e638777d30",
+   "title": "Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPb2pVeGgtM1N3LXlGOGFWM1NJZThpVDV0eUtmMF9aZ0xDZ2dCZl96Q2liMmZSRXZtWjhDNmFqejdKTFBoOEFRb3FvUmIyRk5nbGd2TGdwYUo2ZnRtWHZNaHNNUlBtT2FRbk43SXNXUDlEOVFSMy0tdUp0eFE0SER5QzRtNmN1YXdEMmlyVV9mM3dpVHVyUC01RnI3aHFpTnE5UDVxamNndUcxUGMta3J6em5VeFFYbUdEa1BPU3NYMVZVNTJqbDRvT1N5WUpJRmFsU3Zab043OWlFNVZVTEFmS2xTNW9pdHZGaWxVeHlrVHlBbWlickE",
+   "source_id": "taketwo_press",
+   "source_name": "Business Wire",
+   "domain": "businesswire.com",
+   "published": "2026-11-20T08:00:00Z",
+   "fetched": "2026-11-29T15:46:58Z",
+   "excerpt": "",
+   "tag": "OFICIAL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": 4
   },
   {
    "id": "1457ce5da25766e2ee80de5c77bf4b8e3bbe58d6",
@@ -3744,6 +3782,23 @@
     "data"
    ],
    "score": 10,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "d96e9bae052f5a665c9d116abb68d613fc6603a7",
+   "title": "Grand Theft Auto 6 released after 13-year wait for gamers around the world",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vWmp6X0UtMGhZTTh0S3JfaGhBNVgzTHNVLXRGSks2VEY5cEZfcG1WTHZvd2ZBNUZBY0ZpUGxtUjU1YmV3bHNGVjhDVEQtZUR0eWJ3Yzln",
+   "source_id": "gnews_online",
+   "source_name": "BBC",
+   "domain": "bbc.com",
+   "published": "2026-11-18T08:00:00Z",
+   "fetched": "2026-11-29T15:46:58Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -8356,45 +8411,6 @@
    "priority": 4
   },
   {
-   "id": "4e62930fdc51e4d577bc055d2bd2b9f7bdd5b641",
-   "title": "Don't bother scanning the QR code in the Pre-Load trailer",
-   "url": "https://www.reddit.com/r/GTA6/comments/1xt31qd/dont_bother_scanning_the_qr_code_in_the_preload",
-   "source_id": "reddit_gta6",
-   "source_name": "r/GTA6",
-   "domain": "reddit.com",
-   "published": "2026-11-11T00:08:09Z",
-   "fetched": "2026-11-11T00:49:23Z",
-   "excerpt": "https://preview.redd.it/83xpsse2kv0i1.png?width=853&format=png&auto=webp&s=4ca95fec6964e20ca092e4d18e6431850340d97d Didn't saw anyone talking about it, so I went and scanned the QR code shown in those boxes. They direct you to the Rockstar page. Thought I was being a smartass…",
-   "tag": "RUMOR",
-   "topics": [
-    "trailer"
-   ],
-   "score": 10,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "f33ce3fa87c29de16ced232f7b1485280c43cab3",
-   "title": "Did rockstar add blurry filter in GTA6?",
-   "url": "https://www.reddit.com/r/GTA6/comments/1xt1lta/did_rockstar_add_blurry_filter_in_gta6",
-   "source_id": "reddit_gta6",
-   "source_name": "r/GTA6",
-   "domain": "reddit.com",
-   "published": "2026-11-10T23:06:16Z",
-   "fetched": "2026-11-11T00:49:23Z",
-   "excerpt": "Did they do it just for trailer or actually did it in game to make that blurry look of rdr2 we have on console (rdr2 is sharp on pc but not console) Did they do it bcz they ps5 cant handle the crispyness or just cinematic affect for trailer.",
-   "tag": "RUMOR",
-   "topics": [
-    "pc",
-    "trailer"
-   ],
-   "score": 30,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "f76765191c980cd47ddc134a3cc168f98de257f2",
    "title": "Grand Theft Auto VI Comes to XBOX One and XBOX Series X|S Through XBOX Cloud Gaming on November 19",
    "url": "https://news.xbox.com/en-us/2026/11/10/grand-theft-auto-6-comes-to-xbox-cloud-gaming-november-19",
@@ -8932,25 +8948,6 @@
    "lang": "en",
    "also_on": [],
    "priority": 5
-  },
-  {
-   "id": "083b9539aa8c6b35ef0389cf6931089fc6599f8b",
-   "title": "Community Spotlight: August 2026",
-   "url": "https://forum.cfx.re/t/community-spotlight-august-2026/5423980",
-   "source_id": "cfx_announcements",
-   "source_name": "Community Spotlight: August 2026",
-   "domain": "forum.cfx.re",
-   "published": "2026-08-31T13:58:00Z",
-   "fetched": "2026-11-03T19:40:10Z",
-   "excerpt": "Welcome to the August edition of the Community Spotlight, where we highlight exciting community-created FiveM/RedM work, including servers, scripts, resources, streams, and more. If you’re interested in having your creations featured in upcoming Community Spotlights, make sure…",
-   "tag": "OFICIAL",
-   "topics": [
-    "rp"
-   ],
-   "score": 60,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
   }
  ]
 }
