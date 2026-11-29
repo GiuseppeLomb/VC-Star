@@ -1,7 +1,24 @@
 {
- "generated_at": "2026-11-29T15:46:58Z",
+ "generated_at": "2026-11-29T22:17:39Z",
  "count": 500,
  "items": [
+  {
+   "id": "43d52d0509c819388efe8e27974e13075e20ea1f",
+   "title": "Rockstar plans 'sideways expansion' for GTA 6 to deliver 'more stuff faster'",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSW1QY0RZNmJ6QUI1bmJaaHkxbTFVb1RRTlRBQWRMVDZBM254QzJDNnM4aDRHeENzY2FZMV9tUTFUN282MlBnVHhlbnFKYzhqVXFkTGw2dmFkZ1BIWFlhQTlUYWliOTBkbmFVb3pDMnd6dTJ6Y2I5Zk5GenRjWVQ4VFMtSzdMZW45SG1jOTNucGxwSmpkS2tQUTYxUmowWHZHeFQ5SlVpcWR5d2FnRFBJWENtSXJpanF5SEYyLV9R",
+   "source_id": "gnews_online",
+   "source_name": "TweakTown",
+   "domain": "tweaktown.com",
+   "published": "2026-11-29T14:29:13Z",
+   "fetched": "2026-11-29T22:17:39Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "9f4c4b3778039d8fe7cf5451c71e693889b3624e",
    "title": "GTA 6 PC Release Date And GTA 6 Online: What We Know So Far",
@@ -74,6 +91,27 @@
    "score": 60,
    "lang": "pt",
    "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "d8cc0b6ad57496807fea44562fc385451188bcae",
+   "title": "GTA 6 Online Has Gamers Ready For A Fresh Start",
+   "url": "https://opencritic.com/news/40544/gta-6-online-has-gamers-ready-for-a-fresh-start",
+   "source_id": "bing_online",
+   "source_name": "opencritic",
+   "domain": "opencritic.com",
+   "published": "2026-11-28T16:00:00Z",
+   "fetched": "2026-11-29T22:17:39Z",
+   "excerpt": "It's hard to know exactly what Rockstar's plans are for GTA Online moving forward, given that the focus has quite rightly been on getting GTA 6's single-player out into the world. That said, it's ...",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [
+    "screenrant.com"
+   ],
    "priority": null
   },
   {
@@ -444,6 +482,25 @@
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "0ff84b86ae7b4c5b69e9a1e0c15ffd6067da990d",
+   "title": "GTA 6 Fan Ports Climb to 20 FPS on PC, Still Rough Around the Edges",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEJzVy1lR29zMmNYb3pxT28xWHYzWG5LTm9ySHZuRGZfdXVPR0FrUmxFcVVoODZad2pSdGczc3lyOE55QjBfc3JLMW81Q0VlOEttOHMyT1ZJZHBUcTVmaFczc1FTWG5nQ05TeGRsSlhnVjZhN1dFbnZvclh1aXdmS3hpMFhIc2NIejRQVEE0MS12NmNfNFJKenV4Z0JpNUJPVFpj0gGoAUFVX3lxTFBDQVM2NkRFblJ1TGZqNkE5RTE1eHF3Z3J4cDJzYW51MnVJb0UzNUtsZXJQdTczTUJ5VjZ0WldaRFFaWExLRUgwYkZvUlJ6aUYzckR5ZGNZYWlPUF9ncl9jWkhOUGZseWxXVzRuVzE5aGxlNThWV3gtWjN5dVFueHhMVHFLU1FGb09BTE1PaHlMNXIxVW9tYkFiNlM2WlhqSkRIQTZJeWk5dQ",
+   "source_id": "gnews_online",
+   "source_name": "TechPowerUp",
+   "domain": "techpowerup.com",
+   "published": "2026-11-26T23:37:11Z",
+   "fetched": "2026-11-29T22:17:39Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "pc"
+   ],
+   "score": 20,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -2880,6 +2937,23 @@
    "domain": "businesswire.com",
    "published": "2026-11-19T08:00:00Z",
    "fetched": "2026-11-27T19:41:48Z",
+   "excerpt": "",
+   "tag": "OFICIAL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": 4
+  },
+  {
+   "id": "062d0394d09b1c8dbcc121df8ff84e36baedfb2f",
+   "title": "Muting licensed music in Grand Theft Auto VI",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM3YxZU5rZFJSdHVSd2JkRWgyemM1VGNwamJEUFItbFUyVmhGS0QxUHhEOVNiV0ZiM0hxSTRndXhGMTV3NFVPTEFmRUhueGtIT1VpSVVNTzZKZkMxVEdMTk5VbGtpYzg3MXB5WTFoQmotelBxel95aWxqLUtaTlZQbUVmZEh3R21MWkZOeVk0MmdmM0plTmZjdEJZMWloU2ZBQnJIY2p2dkxLVEhCb0R3",
+   "source_id": "rockstar_gnews",
+   "source_name": "Rockstar Games",
+   "domain": "support.rockstargames.com",
+   "published": "2026-11-19T08:00:00Z",
+   "fetched": "2026-11-29T22:17:39Z",
    "excerpt": "",
    "tag": "OFICIAL",
    "topics": [],
@@ -8315,80 +8389,6 @@
     "trailer"
    ],
    "score": 10,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "670b920937b02d467a2ecda665c3a957c4597220",
-   "title": "Launch Trailer on a 1982 Vectrex",
-   "url": "https://www.reddit.com/r/GTA6/comments/1xt7q39/launch_trailer_on_a_1982_vectrex",
-   "source_id": "reddit_gta6",
-   "source_name": "r/GTA6",
-   "domain": "reddit.com",
-   "published": "2026-11-11T03:51:43Z",
-   "fetched": "2026-11-11T07:17:48Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "trailer"
-   ],
-   "score": 10,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "9dc14e1bb82a444c320ffda813c1f52295441d0e",
-   "title": "Haptic Trailer",
-   "url": "https://www.reddit.com/r/GTA6/comments/1xt7pva/haptic_trailer",
-   "source_id": "reddit_gta6",
-   "source_name": "r/GTA6",
-   "domain": "reddit.com",
-   "published": "2026-11-11T03:51:20Z",
-   "fetched": "2026-11-11T07:17:48Z",
-   "excerpt": "Man imagine if they teamed up with Apple to come up with a haptic trailer for the game it would’ve been so fucking cool god. Like the one Apple had for the F1 movie. Just a random thought I figured I’d post on here lol.",
-   "tag": "RUMOR",
-   "topics": [
-    "trailer"
-   ],
-   "score": 10,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "039a220fba06524c548cbea8063a746c42947f0e",
-   "title": "Rockstar brings Vice City to life with GTA 6: The Festival in Miami",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYkptWC1TYk43bnJuaUdnUjlXUFRsMkdJOWhRTU1ZSTJFSGJ3SkNWQTVJU0wyVy1wN0FHczdOUGc1V09TUHBFQkh0ZU1TV1lNTWxDUDd2TVViMmpEa3FjcEotWFdyT1ZyQUt6ZVJRSWdHLTdrX0UtaGRjZEUza3NEc3RMQm1mSHVJaUpyelFYaHZIQVd2am5lbFJUcks3aXFwczY4YzhPLU9UXzd0cHpUYmNEMTlfQQ",
-   "source_id": "gnews_rp",
-   "source_name": "TweakTown",
-   "domain": "tweaktown.com",
-   "published": "2026-11-11T03:15:14Z",
-   "fetched": "2026-11-11T22:12:51Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "15c4eea8df15520de10ded4357e40b8148a94f8f",
-   "title": "My interest in GTA V Online has suddenly just completely dropped.",
-   "url": "https://www.reddit.com/r/gtaonline/comments/1xt5eci/my_interest_in_gta_v_online_has_suddenly_just",
-   "source_id": "reddit_rp",
-   "source_name": "Reddit RP (r/FiveM, r/RPClipsGTA, r/gtaonline, r/GTAV)",
-   "domain": "reddit.com",
-   "published": "2026-11-11T01:57:29Z",
-   "fetched": "2026-11-11T07:17:48Z",
-   "excerpt": "I said I wasn't gonna do the last ride until GTA VI Online dropped because that's when I'd truly stop playing GTA V.... But at this point... I don't think I'm ever coming back for a long time! It might be time to do the last ride next week! It's been an incredible run though!…",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 30,
    "lang": "en",
    "also_on": [],
    "priority": null
