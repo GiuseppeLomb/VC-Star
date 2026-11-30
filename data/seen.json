@@ -6866,6 +6866,37 @@
    "first_seen": "2026-11-30T03:33:27Z",
    "p": null,
    "pending": false
+  },
+  "1528f7f666993391868f3eca8bb74bf239b78f39": {
+   "t": "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)",
+   "first_seen": "2026-11-30T14:24:55Z",
+   "p": 4,
+   "pending": false,
+   "notified": "2026-11-30T14:24:55Z"
+  },
+  "ee7f29b76947a57ff2d2f7cc5b52c0ef994f030b": {
+   "t": "GTA 6 has surpassed 53 million units sold in one week, already close to becoming an all-time Top 10 best-selling game",
+   "first_seen": "2026-11-30T14:24:55Z",
+   "p": null,
+   "pending": false
+  },
+  "bbb7dd29b622a62f4d90ca43d7ad0384fa2af994": {
+   "t": "Someone already made a multiplayer mod for an unofficial GTA 6 PC port, and it seems to run surprisingly smoothly",
+   "first_seen": "2026-11-30T14:24:55Z",
+   "p": null,
+   "pending": false
+  },
+  "4c36c0a8efab22e6b77e9c0ea1acedcf19388f15": {
+   "t": "Claiming GTA+ benefits in Grand Theft Auto VI",
+   "first_seen": "2026-11-30T14:24:55Z",
+   "p": 4,
+   "pending": false
+  },
+  "681722504a413fbe9c7e9b5bc87b7150f83253dc": {
+   "t": "GTA 6 Online might be closer than we thought",
+   "first_seen": "2026-11-30T14:24:55Z",
+   "p": null,
+   "pending": false
   }
  },
  "initialized_at": "2026-11-03T19:40:10Z"
