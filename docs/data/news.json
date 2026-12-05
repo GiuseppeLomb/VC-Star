@@ -1,7 +1,26 @@
 {
- "generated_at": "2026-12-04T19:02:18Z",
+ "generated_at": "2026-12-05T01:45:39Z",
  "count": 500,
  "items": [
+  {
+   "id": "8fc381419da310b87526ccc1b326c396cf65101b",
+   "title": "GTA 6 Online: price, separate game and multiplayer. Here’s what we know today.",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTGVSQ09CNUNLUDRKMnZFcnBYeVJ5bnB6cXVHcUxRYXFFelVLWXFyelVzTEJjbHVzekVycmZ4YVdjSmJEUW04ZlN5Q3hNVmhOUkJZSWVkQWZ3QzJTZVplZlJZb3h3Rlp6VzR4ajR5MFdsMmZ2Z25YVjllcktsXzFxSS1wTndWcDJSdS1LQmlnSDhrZFdzWDExbTMzdjJZNzlieDRPMFROQ2J5aFFvSUZBd0xOb0VYQQ",
+   "source_id": "gnews_online",
+   "source_name": "www.kotaworld.it",
+   "domain": "kotaworld.it",
+   "published": "2026-12-04T17:46:27Z",
+   "fetched": "2026-12-05T01:45:39Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 60,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "a0e877b34d45617a3a02f5e65d517f2a0dd44bae",
    "title": "How long will it take for GTA 6 online to come out?",
@@ -94,6 +113,25 @@
     "data"
    ],
    "score": 40,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "6e52ba7420f941bcb7816b9610e74320eed03061",
+   "title": "When GTA 6 Online Will Release & What to Expect From Multiplayer",
+   "url": "https://comicbook.com/gaming/feature/when-gta-6-online-will-release-what-to-expect-from-multiplayer",
+   "source_id": "bing_online",
+   "source_name": "ComicBook.com",
+   "domain": "comicbook.com",
+   "published": "2026-12-04T08:28:00Z",
+   "fetched": "2026-12-05T01:45:39Z",
+   "excerpt": "GTA 6 Online has enormous expectations to live up to, but Rockstar's next multiplayer experience could take us somewhere entirely new.",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 60,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -381,7 +419,8 @@
    "score": 70,
    "lang": "en",
    "also_on": [
-    "gamerant.com"
+    "gamerant.com",
+    "imdb.com"
    ],
    "priority": null
   },
@@ -582,7 +621,9 @@
    ],
    "score": 30,
    "lang": "en",
-   "also_on": [],
+   "also_on": [
+    "sportskeeda.com"
+   ],
    "priority": null
   },
   {
@@ -8416,40 +8457,6 @@
    "published": "2026-11-13T00:52:12Z",
    "fetched": "2026-11-13T06:24:53Z",
    "excerpt": "Hi, i have never played gta 5, but since gta 6 was announced i've been trying to play all the main gta games before gta 6 releases. (Wont play gta 6 itself cause i'm too broke for a modern console) After a while, i've tracked down gta 1,2,3, vice city, san andreas and gta 4 and…",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "99e7174872a8c5bc32b4d7527d7934f505f77be0",
-   "title": "GTA 6 live: Full map leaked online ahead of release",
-   "url": "https://www.msn.com/en-au/gaming/gaming-platforms/gta-6-live-full-map-leaked-online-ahead-of-release/ar-AA2hlA7h",
-   "source_id": "bing_online",
-   "source_name": "Indy100 on MSN",
-   "domain": "msn.com",
-   "published": "2026-11-13T00:47:17Z",
-   "fetched": "2026-11-13T14:49:49Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "99c47d6e376c6fbdac086883cbdbb574aca0e6b2",
-   "title": "Update to my GTA web radio: GTA VI station previews are now live, plus GTA IV and every radio from III to VI",
-   "url": "https://www.reddit.com/r/GTAV/comments/1xuszte/update_to_my_gta_web_radio_gta_vi_station",
-   "source_id": "reddit_rp",
-   "source_name": "Reddit RP (r/FiveM, r/RPClipsGTA, r/gtaonline, r/GTAV)",
-   "domain": "reddit.com",
-   "published": "2026-11-13T00:05:18Z",
-   "fetched": "2026-11-13T06:24:53Z",
-   "excerpt": "Some of you saw this a few days ago, since then i've made some updates so wanted to do a full in-depth post rather than keep updating the old post. GTA VI is almost here, so I've added a GTA VI radio page to my GTA web radio. It plays all 6 of Rockstar's official station…",
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
