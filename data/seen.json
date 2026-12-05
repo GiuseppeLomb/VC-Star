@@ -6,85 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "ebe18672765ebca0e50e042cd2ad86b15414aa2b": {
-   "t": "What should our upcoming GTA 6 server have? Help shape Neon Assembly.",
-   "first_seen": "2026-11-05T16:40:15Z",
-   "p": null,
-   "pending": false
-  },
-  "22af96d5258c4562fed9ecfdcf24e5891956e5f1": {
-   "t": "This image of a mansion is also the one seen at the end of Trailer 2.",
-   "first_seen": "2026-11-05T16:40:15Z",
-   "p": null,
-   "pending": false
-  },
-  "c209e2fff2f3d4e369b2e0de4573c3e3dcb46c24": {
-   "t": "Explore the Grand Theft Auto VI Launch Gallery",
-   "first_seen": "2026-11-05T16:40:15Z",
-   "p": 4,
-   "pending": false,
-   "notified": "2026-11-05T16:40:15Z"
-  },
-  "5da43c4777a4e19123fc1d5e1c20f53eb707b4f8": {
-   "t": "GTA 6 has reportedly sold almost 8 million copies before its release",
-   "first_seen": "2026-11-05T16:40:15Z",
-   "p": null,
-   "pending": false
-  },
-  "90f9a20fff525d86c56a331e2cb94f74d469ca42": {
-   "t": "How Much Storage Is GTA 6 For PS5 And Xbox Series X/S?",
-   "first_seen": "2026-11-05T16:40:15Z",
-   "p": null,
-   "pending": false
-  },
-  "0625c9f17b33afb3f2eb40fc6ede5d8814b2825b": {
-   "t": "GTA VI y los spoilers: qué vídeos puede retirar Rockstar",
-   "first_seen": "2026-11-05T16:40:15Z",
-   "p": null,
-   "pending": false
-  },
-  "10af3ea83c80e01bb65482f237b881e4228a3af7": {
-   "t": "Security teams",
-   "first_seen": "2026-11-05T16:40:15Z",
-   "p": null,
-   "pending": false
-  },
-  "c597771ad0f7fa43bde75565dcc1d37ee8e8378b": {
-   "t": "Convex Security team",
-   "first_seen": "2026-11-05T16:40:15Z",
-   "p": null,
-   "pending": false
-  },
-  "2e69e2c1959352481c7054e72551637edd605377": {
-   "t": "What is your playtime for GTAV?",
-   "first_seen": "2026-11-05T16:40:15Z",
-   "p": null,
-   "pending": false
-  },
-  "abc1773fd93db22a84ceaa44d5f1ff0903f3fcc3": {
-   "t": "GTA 6 live: 39 brand new screenshots shared by Rockstar Games",
-   "first_seen": "2026-11-05T16:40:15Z",
-   "p": null,
-   "pending": false
-  },
-  "1e83f4350c7d255717847d0171450ced0b94fd55": {
-   "t": "GTA 6: Everything you need to know",
-   "first_seen": "2026-11-05T16:40:15Z",
-   "p": null,
-   "pending": false
-  },
-  "cc0f761001b935424dd2965490a2c0541cdca5f7": {
-   "t": "[OPINION] GTA 6 Should Come to More Platforms at Launch, Here’s Why It Matters",
-   "first_seen": "2026-11-05T16:40:15Z",
-   "p": null,
-   "pending": false
-  },
-  "9de14a697e6e5b1bfa1c56cc71e6fff8f287af89": {
-   "t": "GTA 6 Online Update Shared by Rockstar Games Insider",
-   "first_seen": "2026-11-05T16:40:15Z",
-   "p": null,
-   "pending": false
-  },
   "ce4e98a8bb1230013bfc4c1cbb5d7ebe9cb6c46f": {
    "t": "This screenshots are such a good demonstration that crowd density in this game is on another level",
    "first_seen": "2026-11-05T22:23:59Z",
@@ -4765,6 +4686,36 @@
   "b1a881cc0feb5da9efdea418798392a09a70d5d4": {
    "t": "Julgamento sobre funcionários de GTA 6 demitidos da Rockstar chega ao fim",
    "first_seen": "2026-12-05T09:51:35Z",
+   "p": null,
+   "pending": false
+  },
+  "fd356eed01b75dc8fb0bfc99b8705a1d324c93bc": {
+   "t": "Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online",
+   "first_seen": "2026-12-05T18:39:37Z",
+   "p": null,
+   "pending": false
+  },
+  "1b471bd8e29eb431e213d5a2842bd38903593e6c": {
+   "t": "Take-Two DMCA notice hints GTA 6 PC release is coming",
+   "first_seen": "2026-12-05T18:39:37Z",
+   "p": null,
+   "pending": false
+  },
+  "075486904c891866feebd619d637492e83cdece8": {
+   "t": "GTA 6 Online will be released in May 2027 and will be sold separately for $40.",
+   "first_seen": "2026-12-05T18:39:37Z",
+   "p": null,
+   "pending": false
+  },
+  "f1001bf7fac42a4797aab9a324ecf294d6ebc7e8": {
+   "t": "These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Question",
+   "first_seen": "2026-12-05T18:39:37Z",
+   "p": null,
+   "pending": false
+  },
+  "888a6feb3b595e9a806f6fd396a5bec06aedfceb": {
+   "t": "GTA 6 Online Still Not Announced Two Weeks After Launch as Rockstar Stays Silent and Fake Release Dates Spread",
+   "first_seen": "2026-12-05T18:39:37Z",
    "p": null,
    "pending": false
   }
