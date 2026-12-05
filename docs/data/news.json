@@ -1,7 +1,26 @@
 {
- "generated_at": "2026-12-05T01:45:39Z",
+ "generated_at": "2026-12-05T09:51:35Z",
  "count": 500,
  "items": [
+  {
+   "id": "426eb7c1fba7d6b4a1986ab81c1decf89ad6df6f",
+   "title": "GTA 6 Online Leak Points to $39.99 Standalone Price & the Return of Heists",
+   "url": "https://www.techjuice.pk/gta-6-online-leak-points-to-39-99-standalone-price-the-return-of-heists",
+   "source_id": "bing_online",
+   "source_name": "TechJuice",
+   "domain": "techjuice.pk",
+   "published": "2026-12-05T00:23:00Z",
+   "fetched": "2026-12-05T09:51:35Z",
+   "excerpt": "A GTA 6 Online leak points to a standalone price, returning heists & weekly car and clothing drops. Rockstar has yet to confirm the details.",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "8fc381419da310b87526ccc1b326c396cf65101b",
    "title": "GTA 6 Online: price, separate game and multiplayer. Here’s what we know today.",
@@ -60,6 +79,23 @@
    "priority": null
   },
   {
+   "id": "8b77b83cddccb14ad74721af160b9abb5913c1e7",
+   "title": "GTA 6 garages and safehouses: how to save cars and buy property",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RalZ5b0hvQU43NndFRFdmRTluNGZxN0VZTFdXdWdBN1NWVkd6YmZ3dy11YXRMY09kbHdmc1dlUW0wbTZLVUh4QnRqVWtmVkJySVBJZ2FOQQ",
+   "source_id": "gnews_online",
+   "source_name": "Red Bull",
+   "domain": "redbull.com",
+   "published": "2026-12-04T13:40:56Z",
+   "fetched": "2026-12-05T09:51:35Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
    "id": "333790f9e393629f594da39027dec38e20291768",
    "title": "GTA 6 Online Rumours: What We Know",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BeFdvMUJNcGVOeTdtUlhwTmxoTEY1R2N4djhfLWJtSXZBSnNuMHJtcnF2dXl3cmk1aGtyN0FjWDR5azZucVRFR3RxaHNET2ZwS1hNSVhWT3VMQQ",
@@ -68,6 +104,25 @@
    "domain": "gamebyte.com",
    "published": "2026-12-04T13:34:33Z",
    "fetched": "2026-12-04T19:02:18Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "4ff11c3538bc136924352f4d838921b3b7d17db8",
+   "title": "No, GTA 6 Online Release Window Hasn't Been Confirmed",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xSzRRdEpvSlZVMDRnYTVVZFRjSm5HT2w0VlBSME9DbjJtek5qR00wV3VCSTdHQU9STWxPN0RSejE2T3VhMXZ3X3prN3N3blQ4TTVUX3kwYzlOdG45ZjhCejc3alNwaDA",
+   "source_id": "gnews_online",
+   "source_name": "IMDb",
+   "domain": "imdb.com",
+   "published": "2026-12-04T12:30:04Z",
+   "fetched": "2026-12-05T09:51:35Z",
    "excerpt": "",
    "tag": "RUMOR",
    "topics": [
@@ -422,6 +477,23 @@
     "gamerant.com",
     "imdb.com"
    ],
+   "priority": null
+  },
+  {
+   "id": "d6c66598fbb4723cd74c61178876dfd01d3f84a6",
+   "title": "GTA 6 Trophies & Achievements at a Glance",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KRW0yQU5TLUo2dmFXT1ZHRS00R21La1JLWVVJNXRmX3otNWwteVQ1YnhjazJKNTJoQlNFXzBUQmF1SXFSUS1tME42aVpMNUREVFRpUURoSm9oZ0NNVFAwMnBMWVo3Yzd4dEtvZDJXZFNMQS1k",
+   "source_id": "gnews_online",
+   "source_name": "Red Bull",
+   "domain": "redbull.com",
+   "published": "2026-12-03T04:29:00Z",
+   "fetched": "2026-12-05T09:51:35Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
    "priority": null
   },
   {
@@ -4621,25 +4693,6 @@
    "priority": null
   },
   {
-   "id": "46773fd9cb2e7b3425ef607f8e58cee1feca8eaa",
-   "title": "GTA 6 | Julgamento sobre funcionários demitidos da Rockstar chega ao fim com veredito pendente; entenda",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNGhBVV9IRHhHZzZqQnJFV2Z3WmNGTHc1bkdsbDBKOWxfMEZfdGRtbEhpcWM0R2NyX1Bfc2dTeHR1czVHalpGWHcxY29Mck9KR0YwdTBYeWcxMlpqeTlnOWVVb1J4WDA0MFBWZFp6OVZCREVTYmdOY3h2a1NvbkI5Q2ZZczVNNjRoT21jaW5xVVZHaXhTMFJHMkFiNkVqNldlZTl5cw",
-   "source_id": "gnews_pt",
-   "source_name": "Omelete",
-   "domain": "omelete.com.br",
-   "published": "2026-11-18T20:35:00Z",
-   "fetched": "2026-11-19T00:59:35Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "pt",
-   "also_on": [
-    "dropsdejogos.uai.com.br"
-   ],
-   "priority": null
-  },
-  {
    "id": "d3f57f7053a57fda54f45a46b9013a924749fe5f",
    "title": "GTA 6 fever grips India: Millions tune in as creators bet on a bigger gaming market",
    "url": "https://www.moneycontrol.com/technology/gta-6-fever-grips-india-millions-tune-in-as-creators-bet-on-a-bigger-gaming-market-article-14084150.html",
@@ -5204,6 +5257,25 @@
    "score": 0,
    "lang": "en",
    "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "b1a881cc0feb5da9efdea418798392a09a70d5d4",
+   "title": "Julgamento sobre funcionários de GTA 6 demitidos da Rockstar chega ao fim",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUlja25oN3UzUkgwdm9OTlgyMXR4SzdCR0o0Tk5iTWd2VTdqUXY5V09OQTZwNDFreFdzaUluMzZNWVl6Vk1ZY0JVNjRFMXBiZW1paXVUOHR0bnNZTlBuTWtNX3FJUWU0a2dvdWN0dHVUUWp4aHVaMHZPX25ZT1lzWFk0S2pfTzhuUDJ2ZmttWHNOa01xUVdCUWJBNjdTd2hxaGp0TE5FMm80ajJhdDBvX0UtMlNqNk9sZ2p5dzlqN0tmQjg",
+   "source_id": "gnews_pt",
+   "source_name": "Drops de Jogos",
+   "domain": "dropsdejogos.uai.com.br",
+   "published": "2026-11-18T08:00:00Z",
+   "fetched": "2026-12-05T09:51:35Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "pt",
+   "also_on": [
+    "omelete.com.br"
+   ],
    "priority": null
   },
   {
@@ -8387,76 +8459,6 @@
    "published": "2026-11-13T04:55:19Z",
    "fetched": "2026-11-13T06:24:53Z",
    "excerpt": "I was hoping to stream GTAV, and later this week GTA6, but then just turning the Music to 0% isn't enough. When I hopped in a car, it still played music, and there's people with boomboxes that also are playing music. Thanks in advance~! (I have the PS4 version of the game.)",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "84bdb51838d94bfcddd91f7269f589053f006af6",
-   "title": "Jason sounds like Buffalo Bill",
-   "url": "https://www.reddit.com/r/GTA6/comments/1xuyjau/jason_sounds_like_buffalo_bill",
-   "source_id": "reddit_gta6",
-   "source_name": "r/GTA6",
-   "domain": "reddit.com",
-   "published": "2026-11-13T04:35:43Z",
-   "fetched": "2026-11-13T14:49:49Z",
-   "excerpt": "Now I can’t unhear it. Every single trailer and clip I watch now, all I hear is “it puts the lotion on its skin or else it gets the hose again”. As long as it took to make this game, I can’t believe no one at rockstar thought, you know what, his voice does not make any sense.",
-   "tag": "RUMOR",
-   "topics": [
-    "trailer"
-   ],
-   "score": 10,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "34446c25ea1b7853840d86c876a6ed9a7ac3444a",
-   "title": "Is GTA V still worth buying now that GTA 6 is launching? Been my dream since middle school and I finally saved up enough",
-   "url": "https://www.reddit.com/r/GTAV/comments/1xuwu4a/is_gta_v_still_worth_buying_now_that_gta_6_is",
-   "source_id": "reddit_rp",
-   "source_name": "Reddit RP (r/FiveM, r/RPClipsGTA, r/gtaonline, r/GTAV)",
-   "domain": "reddit.com",
-   "published": "2026-11-13T03:07:44Z",
-   "fetched": "2026-11-13T06:24:53Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "31d4e7281ab64a4daf47239804a41b7fef2e2999",
-   "title": "Nudity Nearly Blocked GTA 6 From Sale in South Korea",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMEl6eTBBQVdSVEE2UFlLcEdLbklMalRFREpKeUdFRnduYktBUkJta2lrNlptcjhnWXBiU2NkOXBMOFlmY3N1Qk10SFFTUEJoZlRtU0xLM0txUG5jMzRUeHdsb29vYlJkem5tNERxcy16T2hNdWhWWHlhS21HVkp4VG9idktKWXhZWkkwU2ZDclA",
-   "source_id": "gnews_rp",
-   "source_name": "GTA BOOM",
-   "domain": "gtaboom.com",
-   "published": "2026-11-13T02:18:26Z",
-   "fetched": "2026-11-13T14:49:49Z",
-   "excerpt": "",
-   "tag": "CREDIVEL",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "6a2332843411f0f2ae2d95aa103bcaad1c0aa836",
-   "title": "Hello, new player here, finally ready to play gta 5 after a decade, and looking for some advice.",
-   "url": "https://www.reddit.com/r/GTAV/comments/1xuu0lr/hello_new_player_here_finally_ready_to_play_gta_5",
-   "source_id": "reddit_rp",
-   "source_name": "Reddit RP (r/FiveM, r/RPClipsGTA, r/gtaonline, r/GTAV)",
-   "domain": "reddit.com",
-   "published": "2026-11-13T00:52:12Z",
-   "fetched": "2026-11-13T06:24:53Z",
-   "excerpt": "Hi, i have never played gta 5, but since gta 6 was announced i've been trying to play all the main gta games before gta 6 releases. (Wont play gta 6 itself cause i'm too broke for a modern console) After a while, i've tracked down gta 1,2,3, vice city, san andreas and gta 4 and…",
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
