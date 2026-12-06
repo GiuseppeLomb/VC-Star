@@ -1,7 +1,26 @@
 {
- "generated_at": "2026-12-06T17:09:07Z",
+ "generated_at": "2026-12-06T23:21:59Z",
  "count": 500,
  "items": [
+  {
+   "id": "c97c8b233c5c0ee58988f820cca533adc6146b46",
+   "title": "NickEh30 teases GTA 6 comeback after Fortnite return, confirms plans for Online mode and PC version",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQeHZNR3BPaFRhM3hZa25hS3BFV01hQVo1X2Z4c3RXM1lmNWs0TS0wM3JoTTJUeExEWFFjUW5ibWY0TEtWcXhEemVlWXZ2b09kdTlDeEVUSV9nNmo1a0RRWG9Kb0l0Uml4bDVGSU9FTXBHb0otUEsyS0R4NXZLSVFLNnJwa2tZcnZvaFRfTDhnRDFMT29TV0ZEendBTUdsMzJZZEo2ZE5PNHlyNWZJcnh4Mkk3dnZ2WVJrQzhSMnFDNDB2anNDNl9aWmpnTWJBN1gtNWFCUjdLdXFDWW1qc3A0dFQ4cGMyMlpJMk5aU0Y2Tktjam85SHBtVkQyM3JUYXg0QmQ3aTlOZVJXVHPSAZACQVVfeXFMTXNkbHFFRkpWMU5hM1lKdzBsdldVSWRBd2daeEt0NF9RRTRnRzY0aFFaMjBnWFRlZVpwRVZnU21pNlNFS1ZxblB6WTN1OUYwc3lINVppU1BHeXRUY0Jfam91YVhWMFNwWUowSml4ZWhLbzJYaUppbVUwZ0JoYkptUGNpSjNXREp4RkJOVlNqYjdKWG1ycTFWQ2pTcXdEbEtlTHZGR3BxTGRqbkI1cm83SnVmR1JmdnJUWDMyTkxiUlJlUnZlVjFBa1ZIQTJ6NFNQRUc4Q2M4VUdPSmdFUGdGRDM1ZktnZ19TX1dLOU9ZSC1VYmVtR21Hd1RrUWxfRlpjbDhRSllRaXZ5XzMxUi03Nl8",
+   "source_id": "gnews_online",
+   "source_name": "The Times of India",
+   "domain": "timesofindia.indiatimes.com",
+   "published": "2026-12-06T20:05:00Z",
+   "fetched": "2026-12-06T23:21:59Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "pc"
+   ],
+   "score": 20,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "cd02c1d2495fdf9797f1bffba42a7233c6e1a04c",
    "title": "GTA 6 Liberty City Map Found in Minigame, No DLC Yet",
@@ -299,7 +318,9 @@
    ],
    "score": 30,
    "lang": "en",
-   "also_on": [],
+   "also_on": [
+    "the-independent.com"
+   ],
    "priority": null
   },
   {
@@ -1684,13 +1705,13 @@
   },
   {
    "id": "3d649435287f411926011e6c20e27a04d9ffb00f",
-   "title": "GTA 6 Florida Man: Satire, Influencers and Social Media",
+   "title": "GTA VI's Florida Man Joke Is on Whoever Holds the Phone",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iSkJDN3FHTEJ6ellrcDVyaElHU1NmNm4tVXB3THkxc3FJcXEtaFUxUEwzVVQtS00wYVJVb0xtWVI1cngyc3FkLXFSeURXV1NlSFZnR1VJUEdUUV9HYUxkbDczODZjRmc4OWwxa1RDUjJ6Mnc",
    "source_id": "gnews_rp",
    "source_name": "MNEEMO",
    "domain": "mneemo.com",
-   "published": "2026-11-28T08:08:29Z",
-   "fetched": "2026-11-28T10:37:17Z",
+   "published": "2026-11-28T08:00:00Z",
+   "fetched": "2026-12-06T23:21:59Z",
    "excerpt": "",
    "tag": "RUMOR",
    "topics": [],
@@ -8454,25 +8475,6 @@
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "ca9c13b50c7fc972764ad0b6c9c84cd4917cae98",
-   "title": "GTAVI Online",
-   "url": "https://www.reddit.com/r/GTA6/comments/1xv88z4/gtavi_online",
-   "source_id": "reddit_gta6",
-   "source_name": "r/GTA6",
-   "domain": "reddit.com",
-   "published": "2026-11-13T13:44:36Z",
-   "fetched": "2026-11-13T14:49:49Z",
-   "excerpt": "How do you guys think GTAVI Online will be or how do you wish it will be. Are you thinking it will be ridiculous over the top high tech equipment like orbital guns and oppressors? Do you think it will be more RP focused with legal jobs and a slower grind? Do you expect a mix of…",
-   "tag": "RUMOR",
-   "topics": [
-    "rp"
-   ],
-   "score": 40,
    "lang": "en",
    "also_on": [],
    "priority": null
