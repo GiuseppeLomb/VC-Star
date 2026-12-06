@@ -1,7 +1,26 @@
 {
- "generated_at": "2026-12-05T18:39:37Z",
+ "generated_at": "2026-12-06T00:34:40Z",
  "count": 500,
  "items": [
+  {
+   "id": "d8f8b9176fe4f2a916babf0898e427c3b5afa802",
+   "title": "Leaked GTA 6 Online details point to $39.99 standalone release, heists and no solo lobbies",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLUxQYllDb0pFU2hkY0Zxd0tqMENhX0I3NUZFOHhHNm1Xd2pDWGZOSDdyZ3FOeEVadnBHcDE4dFptaThWNjlTQTU4endwejk3WF9wbm9QTjRtLUlVMC14Qnp2UzhucGxlRTdBNHdVTHNJMDV3VzRUZHV6YzU4Q29jUlRwX2xZZWdnLXFfSkNqaVJTZGp0LWl0NFVnMmhGQnFsYVdLRnBJTzdSTGRi",
+   "source_id": "gnews_online",
+   "source_name": "eGamers.io",
+   "domain": "egamers.io",
+   "published": "2026-12-05T22:25:19Z",
+   "fetched": "2026-12-06T00:34:40Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "fd356eed01b75dc8fb0bfc99b8705a1d324c93bc",
    "title": "Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GTA 6 Online",
@@ -95,6 +114,27 @@
    "score": 30,
    "lang": "en",
    "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "9b1e7294899869e7e0f7f89d8a9273f26f639844",
+   "title": "GTA 6 Online Feature Leaked, And It’s Quietly Hidden In The Game",
+   "url": "https://gamerant.com/gta-6-online-leak-police-dispatch-callouts",
+   "source_id": "bing_online",
+   "source_name": "Game Rant",
+   "domain": "gamerant.com",
+   "published": "2026-12-05T01:59:00Z",
+   "fetched": "2026-12-06T00:34:40Z",
+   "excerpt": "An upcoming GTA 6 Online feature has already leaked as a result of it being quietly hidden in the single-player. Under normal circumstances, GTA 6 players wouldn't be able to access this feature, but ...",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [
+    "opencritic.com"
+   ],
    "priority": null
   },
   {
@@ -282,6 +322,25 @@
     "online"
    ],
    "score": 60,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "8f9cd81e7d2cbb937592633f4761c3a8f9d1d6b4",
+   "title": "GTA 6 had to draw the line with realism to avoid boring features, says Rockstar boss",
+   "url": "https://www.msn.com/en-us/gaming/rockstar-games/gta-6-had-to-draw-the-line-with-realism-to-avoid-boring-features-says-rockstar-boss/ar-AA2iSiv7",
+   "source_id": "bing_rp",
+   "source_name": "GamesRadar+ on MSN",
+   "domain": "msn.com",
+   "published": "2026-12-04T04:25:16Z",
+   "fetched": "2026-12-06T00:34:40Z",
+   "excerpt": "Moments of role-play have to feel \"additive,\" otherwise they \"would be an annoying level of realism\" ...",
+   "tag": "RUMOR",
+   "topics": [
+    "rp"
+   ],
+   "score": 40,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -570,7 +629,8 @@
    "lang": "en",
    "also_on": [
     "gamerant.com",
-    "imdb.com"
+    "imdb.com",
+    "msn.com"
    ],
    "priority": null
   },
@@ -2013,23 +2073,6 @@
    "priority": null
   },
   {
-   "id": "6435fa8e789f3fdf7dc4fe484b50e45906ed8666",
-   "title": "Grand Theft Auto 6 writer leaves social media following online harassment",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakFnbVNaS19jUUR3M1dDN3NTYmQyd0lhanctb3ItQi1aLTlrMVVPVkhsNDEzQXg5QXA4VkJxTEFQUldxZU1oZEItcEJFYS1ydUJJWjFHdFdJeXpjNWRMdzBqX2hHQm9sdWVFN01CWDFDQ2NGYlQ3SEsyTDFOSkxnREVZam84b0QwTFdNTm1yQ1hUdXFZdXRnNVBXYmR6cFI0Vm5UQURacWRwNVEwNnFIQW5JcGpPQQ",
-   "source_id": "gnews_online",
-   "source_name": "Video Games Chronicle",
-   "domain": "videogameschronicle.com",
-   "published": "2026-11-25T16:09:07Z",
-   "fetched": "2026-11-28T23:55:46Z",
-   "excerpt": "",
-   "tag": "CREDIVEL",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "b5b5f220841b48dbab5c8f0e435a296f8f79cd5a",
    "title": "GTA 6 no PC: projetos não oficiais já conseguem arrancar o jogo",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZbjNrR1VvSXNTVEtEc3JPeTdoUzBBLWVxMUxXVm5Ha2N6MjNXdVd2OWhZVGtPczg2ODZxMXpzTDdTbFlJU0oyeWlQWHQwR0YwSnFNbVdNTXZ2NTQtNWdXcVhQbkk3eHVXWVJna1FpWmo4Zw",
@@ -2136,6 +2179,23 @@
    "lang": "en",
    "also_on": [],
    "priority": 4
+  },
+  {
+   "id": "6435fa8e789f3fdf7dc4fe484b50e45906ed8666",
+   "title": "Grand Theft Auto 6 writer leaves social media following online harassment",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPakFnbVNaS19jUUR3M1dDN3NTYmQyd0lhanctb3ItQi1aLTlrMVVPVkhsNDEzQXg5QXA4VkJxTEFQUldxZU1oZEItcEJFYS1ydUJJWjFHdFdJeXpjNWRMdzBqX2hHQm9sdWVFN01CWDFDQ2NGYlQ3SEsyTDFOSkxnREVZam84b0QwTFdNTm1yQ1hUdXFZdXRnNVBXYmR6cFI0Vm5UQURacWRwNVEwNnFIQW5JcGpPQQ",
+   "source_id": "gnews_online",
+   "source_name": "Video Games Chronicle",
+   "domain": "videogameschronicle.com",
+   "published": "2026-11-25T08:00:00Z",
+   "fetched": "2026-12-06T00:34:40Z",
+   "excerpt": "",
+   "tag": "CREDIVEL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
   },
   {
    "id": "91fc24696a4d1bc369452d8d7c1894d186879ce6",
@@ -3191,20 +3251,21 @@
    "priority": null
   },
   {
-   "id": "f014c12193fbab30e5b4b1659b6c0a05ae3f26e1",
-   "title": "'GTA 6' online release update: What we know about when it comes out",
-   "url": "https://www.msn.com/en-us/gaming/gaming-platforms/gta-6-online-release-update-what-we-know-about-when-it-comes-out/ar-AA2i4lmp",
+   "id": "abe9d5deccad261c2f3515d3632afd3251f89234",
+   "title": "'GTA 6' Online release update: What we know about when it comes out.",
+   "url": "https://tech.yahoo.com/gaming/articles/gta-6-online-release-know-101643249.html",
    "source_id": "bing_online",
-   "source_name": "Mashable on MSN",
-   "domain": "msn.com",
-   "published": "2026-11-23T02:16:43Z",
-   "fetched": "2026-11-24T04:04:53Z",
-   "excerpt": "Here are the latest details.",
+   "source_name": "YAHOO!",
+   "domain": "tech.yahoo.com",
+   "published": "2026-11-23T02:16:00Z",
+   "fetched": "2026-12-06T00:34:40Z",
+   "excerpt": "A newly discovered GTA 6 Easter egg takes players back to the original Grand Theft Auto: Vice City, delivering a nostalgic surprise for fans. The post GTA 6 Lets Players Revisit the Original Vice City ...",
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
    "lang": "en",
    "also_on": [
+    "msn.com",
     "mashable.com",
     "sea.mashable.com"
    ],
@@ -8410,64 +8471,6 @@
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "3af6d542a051f6734441c025df5ba9d1d00ad1f3",
-   "title": "GTA 6 Online in 2027 not confirmed, Schreier tempers Bloomberg video",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOEZVOWtwRlpQWDdkQTVFdzZmZWZxOXdBWUFjcnA4ZUZBVGNLMjdnT0Z3eUpReFlCSENkblJpVXo1bVRDZFBCSXNGNkg0eks1dzBWRDRHcUZTRXk5TWFzUjF1NVcwaDBGazhZbDRJUGZTZ0xtUGlybHRJc1NHTUhrc2QzazdUclJPLTFv",
-   "source_id": "gnews_online",
-   "source_name": "Pasquale Pillitteri",
-   "domain": "pasqualepillitteri.it",
-   "published": "2026-11-13T08:00:00Z",
-   "fetched": "2026-11-18T10:20:16Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 30,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "0e46460f9c9ac563d22c98a51e938aed5975be83",
-   "title": "GTA 6 Online release window has apparently leaked",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN2MyZ3ZmRk1PMndPdktPWVFKaFY4U3VjWUZETDFhemRrbGMzNEsyVGR6RGJ6SWF5QUFmcEFGS3ItMnZIMUZrTGdTc0JieHNHTktUZjdOcnM2MC1idVcyV1cyblhEX3hkWEpEWE1MMm5CVHdfZnNRdnpXNUhUTXVKVHlLSjdLZ0Y3QUw1a3BzbXVORHFGT2pCSVpR",
-   "source_id": "gnews_online",
-   "source_name": "Notebookcheck",
-   "domain": "notebookcheck.net",
-   "published": "2026-11-13T08:00:00Z",
-   "fetched": "2026-11-21T11:26:53Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 30,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "da4f3cdf2812487342d38f2145c7f25f813e7b50",
-   "title": "Another Update About The ‘GTA 6 Online’ Release Date",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQajJxbXpLZUt4ZnotYVJJVktDbER0TVNxZ1VIWDYwaFN2TzFTTlJiS3l2Y1NkMHpPS1lVN1lwdGdZWnNGNVdEQkloeHZPYThHRXp6S0pjcURWZ2VvQmtKcUZtOU94VFp0NDhWWk5KLWJtWXFHX1c5MDc2dUJjZ1pvM2RsdHRtbzhld1lFMlR1NF9oU09FUnJuRW9hNDFyT2ZiM25SeFA3QUdqYWM",
-   "source_id": "gnews_online",
-   "source_name": "Forbes",
-   "domain": "forbes.com",
-   "published": "2026-11-13T08:00:00Z",
-   "fetched": "2026-11-21T18:09:57Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "online",
-    "data"
-   ],
-   "score": 40,
    "lang": "en",
    "also_on": [],
    "priority": null
