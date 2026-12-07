@@ -1,7 +1,45 @@
 {
- "generated_at": "2026-12-06T23:21:59Z",
+ "generated_at": "2026-12-07T04:26:43Z",
  "count": 500,
  "items": [
+  {
+   "id": "cf822255c892c91d7ecc64969818c84784be6317",
+   "title": "GTA 6 PS5 multiplayer mod enables online mode with co-op Jason and Lucia gameplay",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbkhLYks2VVpfa19yOUJfcmJfVS04T1hrMGpwRzVSUlM2SjBJSEJuSURxbjJrb3BERk41dFpxNzAtWEtIRUZpNEdUVjdpY05oclNUVlVNLWRzUEVGV1dGWlFkS05BS0tHWWdrdS05eXVWNEhZUzdsTnZScVZEMHJnM2QyTnh2RFpaZG0tTHYyVjFvUTRhZ3hPVmVUc2MyaWUzb3l2WDBqcUlvNjhNeG5hdFhXOFZHUWRlaUJ0WXNLZEoyd1dG",
+   "source_id": "gnews_online",
+   "source_name": "Notebookcheck",
+   "domain": "notebookcheck.net",
+   "published": "2026-12-07T03:34:00Z",
+   "fetched": "2026-12-07T04:26:43Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 40,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "8ca16cbcf1a499be716725f4f1f272dcb9ee13f9",
+   "title": "GTA 6 style ATM rip-and-drag",
+   "url": "https://forum.cfx.re/t/gta-6-style-atm-rip-and-drag/5442265",
+   "source_id": "cfx_latest",
+   "source_name": "GTA 6 style ATM rip-and-drag",
+   "domain": "forum.cfx.re",
+   "published": "2026-12-07T02:32:40Z",
+   "fetched": "2026-12-07T04:26:43Z",
+   "excerpt": "I have this FiveM resource script. It’s a standalone script. It’s not tied to any type of framework or anything like that, which it doesn’t really matter because it’s not about the money in the game, it’s about the functionality of recreating the game mechanic from GTA 6. The…",
+   "tag": "RUMOR",
+   "topics": [
+    "rp"
+   ],
+   "score": 40,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "c97c8b233c5c0ee58988f820cca533adc6146b46",
    "title": "NickEh30 teases GTA 6 comeback after Fortnite return, confirms plans for Online mode and PC version",
@@ -202,7 +240,9 @@
    ],
    "score": 30,
    "lang": "en",
-   "also_on": [],
+   "also_on": [
+    "journalarta.com"
+   ],
    "priority": null
   },
   {
@@ -241,7 +281,8 @@
    "score": 30,
    "lang": "en",
    "also_on": [
-    "opencritic.com"
+    "opencritic.com",
+    "msn.com"
    ],
    "priority": null
   },
@@ -8439,42 +8480,6 @@
     "trailer"
    ],
    "score": 10,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "3d63f3d7ee3e63a86567874aa5eea8527009fcac",
-   "title": "GTA 6 online: New industry reports indicate Grand Theft Auto VI multiplayer may not arrive until late 2027",
-   "url": "https://www.msn.com/en-in/news/other/gta-6-online-new-industry-reports-indicate-grand-theft-auto-vi-multiplayer-may-not-arrive-until-late-2027/ar-AA2hnM91",
-   "source_id": "bing_online",
-   "source_name": "The Sunday Guardian Live on MSN",
-   "domain": "msn.com",
-   "published": "2026-11-13T13:58:00Z",
-   "fetched": "2026-11-14T01:25:47Z",
-   "excerpt": "India, Nov. 14 -- Players eagerly anticipating the multiplayer successor to Grand Theft Auto Online may face a prolonged wait, as new industry reports indicate that the online component for Grand ...",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 60,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "ee9cceaf5c0f7ba6d78c979af5144746ca66138c",
-   "title": "Who’s taking the last drive around Los Santos on the eve of GTA VI",
-   "url": "https://www.reddit.com/r/GTAV/comments/1xv8fvs/whos_taking_the_last_drive_around_los_santos_on",
-   "source_id": "reddit_rp",
-   "source_name": "Reddit RP (r/FiveM, r/RPClipsGTA, r/gtaonline, r/GTAV)",
-   "domain": "reddit.com",
-   "published": "2026-11-13T13:52:46Z",
-   "fetched": "2026-11-13T14:49:49Z",
-   "excerpt": "Where can I join this ‘last ride’ around Los Santos? It’s taking place on the eve of GTA VI but where and what time exactlyEST here)? I’d love to join the last ride around the map to properly welcome a new chapter, because we have been waiting and we have been patiently waiting…",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
    "lang": "en",
    "also_on": [],
    "priority": null
