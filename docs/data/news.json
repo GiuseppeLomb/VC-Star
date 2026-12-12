@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T03:58:43Z",
+ "generated_at": "2026-12-12T19:29:18Z",
  "count": 500,
  "items": [
   {
@@ -71,6 +71,25 @@
    "lang": "en",
    "also_on": [],
    "priority": 4
+  },
+  {
+   "id": "f8ea4377df6ddfd516605874aaac7a384f9c970d",
+   "title": "GTA 6 Online rumor suggests it won't arrive for 6 months or more — here's why I think that's right, and why there's a better chance of single-player expansions coming first",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWm5DWEdmdTZZbzlxREJ3bmd6VkV2YXVaeWJRRlVNQ2ZselRXampPaXBDOXVJdEJTenhxLXdGS3R2ejJmTXdNSkZHS1FqcHVkYjFwbTBlNUswYXNRQ2ozZzRPUmZSSEFXSTJFSndhbzVjbXEwNklUVFRIazdoZzh3Y2psWko5eVFIQXhuZF9Kc3VqbkptWDNETTR3eG05Z0JCbmFKX1VBQ05oR09nTnVkcU96WFFHUEthdTdtaDNfVUNOUzJFQ1VpNnhwdTdkQTBjVW9ZZXRCMVhCcGVqSTFFc1ljMkhSckkybmtfaC1BN2F2ZWNxbnNtdHlIaTJZamFTMG84X1d3QQ",
+   "source_id": "gnews_online",
+   "source_name": "TechRadar",
+   "domain": "techradar.com",
+   "published": "2026-12-11T13:39:44Z",
+   "fetched": "2026-12-12T19:29:18Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
   },
   {
    "id": "54d4404e9c191121ebbb6a993a16755e39e9c189",
@@ -313,7 +332,9 @@
    ],
    "score": 60,
    "lang": "en",
-   "also_on": [],
+   "also_on": [
+    "karlobag.eu"
+   ],
    "priority": null
   },
   {
@@ -527,7 +548,9 @@
    ],
    "score": 30,
    "lang": "en",
-   "also_on": [],
+   "also_on": [
+    "gameshub.com"
+   ],
    "priority": null
   },
   {
@@ -758,7 +781,8 @@
    "score": 30,
    "lang": "en",
    "also_on": [
-    "mp1st.com"
+    "mp1st.com",
+    "techgenyz.com"
    ],
    "priority": null
   },
@@ -889,7 +913,8 @@
    "score": 0,
    "lang": "en",
    "also_on": [
-    "thestreet.com"
+    "thestreet.com",
+    "finance.yahoo.com"
    ],
    "priority": null
   },
@@ -998,6 +1023,25 @@
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "0d8d569822674aad52e13d7668a107a362856e61",
+   "title": "GTA 6 Online Release Window Gets New Update",
+   "url": "https://www.msn.com/en-gb/news/other/gta-6-online-release-window-gets-new-update/ar-AA2jgdSV",
+   "source_id": "bing_online",
+   "source_name": "GameRant on MSN",
+   "domain": "msn.com",
+   "published": "2026-12-09T12:49:50Z",
+   "fetched": "2026-12-12T19:29:18Z",
+   "excerpt": "The release window for GTA 6 Online gets a new update, giving players a better idea of when it will launch.",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -1286,6 +1330,26 @@
     "online"
    ],
    "score": 30,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "39a7cf1e129320d7c97e7abf32d78fcb9e0b37cd",
+   "title": "GTA 6 Online: tutto quello che Rockstar tiene segreto, dai 32 giocatori a Project ROME",
+   "url": "https://www.italiatopgames.it/articoli/news/gta-6-online-rumor-project-rome-32-giocatori/163159",
+   "source_id": "bing_fivem",
+   "source_name": "ItaliaTopGames",
+   "domain": "italiatopgames.it",
+   "published": "2026-12-08T01:11:00Z",
+   "fetched": "2026-12-12T19:29:18Z",
+   "excerpt": "GTA 6 Online potrebbe arrivare nel 2027 con 32 giocatori, server RP, contenuti creati dagli utenti e Project ROME. Tutte le indiscrezioni.",
+   "tag": "RUMOR",
+   "topics": [
+    "rp",
+    "online"
+   ],
+   "score": 70,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -1871,27 +1935,6 @@
    "priority": null
   },
   {
-   "id": "a0e877b34d45617a3a02f5e65d517f2a0dd44bae",
-   "title": "How long will it take for GTA 6 online to come out?",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZGE2SVdreGpUcGZ5eUlUd3FGVEx1b2NaTE5YdE5sWXBiX0hJcGdTa3ZJSWtCb0JoeFVaSHRzWXZjVFpHeE5SRS1iUUtORU5fRG90ZmRFRFhSX2lTMGZVNF8xOXk5dzZYVEw1NURoMWt1M3FVYXcxeHhrbDVGdUt2WUlQYy01WGxjMGZtZjM3YkpzR05PQXlFTXlldW54YWItMDlDOERha2lOX1RiMWc4UVBibVhQUGJQQWRj",
-   "source_id": "gnews_online",
-   "source_name": "The Independent",
-   "domain": "independent.co.uk",
-   "published": "2026-12-04T16:57:00Z",
-   "fetched": "2026-12-04T19:02:18Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 30,
-   "lang": "en",
-   "also_on": [
-    "the-independent.com"
-   ],
-   "priority": null
-  },
-  {
    "id": "f7ba056de53d7ddaa5f3fa248fd98d2fab4e9e91",
    "title": "You Don't Need a PS5 Pro for GTA 6. I Tested It on the Cheapest Console to Prove It",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT2JMaER0RWw5MU9Bc0EzSWk3ZzdVcm5qa2RFLUFyNTVJWFpOeFRVWUg1UHF5UDhXSVFIYkM2bXNOMTFmUHR5TlV6VEp5Mm1UTGRqSi1kNGVpTldpRmRIY2JmMjFlaERvVG1BaFBZclpfYXRTbDBsYjljempuT2FNZlZuLVp0RWtqZ3VMOVM2LTNuX1VScm9fSlQwOVV2MVYwZDNCN1VZUDQ",
@@ -2002,26 +2045,6 @@
    "priority": null
   },
   {
-   "id": "4a2a93c28d69f49c6d205378e52eb64cfae3873f",
-   "title": "GTA 6 Online release date hint appears on map with poster for unfinished building",
-   "url": "https://www.notebookcheck.net/GTA-6-Online-release-date-hint-appears-on-map-with-poster-for-unfinished-building.1468238.0.html",
-   "source_id": "bing_online",
-   "source_name": "Notebookcheck",
-   "domain": "notebookcheck.net",
-   "published": "2026-12-04T10:24:00Z",
-   "fetched": "2026-12-04T19:02:18Z",
-   "excerpt": "The Leonida map is massive, but Jason and Lucia can't enter many of the buildings. GTA 6 Online will likely use some of these structures for homes, businesses, and gambling. Construction signs for a ...",
-   "tag": "RUMOR",
-   "topics": [
-    "online",
-    "data"
-   ],
-   "score": 40,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "6e52ba7420f941bcb7816b9610e74320eed03061",
    "title": "When GTA 6 Online Will Release & What to Expect From Multiplayer",
    "url": "https://comicbook.com/gaming/feature/when-gta-6-online-will-release-what-to-expect-from-multiplayer",
@@ -2038,6 +2061,47 @@
    "score": 60,
    "lang": "en",
    "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "162af802ab46b5407034a84b139e9cee42c970fc",
+   "title": "GTA 6 Online release date hint appears on map with poster for unfinished building",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMDdFaGZqM2M4MVRnbW1Ub0tmT2lfZ21TZDVPV0hkMWEwNmpydS04VVFjaG92RTJwTXdlOGswREJUSldQbU1wUWxGYWEzMzVyUWdlWHJXRWxvZHdsMUlqV1g2TVc1V20xbDNxRzlFZmNfTVhhdkRKdHVCVnhuMEVtT2V4aHcyZ0d0QUhSS1o2eVRaNmxiaTdFNmRBRlVIMFZZT2lxQU9HYXQyalFGOGdHQXB2MGFKSVJHelZuUDh1ZDFJakNY",
+   "source_id": "gnews_online",
+   "source_name": "Notebookcheck",
+   "domain": "notebookcheck.net",
+   "published": "2026-12-04T08:00:00Z",
+   "fetched": "2026-12-12T19:29:18Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online",
+    "data"
+   ],
+   "score": 40,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "a0e877b34d45617a3a02f5e65d517f2a0dd44bae",
+   "title": "How long will it take for GTA 6 online to come out?",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZGE2SVdreGpUcGZ5eUlUd3FGVEx1b2NaTE5YdE5sWXBiX0hJcGdTa3ZJSWtCb0JoeFVaSHRzWXZjVFpHeE5SRS1iUUtORU5fRG90ZmRFRFhSX2lTMGZVNF8xOXk5dzZYVEw1NURoMWt1M3FVYXcxeHhrbDVGdUt2WUlQYy01WGxjMGZtZjM3YkpzR05PQXlFTXlldW54YWItMDlDOERha2lOX1RiMWc4UVBibVhQUGJQQWRj",
+   "source_id": "gnews_online",
+   "source_name": "The Independent",
+   "domain": "independent.co.uk",
+   "published": "2026-12-04T08:00:00Z",
+   "fetched": "2026-12-12T19:29:18Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [
+    "the-independent.com"
+   ],
    "priority": null
   },
   {
@@ -6269,6 +6333,23 @@
    "priority": 4
   },
   {
+   "id": "5ca44a0a77f3af191d2a9de00ef04cb9f5bd52ab",
+   "title": "Grand Theft Auto VI is Now Set to Launch November 19, 2026",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZTBtaHBIYlRBTDY1bnNwT3JxUzBWcWRrRjZEdEhwaWV5Ql9xVFZmYkZwcFhzeHI5QXN1MHZseXhlbWZzSTJfYm1MenNFLU1ZVXRhQ2dySG84MVVlTW9rVml3YzljR0JOaHJjZE9JOXFvYXlPVlFBNmgydFZGNXBWaVhvbmZTbmV0cGlqYTVKeGtpcXhYOWRGd3paQTljSUZBZ09wMHhTWXB4Nk50V2ZNTzdtRkhhdU9DLWxZ",
+   "source_id": "rockstar_gnews",
+   "source_name": "Rockstar Games",
+   "domain": "rockstargames.com",
+   "published": "2026-11-19T08:00:00Z",
+   "fetched": "2026-12-12T19:29:18Z",
+   "excerpt": "",
+   "tag": "OFICIAL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": 4
+  },
+  {
    "id": "945b234edb3618d31419bfcbcacd2f66b477b398",
    "title": "When did GTA 6 come out? It released Nov. 19, 2026, on PS5 and Xbox Series X|S",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2FPRU5DdVNfQUo4ZGZxUmE1UmhKTVlhTmo3N1JZM0lLOGJGT0pnbWVadXdxeXlmNTBQVnphT29mUmJFc0EyaTBzWDBxZzItcW9zdDFaYmZTZENCS3BsSkVTYmhJTzBwYU9PUng5dlViMnRuSU93S21fT0ZlS0JZX0tRNUNYcmVnVFhfc2E3R203dl9RUVdkeU5peVRIekZh",
@@ -8450,82 +8531,6 @@
    "also_on": [
     "in.ign.com"
    ],
-   "priority": null
-  },
-  {
-   "id": "9f98e57be3aac4cc4fe826e6c50f1604d03cee61",
-   "title": "GTA 6 Is Almost Here. These Are The Important Details",
-   "url": "https://tech.yahoo.com/gaming/articles/gta-6-almost-important-details-161923020.html",
-   "source_id": "bing_online",
-   "source_name": "YAHOO!",
-   "domain": "tech.yahoo.com",
-   "published": "2026-11-16T08:19:00Z",
-   "fetched": "2026-11-16T19:47:09Z",
-   "excerpt": "GTA 6 launches November 19, 2026, for PS5 and Xbox Series X|S at $79.99, with a 212 GB preload starting November 10.",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [
-    "gadgetreview.com"
-   ],
-   "priority": null
-  },
-  {
-   "id": "23d765fa1cccb10d88d594dd00e8c9a7da41d60a",
-   "title": "GTA 6 could break streaming records: 4 Twitch stars to watch at launch",
-   "url": "https://www.msn.com/en-in/news/other/gta-6-could-break-streaming-records-4-twitch-stars-to-watch-at-launch/ar-AA2hyBJu",
-   "source_id": "bing_rp",
-   "source_name": "NDTV Profit on MSN",
-   "domain": "msn.com",
-   "published": "2026-11-16T08:10:16Z",
-   "fetched": "2026-11-16T19:47:09Z",
-   "excerpt": "With GTA 6 set to release on November 19, popular Twitch creators are preparing extended streams, group gaming sessions and launch-week challenges.",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "591ca8d985a67c8a1ce0feca5d9b56f110147360",
-   "title": "Felony Fun With Friends: Can You Play GTA 6 Online at Launch This Week?",
-   "url": "https://www.pcmag.com/explainers/felony-fun-with-friends-can-you-play-gta-6-online-at-launch-this-week",
-   "source_id": "bing_online",
-   "source_name": "PCMag",
-   "domain": "pcmag.com",
-   "published": "2026-11-16T08:02:00Z",
-   "fetched": "2026-11-16T19:47:09Z",
-   "excerpt": "For years, Grand Theft Auto Online has brought together millions for unforgettable communal crimes, but you'll have to wait a bit longer to enjoy multiplayer heists and hijinks in GTA 6.",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 60,
-   "lang": "en",
-   "also_on": [
-    "msn.com",
-    "uk.pcmag.com",
-    "me.pcmag.com"
-   ],
-   "priority": null
-  },
-  {
-   "id": "354acbf81bfd3a5c1a92c39ab73d31a738274987",
-   "title": "'This Is Akin to a Moon Landing': How Gaming's Top Content Creators Are Preparing for GTA 6's Launch and Beyond",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQV0xrRVlCakZTQWdWMVNNaEEwbGZBc3hCNXBUNW43MkZwaVBBcXFjcmsxcjM3cUNveUkwbGxFNXpRX1c2ejU1Mmk0TG4tUmZNM3RtXzVpaE9hNU1DaWxvdWRDWmF2a2UwZDczbGY3djVYTUpYMmhVT3NkTEJwQ3JBbzZlVDUtcGE1SFFwZ3VLWkt0Rlg3SFBhN0dKRUVoNGRzX3JVc2R3VUVIY2w5b3JZWWZpd3gxRDd5RjhpaWtNNVhZR3JmNGtEOWRiQjUyWXVL",
-   "source_id": "gnews_rp",
-   "source_name": "IGN",
-   "domain": "ign.com",
-   "published": "2026-11-16T08:00:00Z",
-   "fetched": "2026-11-24T14:46:55Z",
-   "excerpt": "",
-   "tag": "CREDIVEL",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
    "priority": null
   },
   {
