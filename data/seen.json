@@ -6,36 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "dc623ab7f727fcc12da57030424eaf91dcdcd864": {
-   "t": "GTA 6 map leak: Collector’s Edition poster shows Lummox County, Pelican Valley and more of Leonida",
-   "first_seen": "2026-11-16T09:26:04Z",
-   "p": null,
-   "pending": false
-  },
-  "8d7bcd2e5f63f9b1633403198d3e58d61dad9397": {
-   "t": "GTA 6 Online Release Date: Rockstar Stays Silent as Single-Player Launch Nears and Reports Point to 2027 Debut",
-   "first_seen": "2026-11-16T09:26:04Z",
-   "p": null,
-   "pending": false
-  },
-  "dd6a026eaa3c489207ff5d3b4f10bfc4e8cabd18": {
-   "t": "New GTA 6 Leak Reveals the Story Length & Total Number of Missions",
-   "first_seen": "2026-11-16T09:26:04Z",
-   "p": null,
-   "pending": false
-  },
-  "a0b5f6edf7ac0c99e148773cb941080148890f97": {
-   "t": "All you need to know about Grand Theft Auto VI",
-   "first_seen": "2026-11-16T09:26:04Z",
-   "p": null,
-   "pending": false
-  },
-  "8a05b6ece455a2dd611117db252c0a66080471e9": {
-   "t": "GTA 6 cost an estimated $1 billion, and online may be a year away",
-   "first_seen": "2026-11-16T09:26:04Z",
-   "p": null,
-   "pending": false
-  },
   "300123f7f8ad89243fdb32bb90638684fcf6919e": {
    "t": "GTA 6 trailer is being shown in Piccadilly Circus, London",
    "first_seen": "2026-11-16T19:47:09Z",
@@ -3443,6 +3413,78 @@
    "t": "‘GTA 6’ Shows Brands What Happens When Creators Run With An Idea",
    "first_seen": "2026-12-16T03:56:18Z",
    "p": null,
+   "pending": false
+  },
+  "b1348d756197fb1b7d053ddf32acd8ea9e0e5651": {
+   "t": "What is CircoLoco? The Ibiza party label behind GTA 6's radio station and Vice City Dreamin' album",
+   "first_seen": "2026-12-16T15:12:00Z",
+   "p": null,
+   "pending": false
+  },
+  "56b49f9581f72e564022eedbadafa2ab7fef2554": {
+   "t": "Rockstar confirms March release for Vice City Dreamin’ album tied to GTA 6",
+   "first_seen": "2026-12-16T15:12:00Z",
+   "p": null,
+   "pending": false
+  },
+  "b007a049cc984a58f366eb982a14bb9a27ea4b80": {
+   "t": "What is GTA 6 releasing in March 2027? A soundtrack album, not the PC version or GTA 6 Online",
+   "first_seen": "2026-12-16T15:12:00Z",
+   "p": null,
+   "pending": false
+  },
+  "013fba3811c99e638a06805e1b4a6860f041ca87": {
+   "t": "‘GTA 6 Online’ unlikely to launch before next summer, says new report",
+   "first_seen": "2026-12-16T15:12:00Z",
+   "p": null,
+   "pending": false
+  },
+  "f9ccab1d87d483d3863c09c399014e53592328b8": {
+   "t": "Is GTA 6 going to have DLCs? Rockstar says map was built \"for the long term\" and hints at new stories",
+   "first_seen": "2026-12-16T15:12:00Z",
+   "p": null,
+   "pending": false
+  },
+  "7dba1dfa97538e585fad5829431820f7c173f3be": {
+   "t": "Rockstar Said GTA 6's Map Was Built For The Long Term, And Fans Think That's A Hint About Story DLC",
+   "first_seen": "2026-12-16T15:12:00Z",
+   "p": null,
+   "pending": false
+  },
+  "80549e1b7bf3014a06f1d0a93b80433709cd899c": {
+   "t": "GTA 6 March 2027 release: Vice City Dreamin’ music album confirmed. Here's what we know about PC version and GTA 6 Online release",
+   "first_seen": "2026-12-16T15:12:00Z",
+   "p": null,
+   "pending": false
+  },
+  "251869fb4bd7e345d81e09b6f4f53be013fb3b42": {
+   "t": "GTA 6 Achievement With Profane Name Keeps Getting Xbox Players Suspended",
+   "first_seen": "2026-12-16T15:12:00Z",
+   "p": null,
+   "pending": false
+  },
+  "11b3fb67684b93d1d5b82668805ad540e911fe5a": {
+   "t": "GTA 6 studio head: \"There is a lot of gameplay on the table still with Grand Theft Auto\"",
+   "first_seen": "2026-12-16T15:12:00Z",
+   "p": null,
+   "pending": false
+  },
+  "2c0b2dd331b8ff995c3207a4b95ca33320f82379": {
+   "t": "Rockstar Games' top projects for 2027 include GTA 6 Online and two Max Payne remakes.",
+   "first_seen": "2026-12-16T15:12:00Z",
+   "p": null,
+   "pending": false
+  },
+  "600cf481d8f3274929443ec8cfbd7c2fec2649f9": {
+   "t": "GTA 6 Online sunucuları açıldı mı, server durumu nereden kontrol edilir, crossplay var mı, online oynamak ücretli mi?",
+   "first_seen": "2026-12-16T15:12:00Z",
+   "p": null,
+   "pending": false
+  },
+  "2a3c45b90d00993f037d0bdcb8f62d9f93cfe5c9": {
+   "t": "Rockstar Support: GTA VI installation help",
+   "first_seen": "2026-12-16T15:12:00Z",
+   "p": 4,
    "pending": false
   }
  },
