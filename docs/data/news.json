@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:27:40Z",
+ "generated_at": "2026-12-17T23:47:48Z",
  "count": 500,
  "items": [
   {
@@ -2109,25 +2109,6 @@
    "priority": null
   },
   {
-   "id": "fd19a614a4ee38f748e43f1ea53feda6472224c8",
-   "title": "GTA 6 Online 'Sources' Share Their Estimated Timeframes For The Game's Launch",
-   "url": "https://www.purexbox.com/news/2026/12/gta-6-online-sources-share-their-estimated-timeframes-for-the-games-launch",
-   "source_id": "bing_online",
-   "source_name": "Pure Xbox",
-   "domain": "purexbox.com",
-   "published": "2026-12-09T10:20:00Z",
-   "fetched": "2026-12-10T21:03:58Z",
-   "excerpt": "We say \"may\", because Kotaku cites multiple \"sources\" who appear to have different ideas on timeframes for GTA 6 Online as things stand. Some sources have told the outlet that the plan was around six ...",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 30,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "03a8970b5a7e1349cac7658da841aa1fa2c8f696",
    "title": "Sources: Grand Theft Auto 6′ s Multiplayer Mode Might Not Arrive Until Summer 2027 Or Later",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNenFhRHl0dkRiVUlpLW9YSDduZzJjMUdsSmFCeUtwckZNMk5HMnBhLXczU1VyVDJnOTdRSUJzZlpMeGtTdWFXdXJUMzVTZGhoYmhPWjNId0VXUUtNQ01KLWFxb044dXRpQXZUekhSUWRYblhTNi1xVEZRVWd3N0F1bGlaNzN3Y3hxY1JZN2NaUUtscDhkOUh2Q0NYSUxOS0VPdnJnd1VvYk12eXR5dEtIdlRRVFlZTjRXeUE",
@@ -2229,6 +2210,25 @@
    "priority": null
   },
   {
+   "id": "10f046dd6822b7c6367cb9b0c0be0f146af66197",
+   "title": "GTA 6 Online 'Sources' Share Their Estimated Timeframes For The Game's Launch",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQamZLVXhvOE9nQmJlSzB0Sjl1OGVHelZ4a1gwRjNKRWNHaTFrZWlxT2sxMm5HTFdJdlYxN1N0UHlEN1U1ZTVIRXM2RW45R283a1ZMUVlSY0Y4cW5DLXphbHl2cWRLMWFnRjJLSVNRaUdhdVBZZXZKZWp2RGoxN2lBUVlseVRQYTl5Mlk1YVFUMHdpT2h2di1PRHBEZHBhVE9sZU1JLVpwZk1HUmU4eFkxak93",
+   "source_id": "gnews_online",
+   "source_name": "Pure Xbox",
+   "domain": "purexbox.com",
+   "published": "2026-12-09T08:00:00Z",
+   "fetched": "2026-12-17T23:47:48Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
    "id": "74785884b4dbac961a95cb75b0a2e88118128238",
    "title": "Does it snow in GTA 6? Not officially: snow in Leonida so far comes from modders, and Rockstar hasn't said",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcGMwcUJHdHNLNmZDS1hJalZPTkxYNDg1QmduQWFmTGJpQjhvaHNEeHE3dzlhV1pZY19INUFvbmpQTC03a25GYWQ2N3R5dkNGMFRfZHlMSkhVcHdsRW40Q0NxT29DWEI4bmlPWnRvUlVaaEl5ZEY4UDhmUEVXa3dHWTFFVWdVV1pQZkZvblZjeVNPTGNpZEloRFNkYm5mbzJh",
@@ -2314,23 +2314,6 @@
    "lang": "en",
    "also_on": [],
    "priority": 4
-  },
-  {
-   "id": "bdc83db2d84cd63a7f9c4f74bd41ee244a678841",
-   "title": "The Grand Theft Auto 6 Online Wishlist",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeDR3NlBRRmNEb3U4QUlZTlI2SlhuVGFvekdyMWg0N2lkcHQ1QUU3czcyVlJvSm5WZ0lSM3VZSDdQV3A2RWc4eFdTNWt6aVZmUkxKWGxYWk1pMEVoR0w2T0FPOUJlTlpUd3Bra0pjSFBqX2R1Q1IzWGRYVm9RbGN5RVJVcmFhUHVPbFE",
-   "source_id": "gnews_online",
-   "source_name": "Sole Retriever",
-   "domain": "soleretriever.com",
-   "published": "2026-12-08T17:00:00Z",
-   "fetched": "2026-12-09T02:06:40Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
   },
   {
    "id": "760a3f7ee7f3e96e67fbc9e1697593ae76cf0d4c",
@@ -2428,6 +2411,23 @@
    "domain": "shattered.io",
    "published": "2026-12-08T08:00:00Z",
    "fetched": "2026-12-11T10:53:54Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "bdc83db2d84cd63a7f9c4f74bd41ee244a678841",
+   "title": "The Grand Theft Auto 6 Online Wishlist",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeDR3NlBRRmNEb3U4QUlZTlI2SlhuVGFvekdyMWg0N2lkcHQ1QUU3czcyVlJvSm5WZ0lSM3VZSDdQV3A2RWc4eFdTNWt6aVZmUkxKWGxYWk1pMEVoR0w2T0FPOUJlTlpUd3Bra0pjSFBqX2R1Q1IzWGRYVm9RbGN5RVJVcmFhUHVPbFE",
+   "source_id": "gnews_online",
+   "source_name": "Sole Retriever",
+   "domain": "soleretriever.com",
+   "published": "2026-12-08T08:00:00Z",
+   "fetched": "2026-12-17T23:47:48Z",
    "excerpt": "",
    "tag": "RUMOR",
    "topics": [],
