@@ -6,61 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "45c864681354d10b80066d7915d726ec30a817d9": {
-   "t": "Possible inspiration of Raul Bautista",
-   "first_seen": "2026-11-17T02:39:05Z",
-   "p": null,
-   "pending": false
-  },
-  "cde6aa73bc66a5bfc97e3f6ab590302b2e6268cb": {
-   "t": "Will the PC version support all the DualSense features available on PS5 when it launches?",
-   "first_seen": "2026-11-17T02:39:05Z",
-   "p": null,
-   "pending": false
-  },
-  "d7ff34702adeaf7d59a36ed3f0003f13346b6bea": {
-   "t": "Salad days/years Easter egg",
-   "first_seen": "2026-11-17T02:39:05Z",
-   "p": null,
-   "pending": false
-  },
-  "3690b531ca05138b8c7aefbc75e39b545e01f478": {
-   "t": "GTA 6 online rumors: When might the inevitable multiplayer launch happen?",
-   "first_seen": "2026-11-17T02:39:05Z",
-   "p": 3,
-   "pending": false,
-   "notified": "2026-11-17T02:39:05Z"
-  },
-  "9dd5435893f7e03bb9ee832fdbb2d1a434c830ca": {
-   "t": "GTA 6 might take over 50 hours to complete, and that’s barely scratching the surface",
-   "first_seen": "2026-11-17T02:39:05Z",
-   "p": null,
-   "pending": false
-  },
-  "e355ea06f4382a0977771744bb309e3852d1741b": {
-   "t": "Sensor Tower: GTA 6 pre-orders exceed $1.4bn, with 87% for the Ultimate Edition",
-   "first_seen": "2026-11-17T02:39:05Z",
-   "p": null,
-   "pending": false
-  },
-  "1bcd99297ccfae1a67980aa167a5aaba79e2c91d": {
-   "t": "How long it takes to play GTA 6: Playthrough and achievements",
-   "first_seen": "2026-11-17T02:39:05Z",
-   "p": null,
-   "pending": false
-  },
-  "5c934debc520de2c7419fae49089e7996be77258": {
-   "t": "13-year wait for GTA 6 ends with a community-run event in GTA 5's Los Santos",
-   "first_seen": "2026-11-17T02:39:05Z",
-   "p": null,
-   "pending": false
-  },
-  "b2909e268446ea7f3c89b5d08d2bc23698364fec": {
-   "t": "GTA 6: Release date, price, map, characters & more",
-   "first_seen": "2026-11-17T02:39:05Z",
-   "p": null,
-   "pending": false
-  },
   "30efe17c53d48e97eecd3bb3b2bb7285be87250d": {
    "t": "Good thing I already got the platinum isn't it Sony 😂",
    "first_seen": "2026-11-17T11:11:43Z",
@@ -3335,6 +3280,30 @@
    "t": "In-game radio not working in Grand Theft Auto VI",
    "first_seen": "2026-12-16T22:40:31Z",
    "p": 4,
+   "pending": false
+  },
+  "fc98d58f2c861d278052a428b40268ee000846b5": {
+   "t": "'GTA 6': Dog Island secrets and tips",
+   "first_seen": "2026-12-17T02:53:10Z",
+   "p": null,
+   "pending": false
+  },
+  "7f71b05ee0da66a9cea16d65edcc623d83b821a7": {
+   "t": "You can now play 'GTA 6' on Samsung TVs without a console",
+   "first_seen": "2026-12-17T02:53:10Z",
+   "p": null,
+   "pending": false
+  },
+  "be28e55eb53ca59e2f7723c5252f5c7dd5c870c6": {
+   "t": "Is GTA 6 Getting New Chapters And DLC? Here’s What We Know So Far",
+   "first_seen": "2026-12-17T02:53:10Z",
+   "p": null,
+   "pending": false
+  },
+  "c83553275e55a99b54f2d79051ec53e359efe49d": {
+   "t": "10 GTA Online features GTA 6 needs in future updates",
+   "first_seen": "2026-12-17T02:53:10Z",
+   "p": null,
    "pending": false
   }
  },
