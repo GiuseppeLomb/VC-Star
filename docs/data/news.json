@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T23:47:48Z",
+ "generated_at": "2026-12-18T02:48:26Z",
  "count": 500,
  "items": [
   {
@@ -73,6 +73,25 @@
     "data"
    ],
    "score": 40,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "1349b5ab37cb0199babd29bacb6fe41a3d1386a3",
+   "title": "GTA 6, Online and GTA 4 Remake: What's Next for Rockstar?",
+   "url": "https://www.analyticsinsight.net/news/gta-6-online-and-gta-4-remake-whats-next-for-rockstar",
+   "source_id": "bing_online",
+   "source_name": "Analytics Insight",
+   "domain": "analyticsinsight.net",
+   "published": "2026-12-17T15:00:00Z",
+   "fetched": "2026-12-18T02:48:26Z",
+   "excerpt": "Grand Theft Auto (GTA) fans may have plenty to look forward to beyond GTA 6. With a PC release reportedly in the works, an online mode still under development a ...",
+   "tag": "RUMOR",
+   "topics": [
+    "pc"
+   ],
+   "score": 20,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -8567,25 +8586,6 @@
    "score": 0,
    "lang": "en",
    "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "b1a881cc0feb5da9efdea418798392a09a70d5d4",
-   "title": "Julgamento sobre funcionários de GTA 6 demitidos da Rockstar chega ao fim",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaUlja25oN3UzUkgwdm9OTlgyMXR4SzdCR0o0Tk5iTWd2VTdqUXY5V09OQTZwNDFreFdzaUluMzZNWVl6Vk1ZY0JVNjRFMXBiZW1paXVUOHR0bnNZTlBuTWtNX3FJUWU0a2dvdWN0dHVUUWp4aHVaMHZPX25ZT1lzWFk0S2pfTzhuUDJ2ZmttWHNOa01xUVdCUWJBNjdTd2hxaGp0TE5FMm80ajJhdDBvX0UtMlNqNk9sZ2p5dzlqN0tmQjg",
-   "source_id": "gnews_pt",
-   "source_name": "Drops de Jogos",
-   "domain": "dropsdejogos.uai.com.br",
-   "published": "2026-11-18T08:00:00Z",
-   "fetched": "2026-12-05T09:51:35Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "pt",
-   "also_on": [
-    "omelete.com.br"
-   ],
    "priority": null
   },
   {
