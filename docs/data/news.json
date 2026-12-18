@@ -1,7 +1,24 @@
 {
- "generated_at": "2026-12-18T15:38:36Z",
+ "generated_at": "2026-12-18T23:38:37Z",
  "count": 500,
  "items": [
+  {
+   "id": "7d8f6e6cccb4889cbfae994c1cccb2d7c2d91292",
+   "title": "Share of the Week: Grand Theft Auto VI – Jason and Lucia",
+   "url": "https://blog.playstation.com/2026/12/18/share-of-the-week-grand-theft-auto-vi-jason-and-lucia",
+   "source_id": "playstation_blog",
+   "source_name": "PlayStation Blog",
+   "domain": "blog.playstation.com",
+   "published": "2026-12-18T18:00:35Z",
+   "fetched": "2026-12-18T23:38:37Z",
+   "excerpt": "Last week, we asked you to share portraits of Jason and Lucia from Grand Theft Auto VI using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights: BelieveInFate shared Jason and Lucia taking in a Leonida sunset NicoIsHereDude shared Jason and Lucia…",
+   "tag": "OFICIAL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": 4
+  },
   {
    "id": "82cc654e7481d39c3dfe06e89f343da0552bbf96",
    "title": "Best Mobile Games Like GTA 6—Open-World Mobile Games, Explained",
@@ -29,6 +46,23 @@
    "published": "2026-12-18T12:01:58Z",
    "fetched": "2026-12-18T15:38:36Z",
    "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "595c359319fe9332e446cebb5064acc75962e5ed",
+   "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
+   "url": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing",
+   "source_id": "bing_rp",
+   "source_name": "GameSpot",
+   "domain": "gamespot.com",
+   "published": "2026-12-18T09:11:00Z",
+   "fetched": "2026-12-18T23:38:37Z",
+   "excerpt": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it’s pretty easy to do a little role-playing in Vice City. From being a remorseless six-star criminal to ...",
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
@@ -1619,28 +1653,6 @@
    "priority": null
   },
   {
-   "id": "e6c64b86e808956bf4145bbd081bd9a74ea417d7",
-   "title": "GTA 6 Online Report Leaks Multiplayer Release Date Window",
-   "url": "https://www.playstationlifestyle.net/2026/12/10/gta-6-online-multiplayer-release-date-window-leak",
-   "source_id": "bing_online",
-   "source_name": "PlayStation LifeStyle",
-   "domain": "playstationlifestyle.net",
-   "published": "2026-12-10T09:16:00Z",
-   "fetched": "2026-12-10T21:03:58Z",
-   "excerpt": "Previously, Grand Theft Auto IV, Red Dead Redemption and Max Payne 3 launched with multiplayer on day one, while GTA Online for Grand Theft Auto V arrived two weeks after launch and Red Dead Online ...",
-   "tag": "RUMOR",
-   "topics": [
-    "online",
-    "data"
-   ],
-   "score": 70,
-   "lang": "en",
-   "also_on": [
-    "tech.yahoo.com"
-   ],
-   "priority": null
-  },
-  {
    "id": "7c36a424ad1742e9c5bffaad1e412dba85871989",
    "title": "GTA 6 Online Might Not Be Here For A While, Report Says",
    "url": "https://www.gamespot.com/articles/gta-6-online-might-not-be-here-for-a-while-report-says",
@@ -1737,6 +1749,28 @@
    "score": 30,
    "lang": "en",
    "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "1dc401a691913c9954a49395e0daf1fa4acad27d",
+   "title": "GTA 6 Online Report Leaks Multiplayer Release Date Window",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkhYMHlHbDhNVTU3VVhDdkhRNkFmSnZFNjd2QW0zYndOcFpSbjVocVJ1V2F2bFI5T0JOS1dYOXQtQ3BQc1N3NEk2SFFDTVJ0TlZIT3Y0cDVmeFFwcEFOYXhrNDZDMmdZYjA3RmZyS1hzZW9yRHZRazluc19CaVVNWHdCaENWSmVZX083Z0ZRRHRWd0pJbzBoYkdNVXVmd9IBowFBVV95cUxQMkhMdy13dFY4dFhZRjNZSEZsXzZvWjN0SHhqUTFKdXFkNXJnYnFoS25RRDRHR3dQc3BRQmViTU4tWGw1LXpRbE80Y2gxY3htaE9zNmdlLUVXNVdPb3BySm91TGY3THlsT1J4b3lJWjhMaElaYVVNZUg1YjRBVjNEcjNMMGJPRzhkNkFSZ3RyM2N2UU1JbFJXNHdlMVJCd3cwWUNZ",
+   "source_id": "gnews_online",
+   "source_name": "PlayStation LifeStyle",
+   "domain": "playstationlifestyle.net",
+   "published": "2026-12-10T08:00:00Z",
+   "fetched": "2026-12-18T23:38:37Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online",
+    "data"
+   ],
+   "score": 70,
+   "lang": "en",
+   "also_on": [
+    "tech.yahoo.com"
+   ],
    "priority": null
   },
   {
@@ -8492,40 +8526,6 @@
    "domain": "gamingbible.com",
    "published": "2026-11-18T11:30:00Z",
    "fetched": "2026-11-18T18:55:22Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "9bdc4c479cc5f525695a7a3635cec1962b723699",
-   "title": "GTA 6 could trigger “biggest age-check spike in history”",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLU9rYVRGR1dMdGotSHVkUXdSUFJGV1hfMXhoUzVQY2dIdE5VM2JXS3JoemJMQmRnYVJVRjdvaEhmYkhIdlBIclppOVNPQ21iUlhvbDZQMkhuUVp0WHU1TjVhek93cXdXNlRkc2VBN2VxSUVTdHRlQ2k2aXJfS0JVeHlqRnYwNzg1WnkwTDg1WVBodndETUMxQ2Ryck0xNF83cEhpRg",
-   "source_id": "gnews_online",
-   "source_name": "Advanced Television",
-   "domain": "advanced-television.com",
-   "published": "2026-11-18T10:44:24Z",
-   "fetched": "2026-11-18T18:55:22Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "ca7d852d516d0dc489be9d093fe0de856556f1ac",
-   "title": "All PS5 users forced out of accounts as GTA 6 executes strictest measures yet",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaEZ0cXZzMEZ1TGNXZXE0T2tHNVotZl9KMHFtTzVjd0F3VW5nOU4zRkJPMHNJNGJJSkc5WEZPNkRWeF9pUGZFaXd6WlNsa2dYNWh3eGJvYVowd0lQaWlPdGpUQ0VCcVo5R0t5WGotRElvdHdUX1B3ODhWWUotQU5XNnRqVVAzektiTGpodDEtR2pEcDhCUmltY044QWZGVnotM2ppVl80RlZrQUVMZVAySmhlbmxuR0tuNjBQQlBaTzBqNFQxb3llZg",
-   "source_id": "gnews_online",
-   "source_name": "GAMINGbible",
-   "domain": "gamingbible.com",
-   "published": "2026-11-18T10:09:28Z",
-   "fetched": "2026-11-18T10:20:16Z",
    "excerpt": "",
    "tag": "RUMOR",
    "topics": [],
