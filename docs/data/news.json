@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:41:47Z",
+ "generated_at": "2026-12-19T14:44:22Z",
  "count": 500,
  "items": [
   {
@@ -1129,25 +1129,6 @@
    "priority": null
   },
   {
-   "id": "6f7d8dc8f91f89ec0bb939737129a62e63a8ac8e",
-   "title": "GTA 6 Online May Be 6+ Months Away, Expansions First",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWlXMncwa3JVZl9ILXZydXg5SmxjTFpCNFd2Z3RaQmxYaVZVTGFXSXIySVJuNklHRk5uRlkzOE9CXy10S0dzZV96RklJUm5jYk5zSFVlY2JlVndYb1BtWWF2eXdRYUg1ekNva0pHWkhlaHE0RnB0S19RNktyTUNzQ0thUlVUOW90UnVMbUVWYmp0QQ",
-   "source_id": "gnews_online",
-   "source_name": "shattered.io",
-   "domain": "shattered.io",
-   "published": "2026-12-13T02:36:14Z",
-   "fetched": "2026-12-13T08:08:18Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 30,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "7b64f50ec3514e4b420e8492624f11112d16c87a",
    "title": "When Is GTA 6 Online Coming? Report Says Summer 2027 or Later",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSWozTGxwLW1kaHEwdEtpbEoyaVFKbjN5b0xqNVVINkdGQmo5RlYwNGprNkcwMzVLaVRUVzNEWUVtRl92Rk81QVY3b2M4LW9xZEJDRUVqRVRKZi1qbnF3RXRCM2xnV3BuTUozRFpSb2pQeU42MmRpam9BNnUtMWV3ZEtWeHQwUlZpMm5mTUdJSjd2cjVGRm1HOUNudWdaMHRRbXFpY0Vn",
@@ -1789,7 +1770,9 @@
    ],
    "score": 30,
    "lang": "en",
-   "also_on": [],
+   "also_on": [
+    "shattered.io"
+   ],
    "priority": null
   },
   {
@@ -8586,6 +8569,25 @@
    "lang": "en",
    "also_on": [],
    "priority": 4
+  },
+  {
+   "id": "a6f362b716e3fdbf7877be4e2351f78b8fe132fc",
+   "title": "Adin Ross Planning A $200 GTA 6 RP Server Where People Can Make Real Money",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOLXlVMnllWmhpN05GQXBhcXhpZG1tQ3RQUzJwUEhiSUFRbmxFdkF2UlU5NFRfTFNwM2VlS2xaeHZ4bmtzMTFzOWd1b1FxX3ZnQXpGUFhTSVd2XzRIYk40VzBmY1czaVdjcmgyWGVIYzhqV0lnd0hlUm9FUWY1Nm9NMGNmZjlZTVpiaVVSa0FBM3dQN1BlODJab1JiRlM5Y2dQZUtnTGpCbURsYjJZd0w4WE9sSU4xT3BIcU9LZEc4OA",
+   "source_id": "gnews_rp",
+   "source_name": "NDTV Sports",
+   "domain": "sports.ndtv.com",
+   "published": "2026-11-18T08:00:00Z",
+   "fetched": "2026-12-19T14:44:22Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "rp"
+   ],
+   "score": 80,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
   },
   {
    "id": "5ffccadc91b287b6b78080313b4f5427a1989092",
