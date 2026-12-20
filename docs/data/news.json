@@ -1,7 +1,41 @@
 {
- "generated_at": "2026-12-20T16:13:28Z",
+ "generated_at": "2026-12-20T20:10:14Z",
  "count": 500,
  "items": [
+  {
+   "id": "75610387c1a27a07fbf1ea4d3ec948452d14cd16",
+   "title": "12 co-op missions for online mode found in GTA 6 files",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc0V4TmNVZHhOdXp4cmZ3TFpkb0lBUHVwWmF5QWQ0cjRfLXp6RlJjRDZSb0UwRzZ0NXFmQXdpc1g2eWZNR0NtR04yQ0VkZ2JTZEcwMkh4akVQME9KaXdNby1qcDJkcHhvbFA4RkJWRUZwdUUzdk00Rm5Ea2ZudmJTZ2RCNmVKRng3aF9qNzlXQURWSEpWQmpuak9qSFZBTVZId1E",
+   "source_id": "gnews_online",
+   "source_name": "GameGPU",
+   "domain": "en.gamegpu.com",
+   "published": "2026-12-20T18:18:10Z",
+   "fetched": "2026-12-20T20:10:14Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "46c1eb2dcf09bea91f4bcc9645fe34e230191bb4",
+   "title": "Is It Snowing in GTA 6? Snow Weather Effect Explained",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnd1c4aUc2VXEwYldoYnI5NjBtTERaNWlzVnYxSUxYNGVvaUU1cFVhLWltSVFZbDZ0TWhvQTN2MXcxZVZ4eXRfWnVyR2EtdlFvWWFlUm9MWFpHSGtzY3B0YktfYVJxdw",
+   "source_id": "gnews_online",
+   "source_name": "VICE",
+   "domain": "vice.com",
+   "published": "2026-12-20T16:55:42Z",
+   "fetched": "2026-12-20T20:10:14Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "7fef888c472458258c3aae0a6854e3529a053048",
    "title": "GTA 6 Tops PlayStation’s Most-Played and Most-Downloaded PS5 Charts",
@@ -34,6 +68,26 @@
     "pc"
    ],
    "score": 20,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "4be0fcb489e006772d7bbfbbbad4e2e26d2c4a90",
+   "title": "GTA 6 Online leak includes PS5 Xbox crossplay, gambling, and subscription on release date",
+   "url": "https://www.notebookcheck.net/GTA-6-Online-leak-includes-PS5-Xbox-crossplay-gambling-and-subscription-on-release-date.1484592.0.html",
+   "source_id": "bing_online",
+   "source_name": "Notebookcheck",
+   "domain": "notebookcheck.net",
+   "published": "2026-12-20T10:22:00Z",
+   "fetched": "2026-12-20T20:10:14Z",
+   "excerpt": "The Xbox build hides clues about the inevitable GTA 6 Online mode. A dataminer found code teasing crossplay with PS5 players, set to launch on day one. Joining casino gambling, an additional in-game ...",
+   "tag": "RUMOR",
+   "topics": [
+    "online",
+    "data"
+   ],
+   "score": 40,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -479,7 +533,8 @@
    "lang": "en",
    "also_on": [
     "independent.co.uk",
-    "huffingtonpost.co.uk"
+    "huffingtonpost.co.uk",
+    "newswav.com"
    ],
    "priority": null
   },
@@ -4834,6 +4889,25 @@
    "topics": [],
    "score": 0,
    "lang": "en",
+   "also_on": [
+    "in.ign.com"
+   ],
+   "priority": null
+  },
+  {
+   "id": "01397f6af8b6f7f774487929270787b588f0e9ae",
+   "title": "GTA 6 Is Built To Expand In Ways That Go Beyond GTA Online",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSzFWaWNFNWdSV2F5N2R6VFVKdnNfYmV3YXNkVFpzdlA4NWxqUnN5SktwNXl6ZnJ5bjR0aHJMUVlyTzltdmJyUks1cGVaVGxhTjRYX1ZFQTREeHBpNHhMNjdqT3VlVU5EV2o0M2RfRU1pQ1o0T2ZCbUktaUFKdV9tWVFLWnJqSVF3aUFMaHlDTmVuT3pqTlE",
+   "source_id": "gnews_online",
+   "source_name": "Kotaku",
+   "domain": "kotaku.com",
+   "published": "2026-11-30T08:00:00Z",
+   "fetched": "2026-12-20T20:10:14Z",
+   "excerpt": "",
+   "tag": "CREDIVEL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
    "also_on": [],
    "priority": null
   },
@@ -5942,25 +6016,6 @@
    "priority": null
   },
   {
-   "id": "05967cf4baba2bb4d52b66819927629644c2b925",
-   "title": "GTA 6: Rockstar encerra projeto de port não oficial para PC",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBka1ZEY2RrSXQ4dVU2YjBRb3NPbjQ4Ukswc3YwTjdCM0tVQVdrNENHTlFQdUZMeUtPU2tINlhJNFBHWHJxM0YwNTJNMmFNRGpMRTdibHE3SWx6eDNaYmx6ellvM0ZZMm1zcTlGWUFfcnhsalU",
-   "source_id": "gnews_pt",
-   "source_name": "Última Ficha",
-   "domain": "ultimaficha.com.br",
-   "published": "2026-11-24T16:21:40Z",
-   "fetched": "2026-11-24T23:40:15Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "pc"
-   ],
-   "score": 20,
-   "lang": "pt",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "8767cd27dd99e9ac81caa6b898f998b09a8a5b5d",
    "title": "GTA 6 might play best when it hits PC, but it'll be best played with a controller",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQekc1bFpZakNMOG5tVHVKNXZnQXR5aXZDYjgxOXI5RzlOVGlvcFE0NUtKMU9Ob1ppTjhoeE5TOGM3Q0ZQZTNSZ3JLYkZSN29rdUVJQjZ0Q2lUczdsWGtLQ1FBdU1Fam93bjdrQ1kzOVJJcFMyOVFad1UtRmdScXpoZjhZQzFDZXpjTHFMOUhNS19Sbkl4WnYzUmpoVWpUeHdDRU9mWG40OUpSbnV3eVduOVU3X3BWc0hYYlh6NHJLS1NlTHM1aUE",
@@ -6298,6 +6353,25 @@
    "domain": "games.gg",
    "published": "2026-11-24T08:00:00Z",
    "fetched": "2026-12-15T08:35:26Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "pc"
+   ],
+   "score": 20,
+   "lang": "pt",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "05967cf4baba2bb4d52b66819927629644c2b925",
+   "title": "GTA 6: Rockstar encerra projeto de port não oficial para PC",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBka1ZEY2RrSXQ4dVU2YjBRb3NPbjQ4Ukswc3YwTjdCM0tVQVdrNENHTlFQdUZMeUtPU2tINlhJNFBHWHJxM0YwNTJNMmFNRGpMRTdibHE3SWx6eDNaYmx6ellvM0ZZMm1zcTlGWUFfcnhsalU",
+   "source_id": "gnews_pt",
+   "source_name": "Última Ficha",
+   "domain": "ultimaficha.com.br",
+   "published": "2026-11-24T08:00:00Z",
+   "fetched": "2026-12-20T20:10:14Z",
    "excerpt": "",
    "tag": "RUMOR",
    "topics": [
@@ -8443,77 +8517,6 @@
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "c8ba7d0761d5b8b34488142f5b78f3efcbce8c3c",
-   "title": "GTA 6 Guide: All Guides & Collectibles",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZQ0o0R1NyamtXaXVjSmFDTlQ3REpjWXRsanE1dmxjQlZPS2NpVkhCaVliSWl6aFp5Rm1nNS1yTmg2V0J6R2ZNVXlDbjY1OFB0MnhxTE9TTVY",
-   "source_id": "gnews_online",
-   "source_name": "Push Square",
-   "domain": "pushsquare.com",
-   "published": "2026-11-18T22:07:21Z",
-   "fetched": "2026-11-27T19:41:48Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "4fc1976c40aea65f4eff6bd2a0d608a8feeba347",
-   "title": "PlayStation Network Problems: Is GTA 6 Causing An Outage?",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5EY0ZmQTBORVJfWVg2b1h3S3B4aWpLNVpXZm4zb2llTUx6Yl9xa3U0ZFNiZl9HVGw2aVRJMWlOQ2dWRS1scTdYRk9VQ2VJaFNCejVTQVptZDdzZmtyWTZmUzhPUWdxYzhmMUFKM0lB",
-   "source_id": "gnews_online",
-   "source_name": "ScreenRant",
-   "domain": "screenrant.com",
-   "published": "2026-11-18T21:24:46Z",
-   "fetched": "2026-11-19T00:59:35Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "02ea6bdaa20bff67384c6da6293a996c8a911596",
-   "title": "Tribunal encerra julgamento da Rockstar sem decisão sobre demissões ligadas a GTA 6",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOREZ4MXZ0a0k0MGY3VjhEV1p0cUVjQXMzekd4SDhlSXBrLUgwUUxwYi1Qell0ckREQmpJRFBEVGNwMWFQOGhzampsZnV6NUdBZUxUSmhTZFlVS1NuX3VWLWFjWFZjN2M4UGo1MnBnQkJzVDF2WmNMb1BnZkN2UUZUTURkSXlsUFdLYzRHSHNDVlpDZFVLVGdXTVIzV19MbzFpSDBVY1U4bkdSQ3FLZ2VXcnpFUTk1TmlKM0E",
-   "source_id": "gnews_pt",
-   "source_name": "Critical Hits",
-   "domain": "criticalhits.com.br",
-   "published": "2026-11-18T21:11:32Z",
-   "fetched": "2026-11-19T00:59:35Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "pt",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "d3f57f7053a57fda54f45a46b9013a924749fe5f",
-   "title": "GTA 6 fever grips India: Millions tune in as creators bet on a bigger gaming market",
-   "url": "https://www.moneycontrol.com/technology/gta-6-fever-grips-india-millions-tune-in-as-creators-bet-on-a-bigger-gaming-market-article-14084150.html",
-   "source_id": "bing_rp",
-   "source_name": "Moneycontrol",
-   "domain": "moneycontrol.com",
-   "published": "2026-11-18T20:08:00Z",
-   "fetched": "2026-11-19T08:39:13Z",
-   "excerpt": "GTA 6 gameplay videos are clocking millions of views, but Rockstar is yet to announce a PC release date — a key factor for India's PC-heavy gaming community ...",
-   "tag": "RUMOR",
-   "topics": [
-    "pc",
-    "data"
-   ],
-   "score": 40,
    "lang": "en",
    "also_on": [],
    "priority": null
