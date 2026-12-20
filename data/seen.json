@@ -6,59 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "7cd978246821a56531b16b51401898e638777d30": {
-   "t": "Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales",
-   "first_seen": "2026-11-20T22:19:25Z",
-   "p": 4,
-   "pending": false,
-   "notified": "2026-11-20T22:19:25Z"
-  },
-  "04e10a9d84e06ee6c37da00612f37ee6754a07cd": {
-   "t": "Official PlayStation Podcast Episode 553: Peak Gaming",
-   "first_seen": "2026-11-20T22:19:25Z",
-   "p": 4,
-   "pending": false,
-   "notified": "2026-11-20T22:19:25Z"
-  },
-  "90e9f1b0b5240f2ed309c5657f472c6e4ff5e9a9": {
-   "t": "Grand Theft Auto VI: The Album Now Available",
-   "first_seen": "2026-11-20T22:19:25Z",
-   "p": 4,
-   "pending": false,
-   "notified": "2026-11-20T22:19:25Z"
-  },
-  "e93e26ff1f0ba3516bd3d5ee30ab3886a813b163": {
-   "t": "Is GTA 6 on Nintendo Switch?",
-   "first_seen": "2026-11-20T22:19:25Z",
-   "p": null,
-   "pending": false
-  },
-  "d72150e762692f26428f99375b3c3a7977610078": {
-   "t": "Cannot put any more money in my BuckMe account in Grand Theft Auto VI",
-   "first_seen": "2026-11-20T22:19:25Z",
-   "p": 4,
-   "pending": false,
-   "notified": "2026-11-20T22:19:25Z"
-  },
-  "bbffba11ba8eb18baa8be984d808430f598d669d": {
-   "t": "GTA 6 fans can save on a PS5 console bundle in early Black Friday deal",
-   "first_seen": "2026-11-20T22:19:25Z",
-   "p": null,
-   "pending": false
-  },
-  "12b18fe90b4d2c9198917cad0c0c128b2b8d13a5": {
-   "t": "Watch the Grand Theft Auto VI Launch Trailer",
-   "first_seen": "2026-11-20T22:19:25Z",
-   "p": 4,
-   "pending": false,
-   "notified": "2026-11-20T22:19:25Z"
-  },
-  "47228601277ecef8117e7bead59b463b5269182b": {
-   "t": "GTA 6 cheats: All the codes and how to unlock them",
-   "first_seen": "2026-11-20T22:19:25Z",
-   "p": null,
-   "pending": false
-  },
   "bcba467d6dd1c90cbced38544a38a591b384be36": {
    "t": "Take-Two mira projeto de mapeamento de GTA 6 enquanto servidor do Discord fica offline",
    "first_seen": "2026-11-21T03:18:10Z",
@@ -2880,6 +2827,30 @@
   "01397f6af8b6f7f774487929270787b588f0e9ae": {
    "t": "GTA 6 Is Built To Expand In Ways That Go Beyond GTA Online",
    "first_seen": "2026-12-20T20:10:14Z",
+   "p": null,
+   "pending": false
+  },
+  "78962ad181057ae0d454c76ea9b486b2c117c637": {
+   "t": "GTA 6 Online Crossplay: 1 Datamine, 0 Confirmations",
+   "first_seen": "2026-12-20T23:34:58Z",
+   "p": null,
+   "pending": false
+  },
+  "f08e021679bae4fedc6c3110e0b5dd06623522dc": {
+   "t": "GTA 6 Online Might Finally Bring PS5 and Xbox Players Together, Per Datamine",
+   "first_seen": "2026-12-20T23:34:58Z",
+   "p": null,
+   "pending": false
+  },
+  "d862c8cf4b7ac0ae94d6bd74b9cd2aca7677322a": {
+   "t": "GTA 6 Online leak suggests Rockstar has big plans for multiplayer and monetization",
+   "first_seen": "2026-12-20T23:34:58Z",
+   "p": null,
+   "pending": false
+  },
+  "36ed9fecb969920a6a94ce39205c3bd5c8edda28": {
+   "t": "Some GTA 6 Fans Love Chapter 1 for Its Slower Pace and Are Spending Dozens of Hours Roleplaying in It",
+   "first_seen": "2026-12-20T23:34:58Z",
    "p": null,
    "pending": false
   }
