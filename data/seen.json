@@ -6,66 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "0d00edd3b3ef79fb51492b6d461625c50d4d766a": {
-   "t": "GTA 6 Is Finally Here...So When Can You Play Online With Friends?",
-   "first_seen": "2026-11-19T23:52:04Z",
-   "p": null,
-   "pending": false
-  },
-  "53ce9b307b722293d0264cefaace02f5f56cb9b3": {
-   "t": "How much did GTA 6 cost to make? An estimated $1 billion or more, and Take-Two won't say",
-   "first_seen": "2026-11-19T23:52:04Z",
-   "p": null,
-   "pending": false
-  },
-  "7895e44965aeda094d53d23db8a3daf3bb75ad0c": {
-   "t": "Complete GTA 6 Map: Every Location and POI",
-   "first_seen": "2026-11-19T23:52:04Z",
-   "p": null,
-   "pending": false
-  },
-  "1333bd5df47d907e89ea714b03dbc84c148f1183": {
-   "t": "Rockstar has finally posted GTA 6's full map—thank goodness, clearing the entire thing takes ages",
-   "first_seen": "2026-11-19T23:52:04Z",
-   "p": null,
-   "pending": false
-  },
-  "72bb8fbeb513d1319acd8f237a3a1041e5fb9ed4": {
-   "t": "All GTA 6 Voice Actors—Full Cast List",
-   "first_seen": "2026-11-19T23:52:04Z",
-   "p": null,
-   "pending": false
-  },
-  "4b665ef56b36f0c31f988234fcaa93824bf748b1": {
-   "t": "Your GTA 6 car is your Red Dead 2 horse, and it's perfect",
-   "first_seen": "2026-11-19T23:52:04Z",
-   "p": null,
-   "pending": false
-  },
-  "cea660c365663f1c6d85f8ccb97a42a8e4d439b4": {
-   "t": "GTA 6 Online: When It Comes Out and What Rockstar Has Officially Confirmed",
-   "first_seen": "2026-11-19T23:52:04Z",
-   "p": null,
-   "pending": false
-  },
-  "641ba60d49cc002dd392fd56d72f9612716fc8ad": {
-   "t": "GTA 6 online mode leaked",
-   "first_seen": "2026-11-19T23:52:04Z",
-   "p": null,
-   "pending": false
-  },
-  "4aa1b4111b852736da97d424289947173f1b8004": {
-   "t": "When is GTA 6 online coming out? Here’s everything we know",
-   "first_seen": "2026-11-19T23:52:04Z",
-   "p": null,
-   "pending": false
-  },
-  "d2d9be06ee22211c293ee830f15b0ef4eaa6460e": {
-   "t": "GTA 6 Online Release Date: When Can You Play With Friends?",
-   "first_seen": "2026-11-19T23:52:04Z",
-   "p": null,
-   "pending": false
-  },
   "ade58b5a5efd6e9545386ec4befb9e2eb851974b": {
    "t": "GTA 6 mission count: chapters, missables and why guides disagree",
    "first_seen": "2026-11-20T06:09:59Z",
@@ -2923,6 +2863,24 @@
   "51ea68d06a04e2cbd00f97858f9efba9426daba2": {
    "t": "Pre-Load Grand Theft Auto VI Now",
    "first_seen": "2026-12-19T21:55:25Z",
+   "p": 4,
+   "pending": false
+  },
+  "cd6f6c821eae0ca6868cb9ed4a4dd3c7029fb923": {
+   "t": "GTA 6 online is unlikely to arrive until next summer, claims new report — here’s why",
+   "first_seen": "2026-12-20T00:33:25Z",
+   "p": null,
+   "pending": false
+  },
+  "9b1232b76fa6dbcb03898c4de8ecbcecfb5e0d79": {
+   "t": "GTA 6 podría llegar a PC antes de lo esperado en 2027: Una nueva pista reaviva los rumores",
+   "first_seen": "2026-12-20T00:33:25Z",
+   "p": null,
+   "pending": false
+  },
+  "3962d66ecd3b0e9e46a0e8bb6a10eabe6013bd8e": {
+   "t": "Toggling GTA+ benefits off and on in Grand Theft Auto VI",
+   "first_seen": "2026-12-20T00:33:25Z",
    "p": 4,
    "pending": false
   }
