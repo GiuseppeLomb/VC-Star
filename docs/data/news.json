@@ -1,7 +1,43 @@
 {
- "generated_at": "2026-12-20T11:10:31Z",
+ "generated_at": "2026-12-20T16:13:28Z",
  "count": 500,
  "items": [
+  {
+   "id": "7fef888c472458258c3aae0a6854e3529a053048",
+   "title": "GTA 6 Tops PlayStation’s Most-Played and Most-Downloaded PS5 Charts",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SNFUzbXVQdmNDVlZsMzFNME1Ra3BRc3AyRWZHMm5ZNjFXV19xMm55a3duUzZpcUNiaG5kdlE4VElMaEtsc25FQXExRlEwc1QyNFdKUktHdHRKamJwcC1uUUh1N0FzWUZrSE5CcHJFUQ",
+   "source_id": "gnews_online",
+   "source_name": "International Business Times",
+   "domain": "mx.ibtimes.com",
+   "published": "2026-12-20T12:34:24Z",
+   "fetched": "2026-12-20T16:13:28Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "2a3bf756ebc5281e476b67ccbdf8450d7a8770cc",
+   "title": "GTA 6 PC Release Gets Official Update In Legal Action Against Unofficial Ports",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QR2F4R2Y0QXJSOFF5cFozaXFmRWZFWnZHX3J1M3p2bGxBbXB3RWo2MTZDWnhwSWxiWUV1dHpJNmpzSHNiRjNsT0JxVlNhUERIcjFyUVlLQXJ1VWU1LUN3Y3NDSENoNmtVV0tES0o2M2o",
+   "source_id": "gnews_online",
+   "source_name": "ScreenRant",
+   "domain": "screenrant.com",
+   "published": "2026-12-20T11:21:12Z",
+   "fetched": "2026-12-20T16:13:28Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "pc"
+   ],
+   "score": 20,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "56189b203b3a6e8a59b4b7f1f1dfdf508251ec2f",
    "title": "Rockstar Games has delayed the launch of GTA 6 multiplayer to summer 2027.",
@@ -23,6 +59,27 @@
    "priority": null
   },
   {
+   "id": "eb5731ce2480967ea07258af25ae631e193026bc",
+   "title": "New GTA 6 Online Details Leaked",
+   "url": "https://gamerant.com/gta-6-online-leaks-crossplay-game-modes",
+   "source_id": "bing_online",
+   "source_name": "Game Rant",
+   "domain": "gamerant.com",
+   "published": "2026-12-20T07:14:00Z",
+   "fetched": "2026-12-20T16:13:28Z",
+   "excerpt": "A bunch of important new GTA 6 Online details are leaked, giving players a much better idea of what to expect from the mode.",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [
+    "opencritic.com"
+   ],
+   "priority": null
+  },
+  {
    "id": "88906ab11992b9fecdcdb6aabe6045cab458aa06",
    "title": "GTA 6 Online release date: summer 2027 or later?",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE40S3Y0NzFtMTY5TDVXSHBEcWxUaTllVGJhcWNKZUhxcm5HcGJqU09XWFBxOFBQTTVwUm0tV0hGQjIwRkV1MEpDVWlmX3dWQXVsVkRiUmFiY1lMVXVDZkl4cU9UWXIzVlJRTjRVaWd3WTVoRjZfc2hr",
@@ -38,6 +95,25 @@
     "data"
    ],
    "score": 40,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "5eb221d06e928a44d494f1eceb0921cee64c367e",
+   "title": "GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine",
+   "url": "https://www.vice.com/en/article/gta-6-online-crossplay-ps5-xbox-datamine",
+   "source_id": "bing_online",
+   "source_name": "VICE",
+   "domain": "vice.com",
+   "published": "2026-12-20T02:10:00Z",
+   "fetched": "2026-12-20T16:13:28Z",
+   "excerpt": "GTA 6 Online could feature crossplay between PS5 and Xbox according to an alleged datamine. Here's what the latest unverified multiplayer leak claims.",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 60,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -114,7 +190,9 @@
    ],
    "score": 30,
    "lang": "en",
-   "also_on": [],
+   "also_on": [
+    "mx.ibtimes.com"
+   ],
    "priority": null
   },
   {
@@ -214,6 +292,23 @@
    "published": "2026-12-18T09:11:00Z",
    "fetched": "2026-12-18T23:38:37Z",
    "excerpt": "GTA 6 might be a low-key sequel to The Sims, because as many players have discovered, it’s pretty easy to do a little role-playing in Vice City. From being a remorseless six-star criminal to ...",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "b9a061cf1f106fc03c738544c9986c6f74c100ba",
+   "title": "The Witcher 4: CD Projekt Red rejects comparison with GTA 6",
+   "url": "https://playfront.de/en/the-witcher-4-cd-projekt-red-lehnt-vergleich-mit-gta-6-ab",
+   "source_id": "bing_rp",
+   "source_name": "PlayFront",
+   "domain": "playfront.de",
+   "published": "2026-12-18T00:30:00Z",
+   "fetched": "2026-12-20T16:13:28Z",
+   "excerpt": "The Witcher 4 doesn't want to compete with GTA 6. Director Sebastian Kalemba explains to Bloomberg why both open-world games pursue completely different goals.",
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
@@ -8419,91 +8514,6 @@
     "data"
    ],
    "score": 40,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "35165dc4f3a7b2372b631c30a02fb5cf5c01c12a",
-   "title": "Prediction Markets Say GTA 6 Will Be Highest-Grossing Game Ever",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcDgxM1FEblJwVHJWUkZfbXVwTzZLQVQwbWxpcW9ickRWdEJYM1lFdDFHeXMyQm1sN09rUk9kOUI1ZEZhbk9SY2tEQzJhcGZkZFN1MnZkVHNIc19wVGxtejc5RjhxUjNoYk16cjJwZDJWV1plLUd3clhIeFZXRDlXZGlQNXNDQ2pvb3o5N21nVl8yRjY4YXhURVVHVEd3amhVSl90Ylc1MS1FQ2FJeDJZUGV1MTB0QQ",
-   "source_id": "gnews_online",
-   "source_name": "Sports Betting Dime",
-   "domain": "sportsbettingdime.com",
-   "published": "2026-11-18T18:17:00Z",
-   "fetched": "2026-11-19T00:59:35Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "79aa34c750cb1c0d966964764ad2cc2f607dbbe2",
-   "title": "'GTA 6' is breaking streaming records. Here are the streamers to watch right now.",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWdjJtbzBsRW5VNWQxcTFYUU82ejNvUEY3Q211UjRXNWRfYzhGTFp3YVdkZWJnTU1qRGZTTkU2SDVWMUZXYjBoRWtZUG9VSXVoOE54YnhoX2h0NjlzUGRsbm9FTzFPUURoT0lXdA",
-   "source_id": "gnews_online",
-   "source_name": "Mashable",
-   "domain": "mashable.com",
-   "published": "2026-11-18T17:45:29Z",
-   "fetched": "2026-11-24T14:46:55Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "82fe2cd95622d5315af177db7ad01303b8e28c22",
-   "title": "Fãs encontram em GTA 6 a casa escondida de San Andreas",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeHpYOFhuV3Z2dDJYRmNJNGdBbmtCVVMzTWhCQjhhVDd5MkNsb3daRWVkcXlabXJfaVZOLWNPVVhRaTFIZ1U4dmFRR0tNbG91enRoaTRDblM5ak9VcjlBeE9wVEZHMU1OWU8xZS13VVhZVVFvWVBMbV9PREVTTWdWakhHWHZVWFEySHM1QzAzWWgyVEk",
-   "source_id": "gnews_pt",
-   "source_name": "Critical Hits",
-   "domain": "criticalhits.com.br",
-   "published": "2026-11-18T17:29:50Z",
-   "fetched": "2026-11-18T18:55:22Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "pt",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "79a1bbe444ca24f72e89dfa5365e27ca5c961e2d",
-   "title": "GTA 6: como evitar spoilers no YouTube, X, TikTok e outras redes sociais",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNHp2MktKSWN6czBPVHBlaE51WGxXeERoQV9mQTB3anpGWEhpakpDV1FmVktPRG5oZU5STXowREpTcmdjdzhqenotb3diUEZyeENjX2JJQlNMQWpySWdidzRvS01BeDhhOHJKNUpRbTVaRTZ2Nlc2M0VZbm9YbHhUd09WRU93dw",
-   "source_id": "gnews_pt",
-   "source_name": "GameVicio",
-   "domain": "gamevicio.com",
-   "published": "2026-11-18T17:27:33Z",
-   "fetched": "2026-11-19T00:59:35Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "pt",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "24e379a2d2c2176762129f2fef20979263923b0f",
-   "title": "Adin Ross Sparks Viral Reaction After Claiming Wild Milestone in GTA 6",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZkVuOHk2dU0zZHVra0UyQmJRamw1M2k1d2VZeXhZdE5iVXRaSFRoNkdnTVhmalNZVzg2YlFhVUdBVHM1U3BwUlFmMklvWWRvUjNRa0VVdXo5TzY4SGFXZVdfVFJWMkwtSGlua084Y1BzNUNjQWQ5b2EzQUV5bVBCb2p6c2R5YW1rSHdCTG1tQ3BjRTAya1pfVFdxYmQ0QQ",
-   "source_id": "gnews_rp",
-   "source_name": "www.hypefresh.com",
-   "domain": "hypefresh.com",
-   "published": "2026-11-18T17:22:16Z",
-   "fetched": "2026-11-18T18:55:22Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
    "lang": "en",
    "also_on": [],
    "priority": null

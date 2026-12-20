@@ -6,79 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "046937ae05cd99bae38f4e137394b6623f84604f": {
-   "t": "GTA VI Roleplay – Future FiveM Support, Server Hosting & Requirements?",
-   "first_seen": "2026-11-20T15:28:03Z",
-   "p": null,
-   "pending": false
-  },
-  "1457ce5da25766e2ee80de5c77bf4b8e3bbe58d6": {
-   "t": "When Is GTA 6 Coming to PC? Online Release Date Explained",
-   "first_seen": "2026-11-20T15:28:03Z",
-   "p": null,
-   "pending": false
-  },
-  "68a1bc94c528daba2f612e97223624d439f93261": {
-   "t": "GTA 6 has a hidden first-person mode waiting to be unlocked - here's how",
-   "first_seen": "2026-11-20T15:28:03Z",
-   "p": null,
-   "pending": false
-  },
-  "3ce33364a1b6bd13f3b5de46644e588e16eb91a8": {
-   "t": "Rockstar Targets 2027 for GTA 6 Online Multiplayer Launch",
-   "first_seen": "2026-11-20T15:28:03Z",
-   "p": null,
-   "pending": false
-  },
-  "cf74c0cda03524e1875676f5667cf6e179c2b172": {
-   "t": "GTA 6 launch-day buzz: What gamers loved about Vice City, Lucia and Rockstar's new open world",
-   "first_seen": "2026-11-20T15:28:03Z",
-   "p": null,
-   "pending": false
-  },
-  "e52d75b7b2983f1bf665ca4a3113d56a9e072cfe": {
-   "t": "Who else returns in GTA 6 besides Niko? Jimmy De Santa and Valentina are in the credits",
-   "first_seen": "2026-11-20T15:28:03Z",
-   "p": null,
-   "pending": false
-  },
-  "e0df18c6b3d66e82a8cd46057e360e21e8bfc4a6": {
-   "t": "GTA+ for GTA 6 singleplayer is like subscription-based horse armor",
-   "first_seen": "2026-11-20T15:28:03Z",
-   "p": null,
-   "pending": false
-  },
-  "838cbb460a334e721e9a81e7d37d97a99e280a02": {
-   "t": "Cyberleek drops what they claim is a near-complete GTA 6 Xbox build online",
-   "first_seen": "2026-11-20T15:28:03Z",
-   "p": null,
-   "pending": false
-  },
-  "15c3c85e1acfa5501e872b8e448fa118da176777": {
-   "t": "GTA 6 Is Finally Here...So When Can You Play Online With Friends?",
-   "first_seen": "2026-11-20T15:28:03Z",
-   "p": null,
-   "pending": false
-  },
-  "1edce80525f0d9afe4670bacfed536a34abc031f": {
-   "t": "Grand Theft Auto VI ya disponible",
-   "first_seen": "2026-11-20T15:28:03Z",
-   "p": 4,
-   "pending": false,
-   "notified": "2026-11-20T15:28:03Z"
-  },
-  "888af221237b4368aebd54c8aedfcf47218830d6": {
-   "t": "You can't cheat on Lucia in GTA 6 with Mandy or strippers because Rockstar doesn't believe that's 'complementary to the feeling and motivati",
-   "first_seen": "2026-11-20T15:28:03Z",
-   "p": null,
-   "pending": false
-  },
-  "7ee8c28c81408687d55e7b8d0607508b9d1cd156": {
-   "t": "Felony fun with friends: Can you play GTA 6 online at launch this week?",
-   "first_seen": "2026-11-20T15:28:03Z",
-   "p": null,
-   "pending": false
-  },
   "7cd978246821a56531b16b51401898e638777d30": {
    "t": "Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales",
    "first_seen": "2026-11-20T22:19:25Z",
@@ -2899,6 +2826,36 @@
   "cc7071e0886feb0d035e865a7edd2b331fb25caa": {
    "t": "GTA 6 Chapter 1: Fans Spend Dozens of Hours Roleplaying",
    "first_seen": "2026-12-20T11:10:31Z",
+   "p": null,
+   "pending": false
+  },
+  "7fef888c472458258c3aae0a6854e3529a053048": {
+   "t": "GTA 6 Tops PlayStation’s Most-Played and Most-Downloaded PS5 Charts",
+   "first_seen": "2026-12-20T16:13:28Z",
+   "p": null,
+   "pending": false
+  },
+  "2a3bf756ebc5281e476b67ccbdf8450d7a8770cc": {
+   "t": "GTA 6 PC Release Gets Official Update In Legal Action Against Unofficial Ports",
+   "first_seen": "2026-12-20T16:13:28Z",
+   "p": null,
+   "pending": false
+  },
+  "eb5731ce2480967ea07258af25ae631e193026bc": {
+   "t": "New GTA 6 Online Details Leaked",
+   "first_seen": "2026-12-20T16:13:28Z",
+   "p": null,
+   "pending": false
+  },
+  "5eb221d06e928a44d494f1eceb0921cee64c367e": {
+   "t": "GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamine",
+   "first_seen": "2026-12-20T16:13:28Z",
+   "p": null,
+   "pending": false
+  },
+  "b9a061cf1f106fc03c738544c9986c6f74c100ba": {
+   "t": "The Witcher 4: CD Projekt Red rejects comparison with GTA 6",
+   "first_seen": "2026-12-20T16:13:28Z",
    "p": null,
    "pending": false
   }
