@@ -6,18 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "bcba467d6dd1c90cbced38544a38a591b384be36": {
-   "t": "Take-Two mira projeto de mapeamento de GTA 6 enquanto servidor do Discord fica offline",
-   "first_seen": "2026-11-21T03:18:10Z",
-   "p": null,
-   "pending": false
-  },
-  "2770f582ecd946211b767019057c28532a16d4db": {
-   "t": "Grand Theft Auto VI",
-   "first_seen": "2026-11-21T03:18:10Z",
-   "p": 4,
-   "pending": false
-  },
   "230ef6e955584c1ef19cd9b70965bb2206d83598": {
    "t": "GTA 6 PC Release Date And GTA 6 Online: What We Know So Far",
    "first_seen": "2026-11-21T11:26:53Z",
@@ -2869,6 +2857,48 @@
   "4f6466890a690912249899be2cfb664c2c73e8dc": {
    "t": "Rockstar + Take-Two Officially Comment on GTA 6 Online",
    "first_seen": "2026-12-21T02:38:47Z",
+   "p": null,
+   "pending": false
+  },
+  "9090a4c0d7f84d3a478cd5e4a96b9520a5093912": {
+   "t": "GTA 6’s Future DLC Could Include Key West, Camp Enos and Sundown Beach",
+   "first_seen": "2026-12-21T09:41:27Z",
+   "p": null,
+   "pending": false
+  },
+  "aae8cea8295e25528c169b1878511007731c0447": {
+   "t": "GTA 6 Online: Crossplay and Gold Bars Claims Examined",
+   "first_seen": "2026-12-21T09:41:27Z",
+   "p": null,
+   "pending": false
+  },
+  "7db071fb26178991d933b0206f1ea962a59f5c4a": {
+   "t": "GTA 6 Online could finally let PS5 and Xbox players team up, according to an unverified datamine",
+   "first_seen": "2026-12-21T09:41:27Z",
+   "p": null,
+   "pending": false
+  },
+  "9e01666946c555e9eea0af4227c51737aecacab1": {
+   "t": "Where to Find the Christmas House in GTA 6",
+   "first_seen": "2026-12-21T09:41:27Z",
+   "p": null,
+   "pending": false
+  },
+  "f4c1a6804291cced0c15864a5f8f898dfb71a632": {
+   "t": "Dataminer Says GTA 6 Online Crossplay and \"Gold Bars\" Are Hiding in the Xbox Files",
+   "first_seen": "2026-12-21T09:41:27Z",
+   "p": null,
+   "pending": false
+  },
+  "010bed2cd8b57f8313ab8afe4df607119a8fb45a": {
+   "t": "New GTA 6 Online Leak Hints at Crossplay, 12 Co-Op Missions & More",
+   "first_seen": "2026-12-21T09:41:27Z",
+   "p": null,
+   "pending": false
+  },
+  "23409c4f72bed3ed21aba61e13437534d692fc60": {
+   "t": "Massive GTA 6 Online Leak Reveals Cross-Play, Co-op Missions, and a New Premium Currency",
+   "first_seen": "2026-12-21T09:41:27Z",
    "p": null,
    "pending": false
   }
