@@ -6,18 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "89ff406ecc578062d1fa1992a8a32cb09bd7acce": {
-   "t": "Rockstar Games' next game revealed as GTA 6 ending confirms long-standing theory",
-   "first_seen": "2026-11-21T23:16:52Z",
-   "p": null,
-   "pending": false
-  },
-  "6b44caa10d488f5d496fe22ab54201e3ddfd995e": {
-   "t": "GTA Online is handing out massive money and RP bonuses just days before GTA 6 launches",
-   "first_seen": "2026-11-21T23:16:52Z",
-   "p": null,
-   "pending": false
-  },
   "2dd422fb0adae061ff1f2af7e974c0c352347ba7": {
    "t": "Comcast: 'At peak, GTA 6 accounted for nearly a quarter of all internet traffic'",
    "first_seen": "2026-11-22T03:17:24Z",
@@ -2887,6 +2875,48 @@
    "t": "GTA 6 Online Leaks Are Fake According to Rockstar Insider",
    "first_seen": "2026-12-21T19:31:43Z",
    "p": null,
+   "pending": false
+  },
+  "cd78595a7fa4648f3074c87fcf9564c3357799c4": {
+   "t": "Xbox's AI mod suspended 'GTA 6' players after they unlocked an achievement",
+   "first_seen": "2026-12-22T01:51:46Z",
+   "p": null,
+   "pending": false
+  },
+  "3c2c3cecb312a9d6523eddec91d273863e17087f": {
+   "t": "'GTA 6' Ultimate Edition clothes keep getting removed by a popular Xbox feature",
+   "first_seen": "2026-12-22T01:51:46Z",
+   "p": null,
+   "pending": false
+  },
+  "1ec2bbaa113ab8d35d4f3f03ece40c5b5cc67b94": {
+   "t": "GTA 6 Online: Everything We Know About Multiplayer",
+   "first_seen": "2026-12-22T01:51:46Z",
+   "p": null,
+   "pending": false
+  },
+  "6936e7138e070ec152113c3e5382b718bcba2000": {
+   "t": "GTA 6 on PC: Everything We Know So Far",
+   "first_seen": "2026-12-22T01:51:46Z",
+   "p": null,
+   "pending": false
+  },
+  "f9bf9a378d16c5345f8d69e590b2224b091d1802": {
+   "t": "GTA 6 : le multijoueur SixM est déjà jouable sur PC",
+   "first_seen": "2026-12-22T01:51:46Z",
+   "p": null,
+   "pending": false
+  },
+  "5a8ac1bafe0233f2d48ed71b0763d8579276c27d": {
+   "t": "Rockstar Games Insider Comments on New GTA 6 Online Leak",
+   "first_seen": "2026-12-22T01:51:46Z",
+   "p": null,
+   "pending": false
+  },
+  "b2c85a138a19830f37697a9ddd76bf8538799516": {
+   "t": "Announcing Grand Theft Auto VI: The Album, Coming November 19",
+   "first_seen": "2026-12-22T01:51:46Z",
+   "p": 4,
    "pending": false
   }
  },
