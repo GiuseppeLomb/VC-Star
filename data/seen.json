@@ -6,18 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "d354945aee14ff9ceccc717f77db4e2d12d5c113": {
-   "t": "\"It stayed alive for so long\" - Behind the wheel with the Last Riders saying goodbye to GTA Online, amidst GTA 6's world-changing launch",
-   "first_seen": "2026-11-22T18:40:44Z",
-   "p": null,
-   "pending": false
-  },
-  "28006862f4812bd28fcd3e1aef36fbac5a05fb73": {
-   "t": "GTA 6 no Xbox One: como jogar pela nuvem sem trocar de console",
-   "first_seen": "2026-11-22T18:40:44Z",
-   "p": null,
-   "pending": false
-  },
   "0dec83bb22ba159b12c1566c3d3e7b4822fe7f1c": {
    "t": "GTA 5 Steam player counts surge in anticipation of GTA 6 PC port release date",
    "first_seen": "2026-11-22T23:54:22Z",
@@ -2940,6 +2928,30 @@
   "cf4bf6225858dc6ecc9d4952270bfd94b3a8f149": {
    "t": "What we actually know about GTA 6 Online, because the game is getting boring now",
    "first_seen": "2026-12-22T16:08:31Z",
+   "p": null,
+   "pending": false
+  },
+  "ba41409ed12694878c786e6a4ddd90c63801a4c1": {
+   "t": "Can you still play GTA 6 after beating the game?",
+   "first_seen": "2026-12-22T21:27:28Z",
+   "p": null,
+   "pending": false
+  },
+  "107c8e0a2ede59a43d9206176771abfa6a6107b4": {
+   "t": "GTA 6 Online Leak Sparks PS5 And Xbox Crossplay Hype But There's A Catch",
+   "first_seen": "2026-12-22T21:27:28Z",
+   "p": null,
+   "pending": false
+  },
+  "08ed7451c8c165979fadefdcba5d0ef9d6b94708": {
+   "t": "Major XBox outage leaves players locked out of GTA6, online games for hours",
+   "first_seen": "2026-12-22T21:27:28Z",
+   "p": null,
+   "pending": false
+  },
+  "bf001efe9eeac5e5bcbe6c1d51b80f8566691812": {
+   "t": "GTA 6 Online Faces A Big Problem With New Age Verification Laws",
+   "first_seen": "2026-12-22T21:27:28Z",
    "p": null,
    "pending": false
   }
