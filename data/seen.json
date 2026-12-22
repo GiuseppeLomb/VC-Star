@@ -6,12 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "2dd422fb0adae061ff1f2af7e974c0c352347ba7": {
-   "t": "Comcast: 'At peak, GTA 6 accounted for nearly a quarter of all internet traffic'",
-   "first_seen": "2026-11-22T03:17:24Z",
-   "p": null,
-   "pending": false
-  },
   "ce93a43186e94891b915e0fa2dd0bdb4bb04093b": {
    "t": "\"It stayed alive for so long\" - Behind the wheel with the Last Riders saying goodbye to GTA Online, amidst GTA 6's world-changing launch",
    "first_seen": "2026-11-22T11:41:33Z",
@@ -2917,6 +2911,24 @@
    "t": "Announcing Grand Theft Auto VI: The Album, Coming November 19",
    "first_seen": "2026-12-22T01:51:46Z",
    "p": 4,
+   "pending": false
+  },
+  "4ca111b202276656d143e683c4f5564579641ffd": {
+   "t": "GTA 6 Online Files Hint at 12 Co-Op Missions and 160 PvP Modes",
+   "first_seen": "2026-12-22T08:34:01Z",
+   "p": null,
+   "pending": false
+  },
+  "3012ed0d50f1a88bb62b395b3c59195a4cf1d0e1": {
+   "t": "GTA 6 Story Completion – Only 11% Have Finished It",
+   "first_seen": "2026-12-22T08:34:01Z",
+   "p": null,
+   "pending": false
+  },
+  "5c3133ea84909cbd25460a0741324d023e9302ab": {
+   "t": "GTA 6 Online leak debunked as insider reveals Rockstar has “hidden” everything",
+   "first_seen": "2026-12-22T08:34:01Z",
+   "p": null,
    "pending": false
   }
  },
