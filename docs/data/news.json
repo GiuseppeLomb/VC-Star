@@ -1,7 +1,46 @@
 {
- "generated_at": "2026-12-23T15:35:40Z",
+ "generated_at": "2026-12-23T20:53:12Z",
  "count": 500,
  "items": [
+  {
+   "id": "c1eef273464170ff19cc52096ea7bd83d955548d",
+   "title": "GTA 6 PC port emerges online as Rockstar Games wages war against unofficial projects",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQl9GQ3RXdlFWbGp4VlBlRmt5MjBBWWozZWxrVjdfQ3NWS1NTai1SLXJJWWZZV2Vad1lOOEFMRFJHeXlmZ3FBRXRZY1VSb0RlTlJaOXE5S0tpay1MN25oSDFVQWhEcHM0S2Q0ajdnRzdQR2JkajJCLXZnM3Z0MktBT1kyQmZIZVNCMWhOQWpGWkVZYTNvX3ZTVTFhSExqTFp4dWlPZk8tLUtjTTFsRmF2VFRQeFNpb1VvUHBkcmNNMlU0dnM0Tm1n",
+   "source_id": "gnews_online",
+   "source_name": "GAMINGbible",
+   "domain": "gamingbible.com",
+   "published": "2026-12-23T20:00:02Z",
+   "fetched": "2026-12-23T20:53:12Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "pc"
+   ],
+   "score": 20,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "4440121a48f0108a22a251fd198c7af74f0fa9bd",
+   "title": "GTA Online’s First Post-GTA 6 Christmas Update Has Officially Landed",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2OXViTGV4QUpsYl9yV0U2TENTOThiVHJvbkNJcTdRUTVWaWw5ZkRJQ1ZaSF9EUFJBUlAyR1Rfa2E0TTYzWjc4ZjJSUjFVeEhsZlNVeUt2anZFNkxzckxIUG1IMk5jMU1o",
+   "source_id": "gnews_rp",
+   "source_name": "ScreenRant",
+   "domain": "screenrant.com",
+   "published": "2026-12-23T17:59:53Z",
+   "fetched": "2026-12-23T20:53:12Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [
+    "opencritic.com",
+    "imdb.com"
+   ],
+   "priority": null
+  },
   {
    "id": "efcfe7361d979e78e4060872461fbe8c7ba68f46",
    "title": "GTA 6 Online Datamine: 4 Claims, 0 Rockstar Quotes",
@@ -36,6 +75,27 @@
     "online"
    ],
    "score": 30,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "e29e0d270569e12fb9795c3316b0936a400a6f43",
+   "title": "GTA 6 SixM lets players create multiplayer servers: Beta start date, how to play, and all features",
+   "url": "https://www.sportskeeda.com/gta/gta-6-sixm-lets-players-create-multiplayer-servers-beta-start-date-play-features",
+   "source_id": "bing_rp",
+   "source_name": "Sportskeeda",
+   "domain": "sportskeeda.com",
+   "published": "2026-12-23T02:30:00Z",
+   "fetched": "2026-12-23T20:53:12Z",
+   "excerpt": "SixM is a GTA 6 multiplayer role-play platform that is allowing players to create servers so that they can play the game with their friends on PC.",
+   "tag": "RUMOR",
+   "topics": [
+    "rp",
+    "online",
+    "pc"
+   ],
+   "score": 100,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -630,13 +690,13 @@
   },
   {
    "id": "9e01666946c555e9eea0af4227c51737aecacab1",
-   "title": "Where to Find the Christmas House in GTA 6",
+   "title": "You Can Scan GTA 6’s Christmas House as a WAiNK Curiosity All Year",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQblFZSDhlSGlHSHl6M1h0c0ZDTFpCRmpjQUFqMHpjZ3RhZ0F0VjE1OV9ncUhia0dxM24zYUpMVWJUY1Rua1k2RXBPNFRKTWVYTmFla1hGMEIxMFFlQ0twYUllWTk1UE5PQ3NGUy13VXNNWTdFcUpQaXVBdkloZ2Y3aGotVnF4ZnNVX1g1b1pmblJyWFd0WlJfZ19YRQ",
    "source_id": "gnews_online",
    "source_name": "GTA BOOM",
    "domain": "gtaboom.com",
-   "published": "2026-12-21T04:31:09Z",
-   "fetched": "2026-12-21T09:41:27Z",
+   "published": "2026-12-21T04:17:55Z",
+   "fetched": "2026-12-23T20:53:12Z",
    "excerpt": "",
    "tag": "CREDIVEL",
    "topics": [],
@@ -1375,6 +1435,23 @@
     "pc"
    ],
    "score": 20,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "4e70653c36698855b15da67b207266a2bdb84cf7",
+   "title": "GTA 6 LIVE: Online mode 'leak' addressed by renowned dataminer",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE05dlRHSG1kd2Y2aEtGbDdWQmxhalhrbHd1bml1RUxvemQxV1N1RWpCZ18wbk1OQTluS1hBSFllaGJURElXdXRtSGRvMFZDWlB5QnV0d3l3V3dHeW02SFdHZ3NfLVJuQ3ZtQnJMZ1Q3bzFTYVE",
+   "source_id": "gnews_online",
+   "source_name": "Indy100",
+   "domain": "indy100.com",
+   "published": "2026-12-17T14:02:19Z",
+   "fetched": "2026-12-23T20:53:12Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -7988,6 +8065,25 @@
    "priority": null
   },
   {
+   "id": "cc9b0c14c7ecfe36c3e0885f64e2be06bba83cef",
+   "title": "Rockstar’s GTA 6 modding rules: what is permitted and what is off limits",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTXVKQnpGSVY4TmViTWtCVUlUamFXRjdiRzA0YTZEbUpzMUtZYU9vVnI3cllQZGtzRjVDMnozYlhRZkRhYjR5eHZaQkk2YktWNzNYYlh6TndmODJlQm5pQnJoU3doMjBRX25BZVFiTWw5RzF4SXF2S0R3R3lvdm8weGtBcDlzSmlQQnZPZnpfTkNlaTQ1",
+   "source_id": "gnews_rp",
+   "source_name": "eGamers.io",
+   "domain": "egamers.io",
+   "published": "2026-11-22T08:00:00Z",
+   "fetched": "2026-12-23T20:53:12Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "creator"
+   ],
+   "score": 40,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
    "id": "d354945aee14ff9ceccc717f77db4e2d12d5c113",
    "title": "\"It stayed alive for so long\" - Behind the wheel with the Last Riders saying goodbye to GTA Online, amidst GTA 6's world-changing launch",
    "url": "https://www.eurogamer.net/gta-6-grand-theft-auto-online-last-ride",
@@ -8309,78 +8405,6 @@
    "priority": null
   },
   {
-   "id": "33e5674e19b5ed209924fd0b22abb8b45b64f969",
-   "title": "When the heck is GTA 6 going to release on PC?",
-   "url": "https://www.msn.com/en-us/news/other/when-the-heck-is-gta-6-going-to-release-on-pc/ar-AA26xv3N",
-   "source_id": "bing_fivem",
-   "source_name": "PC Gamer on MSN",
-   "domain": "msn.com",
-   "published": "2026-11-20T12:17:40Z",
-   "fetched": "2026-11-29T15:46:58Z",
-   "excerpt": "We're expecting to wait about a year, and for Rockstar to keep playing coy about the PC version.",
-   "tag": "RUMOR",
-   "topics": [
-    "pc"
-   ],
-   "score": 20,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "e93e26ff1f0ba3516bd3d5ee30ab3886a813b163",
-   "title": "Is GTA 6 on Nintendo Switch?",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WRWJ6czJ1Ty1DMmE4dlYwUFBtTFBlZ0hOcWkwVDI5cXM3LUM0aTNSQUtzLWpRXzZsNmFCb1d2Tjd2Q1liMjN0UTVwcEhaSHFjOW82V2ZhQndtLXhxRjFzNDV2YmZ1YzlZQ0R3bzIzdEYyNFQwdlE",
-   "source_id": "gnews_online",
-   "source_name": "Radio Times",
-   "domain": "radiotimes.com",
-   "published": "2026-11-20T11:01:30Z",
-   "fetched": "2026-11-20T22:19:25Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "68a1bc94c528daba2f612e97223624d439f93261",
-   "title": "GTA 6 has a hidden first-person mode waiting to be unlocked - here's how",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOG0wWGJMbTRUYXpNcHU5MFRmNmtxVTg4V09QbDZtdTVSTE84aXp5a1A0S1o0T3hGWmQ5VVNtbnRwMzd3Q25nZExDbWxzTmV5d05kaElMVGpiSTNtRklsZE9hQVBUZnVxSFBpejUtQUdmV0NUcGtfWDF5S0xlTlI5SGIzYTg0RXdhMUNnUmhmdw",
-   "source_id": "gnews_online",
-   "source_name": "GAMINGbible",
-   "domain": "gamingbible.com",
-   "published": "2026-11-20T10:30:00Z",
-   "fetched": "2026-11-20T15:28:03Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "3ce33364a1b6bd13f3b5de46644e588e16eb91a8",
-   "title": "Rockstar Targets 2027 for GTA 6 Online Multiplayer Launch",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pelJpVElaVy1rRTE0RVlEckIwUjJ6YV9XVnhhQ2Frczk5NE55QWlHaWxrZE1xdWtQNWVKMElJYWpDdjZRVDVJTVBpcGNLTG5ieXUzcXRCTnFfenBPSUdxcWxnUzNiMl9RVHRacVBn",
-   "source_id": "gnews_online",
-   "source_name": "Demokratis.co.id",
-   "domain": "demokratis.co.id",
-   "published": "2026-11-20T08:04:43Z",
-   "fetched": "2026-11-20T15:28:03Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 60,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "7cd978246821a56531b16b51401898e638777d30",
    "title": "Grand Theft Auto VI Shatters Entertainment Box Office Records with $3.79 Billion in Day One Retail Sales",
    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPb2pVeGgtM1N3LXlGOGFWM1NJZThpVDV0eUtmMF9aZ0xDZ2dCZl96Q2liMmZSRXZtWjhDNmFqejdKTFBoOEFRb3FvUmIyRk5nbGd2TGdwYUo2ZnRtWHZNaHNNUlBtT2FRbk43SXNXUDlEOVFSMy0tdUp0eFE0SER5QzRtNmN1YXdEMmlyVV9mM3dpVHVyUC01RnI3aHFpTnE5UDVxamNndUcxUGMta3J6em5VeFFYbUdEa1BPU3NYMVZVNTJqbDRvT1N5WUpJRmFsU3Zab043OWlFNVZVTEFmS2xTNW9pdHZGaWxVeHlrVHlBbWlickE",
@@ -8396,42 +8420,6 @@
    "lang": "en",
    "also_on": [],
    "priority": 4
-  },
-  {
-   "id": "1457ce5da25766e2ee80de5c77bf4b8e3bbe58d6",
-   "title": "When Is GTA 6 Coming to PC? Online Release Date Explained",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14OEtkT2NaVExKUEdXS0xUNHZwMFkzdGdPdzJuUDhTV3pYaEZSWm5Gdk9SVllPb1ZjcWE2SHd0RW82YUNyNWVuemJXTVlBa3BFMmZCTkM2VjdRdzRQZEl1NnplQ0dNemRBNEZIU0ZB",
-   "source_id": "gnews_online",
-   "source_name": "VICE",
-   "domain": "vice.com",
-   "published": "2026-11-20T08:00:00Z",
-   "fetched": "2026-11-28T18:28:59Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "data"
-   ],
-   "score": 10,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "9d7b4a8a77bd37481b4f0bc517a04f177b3e8599",
-   "title": "Here's Everything GTA+ Gets You In GTA 6: Is It Worth $8 A Month?",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSdkZnU2RuQkRlaV9zTEpFQy13U0FFSHZzSW95MEJ3emRTWHFuOUdzbmlpcjNTcUZoc3dERk1Ndmo0eEFGclViU0ZpaWdhUXh0bmFZa0FrWmN4eS1tYzlhWnNTZDR3VE95NTQtMnRWdjBGMnBrX1YyZDQ1bE8",
-   "source_id": "gnews_online",
-   "source_name": "Engadget",
-   "domain": "engadget.com",
-   "published": "2026-11-20T08:00:00Z",
-   "fetched": "2026-12-01T23:32:39Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
   },
   {
    "id": "050f36983c4397e8824dd733aa1fc6f7f6080fec",
@@ -8563,6 +8551,23 @@
    "domain": "businesswire.com",
    "published": "2026-11-19T08:00:00Z",
    "fetched": "2026-12-01T04:52:56Z",
+   "excerpt": "",
+   "tag": "OFICIAL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": 4
+  },
+  {
+   "id": "6d79d029d3cf8a068539f47e14cf69c5388e0bf5",
+   "title": "Grand Theft Auto VI erscheint am 19. November 2026",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaC1jMVM1cFJURFdRY2NZNC1aTUs2bVR4VGoxRWl2WmVtQm5FUkdaajJnaXlFMXhrT0lWckZBbllSLWNqODdlZjhDTU0zNWREb29FRWJSejg4RUF0WGkyT3cxMm1GUTFPS3FHNHpYemx3V0dBRWNzR21MX3ZleWg2aW1xSmVwSWd6aFJDUUgyU0pZWW5vOFlvaFNMQWZlZlhFTmJrRXJOV0pfX2ZqOEc3MldaZEdYYTROZXVTNTVn",
+   "source_id": "rockstar_gnews",
+   "source_name": "Rockstar Games",
+   "domain": "rockstargames.com",
+   "published": "2026-11-19T08:00:00Z",
+   "fetched": "2026-12-23T20:53:12Z",
    "excerpt": "",
    "tag": "OFICIAL",
    "topics": [],
