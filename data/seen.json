@@ -2,22 +2,9 @@
  "version": 1,
  "push_ready": true,
  "cache": {
-  "discourse:https://forum.cfx.re:announcements": "https://forum.cfx.re/c/cfxre-announcements/66.rss",
-  "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
+  "discourse:https://forum.cfx.re:announcements": "https://forum.cfx.re/c/cfxre-announcements/66.rss"
  },
  "items": {
-  "a3907a13b46ae1fcb3902a3685b605f70b162b13": {
-   "t": "Grand Theft Auto 6 Has an Almost Impossible Task Ahead of It, And GTA Online Is the Reason",
-   "first_seen": "2026-11-23T06:18:36Z",
-   "p": null,
-   "pending": false
-  },
-  "6ca2a300a9c8155777e732f2173e024f52465557": {
-   "t": "GTA 6's casino and go-karts aren't open, but are they really coming soon?🙏",
-   "first_seen": "2026-11-23T06:18:36Z",
-   "p": null,
-   "pending": false
-  },
   "db76031949db4586768a8509fa89be32bfd49425": {
    "t": "Will GTA 6 easily win Game of the Year 2026?",
    "first_seen": "2026-11-23T18:30:24Z",
@@ -2946,6 +2933,37 @@
   "bf001efe9eeac5e5bcbe6c1d51b80f8566691812": {
    "t": "GTA 6 Online Faces A Big Problem With New Age Verification Laws",
    "first_seen": "2026-12-22T21:27:28Z",
+   "p": null,
+   "pending": false
+  },
+  "b7779a549928963642739c967f7d29585c194463": {
+   "t": "GTA 6 Online Crossplay Leak: 12 Co-op Setups, 1 Denial",
+   "first_seen": "2026-12-23T07:51:35Z",
+   "p": null,
+   "pending": false
+  },
+  "a66177a9be2e92d83ac6805b4f6f7addcb07302d": {
+   "t": "Is Liberty City coming to GTA 6? Rockstar hasn't said, but players found a hidden district",
+   "first_seen": "2026-12-23T07:51:35Z",
+   "p": null,
+   "pending": false
+  },
+  "1d7092e13c9ec7872fec0f999779ff298b30afa4": {
+   "t": "Is GTA 6 getting five new story chapters in January? Rockstar hasn't announced any expansion",
+   "first_seen": "2026-12-23T07:51:35Z",
+   "p": null,
+   "pending": false
+  },
+  "bd6fed3335a10d59d40dd4b4ea78fe337ed89751": {
+   "t": "The 6 things we want most from GTA 6 Online",
+   "first_seen": "2026-12-23T07:51:35Z",
+   "p": 3,
+   "pending": false,
+   "notified": "2026-12-23T07:51:35Z"
+  },
+  "ccce9e59fe25b34bc5c80f91d50079d00a0a37f5": {
+   "t": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working",
+   "first_seen": "2026-12-23T07:51:35Z",
    "p": null,
    "pending": false
   }
