@@ -2,7 +2,8 @@
  "version": 1,
  "push_ready": true,
  "cache": {
-  "discourse:https://forum.cfx.re:announcements": "https://forum.cfx.re/c/cfxre-announcements/66.rss"
+  "discourse:https://forum.cfx.re:announcements": "https://forum.cfx.re/c/cfxre-announcements/66.rss",
+  "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
   "db76031949db4586768a8509fa89be32bfd49425": {
@@ -2964,6 +2965,24 @@
   "ccce9e59fe25b34bc5c80f91d50079d00a0a37f5": {
    "t": "Rockstar Reveals It Tried to Have GTA 6's Endgame Extend Past the Final Mission, but It Wasn't Working",
    "first_seen": "2026-12-23T07:51:35Z",
+   "p": null,
+   "pending": false
+  },
+  "efcfe7361d979e78e4060872461fbe8c7ba68f46": {
+   "t": "GTA 6 Online Datamine: 4 Claims, 0 Rockstar Quotes",
+   "first_seen": "2026-12-23T15:35:40Z",
+   "p": null,
+   "pending": false
+  },
+  "e2585060e436cee4ac8cfca844c5344334fd89fa": {
+   "t": "What Malaysian Gamers Want From GTA 6 Online and Multiplayer Features",
+   "first_seen": "2026-12-23T15:35:40Z",
+   "p": null,
+   "pending": false
+  },
+  "6c3579b9fd359030addf09f64c82c9103026ec75": {
+   "t": "GTA 6 online leak teases multiplayer feature fans have wanted for years",
+   "first_seen": "2026-12-23T15:35:40Z",
    "p": null,
    "pending": false
   }
