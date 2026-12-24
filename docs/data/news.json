@@ -1,7 +1,24 @@
 {
- "generated_at": "2026-12-24T01:13:34Z",
+ "generated_at": "2026-12-24T07:30:10Z",
  "count": 500,
  "items": [
+  {
+   "id": "cbcd333bd28f51169da81707fa5d24b730c8af46",
+   "title": "Unofficial GTA VI PC layer Vodka gets a 0.9.2 launcher with mod profiles, one day after Take-Two's takedown",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxORmFDNkh4ZnB0QXJpUGJKT3RGdXhacTlIdVdTOEphdTZlNVJkanNCQ1pic1FkX1BSZWdzYURJS2RUcGMxLTdQdHprdzM2a2ZldFBkeUJ1X2Nrc2RBcWZMby1LRFhldmdTWkxWZlZWZFFXYmlTeU5OMzd6SF9HaDk4TEpnRUdqNThQOV9HY2FMd2lOUnloU2VqSVlVc2YwelJaTXhBSnM1TEJhU3N5N2VJT2Z1RGFFSWhDRTQ5TTlST1lJYkdnV3hrZEFMUmFXZ1R4TjBveWxibDBQaUFOYkdWNHdBTV9RQQ",
+   "source_id": "gnews_online",
+   "source_name": "Notebookcheck",
+   "domain": "notebookcheck.net",
+   "published": "2026-12-24T04:34:00Z",
+   "fetched": "2026-12-24T07:30:10Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "c2bec0951d737e944e67907a96c164ba54da6363",
    "title": "Take-Two's Latest DMCA Notice Knocks GTA 6 PC Port \"Vodka\" Off GitHub",
@@ -22,6 +39,26 @@
    "priority": null
   },
   {
+   "id": "9f22b8cc77043d73014ed58bd61674d8345a8d85",
+   "title": "SixM, mod multijogador de GTA 6, será lançado antes de GTA Online, com roleplay no estilo do FiveM",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONWMxdWtPTjhoU0ZMRURnYmZ1bGxkajg0ckdVYkxSSHE0NGVuTzZ2MmVoakZwMGctMWNkRVdwUzUybUgxMXBoZDgwY2dLcHdTeWJzektYVS1oZjRJcnRQeHBMdkFBSjgxRXVzcks3WWF5SkNnM3JOMlZYUk11eXBKVVBjV2RkdEdMbFdDcXRJUzk3NS1QR0doUFBxWnNtWURUZm9Iam5vQUtmdllleVpjMUs4Y2hId2pDODZmQUJIaXlkQUFaMlMzY2hBelFwMGtUMHNfVTUxdzI",
+   "source_id": "gnews_pt",
+   "source_name": "Notebookcheck.info",
+   "domain": "notebookcheck.info",
+   "published": "2026-12-23T23:34:00Z",
+   "fetched": "2026-12-24T07:30:10Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "rp",
+    "online"
+   ],
+   "score": 100,
+   "lang": "pt",
+   "also_on": [],
+   "priority": null
+  },
+  {
    "id": "c1eef273464170ff19cc52096ea7bd83d955548d",
    "title": "GTA 6 PC port emerges online as Rockstar Games wages war against unofficial projects",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQl9GQ3RXdlFWbGp4VlBlRmt5MjBBWWozZWxrVjdfQ3NWS1NTai1SLXJJWWZZV2Vad1lOOEFMRFJHeXlmZ3FBRXRZY1VSb0RlTlJaOXE5S0tpay1MN25oSDFVQWhEcHM0S2Q0ajdnRzdQR2JkajJCLXZnM3Z0MktBT1kyQmZIZVNCMWhOQWpGWkVZYTNvX3ZTVTFhSExqTFp4dWlPZk8tLUtjTTFsRmF2VFRQeFNpb1VvUHBkcmNNMlU0dnM0Tm1n",
@@ -36,6 +73,26 @@
     "pc"
    ],
    "score": 20,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "44c754205cca14dac7cbd94d712463ddb0e5129a",
+   "title": "La mod multiplayer SixM per GTA 6 uscirà prima di GTA Online, con gioco di ruolo in stile FiveM",
+   "url": "https://www.notebookcheck.it/La-mod-multiplayer-SixM-per-GTA-6-uscira-prima-di-GTA-Online-con-gioco-di-ruolo-in-stile-FiveM.1487545.0.html",
+   "source_id": "bing_fivem",
+   "source_name": "Notebookcheck.it",
+   "domain": "notebookcheck.it",
+   "published": "2026-12-23T18:26:00Z",
+   "fetched": "2026-12-24T07:30:10Z",
+   "excerpt": "I porting di GTA 6 per PC offrono sempre più vantaggi, come il supporto alle mod multigiocatore. La beta di SixM si basa su FiveM e propone dinamiche di gioco di ruolo definite da script personalizzat ...",
+   "tag": "RUMOR",
+   "topics": [
+    "rp",
+    "online"
+   ],
+   "score": 70,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -77,6 +134,25 @@
     "online"
    ],
    "score": 100,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "c8bbd871e4a0fadb7baf38ae5239ba947f7376b6",
+   "title": "GTA 6 İçin FiveM Benzeri SixM Modu Duyuruldu",
+   "url": "https://www.merlininkazani.com/gta-6-icin-fivem-benzeri-sixm-modu-duyuruldu-haber-265307",
+   "source_id": "bing_fivem",
+   "source_name": "merlininkazani",
+   "domain": "merlininkazani.com",
+   "published": "2026-12-23T16:00:00Z",
+   "fetched": "2026-12-24T07:30:10Z",
+   "excerpt": "GTA 6'nın resmi çevrim içi modu beklenirken FiveM'den ilham alan SixM projesi, oyunculara Leonida'da kendi çok oyunculu deneyimlerini oluşturma fırsatı sunacak.",
+   "tag": "RUMOR",
+   "topics": [
+    "rp"
+   ],
+   "score": 40,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -200,17 +276,17 @@
    "source_id": "gnews_online",
    "source_name": "PC Gamer",
    "domain": "pcgamer.com",
-   "published": "2026-12-23T00:23:10Z",
-   "fetched": "2026-12-23T07:51:35Z",
-   "excerpt": "The 6 things we want most from GTA 6 Online PC Gamer GTA 6 Online leak suggests Rockstar has big plans for multiplayer and monetization Digital Trends GTA 6 Online Might Finally Bring PS5 and Xbox Players Together, Per Datamine TechPowerUp",
+   "published": "2026-12-23T00:18:56Z",
+   "fetched": "2026-12-24T07:30:10Z",
+   "excerpt": "",
    "tag": "CREDIVEL",
    "topics": [
     "online"
    ],
-   "score": 72,
+   "score": 36,
    "lang": "en",
    "also_on": [],
-   "priority": 3
+   "priority": null
   },
   {
    "id": "ccce9e59fe25b34bc5c80f91d50079d00a0a37f5",
@@ -8296,102 +8372,6 @@
    "priority": 4
   },
   {
-   "id": "253b32499a5e7a440bcfc00f227a3f319923addd",
-   "title": "A Guide to The Best Way To Play GTA 6, According To Rockstar",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVlZzb3VwX0pvQjdDci1raXFGaURhUmlQaWJPZ0FEb1FOTDF4YzBaeFZPTk5LUGhJbTFVVTZCNFVKaDVmSDBSQld5b2ZDdkM0WVJSbXlKaEhpTGM3WWxjQklwbWdSOUZHWGtfSTUwaFpVOXNwNmZucVo0VXpsYnRzTWZhZ0xqcEdJUGJOVnVBVm5BUTJrZUctbzZpTlZOc1MzY25Jc0pwZVh0MzdNUDN0dG90WjJKSWFvTzdMQV9TQWdhRTA",
-   "source_id": "gnews_online",
-   "source_name": "Kotaku",
-   "domain": "kotaku.com",
-   "published": "2026-11-21T08:00:00Z",
-   "fetched": "2026-12-04T19:02:18Z",
-   "excerpt": "",
-   "tag": "CREDIVEL",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "8594aad9d9985bfabcebcfb14672b733f44af0b2",
-   "title": "GTA 6 devs share the process of crafting every individual NPC and the world they inhabit",
-   "url": "https://www.msn.com/en-us/gaming/rockstar-games/gta-6-devs-share-the-process-of-crafting-every-individual-npc-and-the-world-they-inhabit/ar-AA2hW1kG",
-   "source_id": "bing_rp",
-   "source_name": "TechRadar on MSN",
-   "domain": "msn.com",
-   "published": "2026-11-21T08:00:00Z",
-   "fetched": "2026-11-21T18:09:57Z",
-   "excerpt": "Rockstar Games has shared its process for designing Grand Theft Auto 6's impressive collection of NPCs and how it made them authentic to Leonida.",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "d13cc656a79aefa7d0d654e38406929b758544fe",
-   "title": "GTA 6 Online Release Has Players Worried For One Big Reason",
-   "url": "https://gamerant.com/gta-6-online-player-count-fps-issues",
-   "source_id": "bing_online",
-   "source_name": "Game Rant",
-   "domain": "gamerant.com",
-   "published": "2026-11-21T07:30:00Z",
-   "fetched": "2026-11-21T18:09:57Z",
-   "excerpt": "Players are sharing their concerns about GTA 6 Online's release before it has even been announced for one major reason.",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 30,
-   "lang": "en",
-   "also_on": [
-    "opencritic.com",
-    "msn.com"
-   ],
-   "priority": null
-  },
-  {
-   "id": "230ef6e955584c1ef19cd9b70965bb2206d83598",
-   "title": "GTA 6 PC Release Date And GTA 6 Online: What We Know So Far",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeGZUYml4Q1hVWldZd0xiWmZEMXZ6RXViX0xiYTBubmFpRGI0c3lpLVp1Z3FfQWdjWm5hNkMzQjdOUldaSWdjdU0wUlUyc3pUNlprUmpRSjhfU3YzT0tGa01QUi1zcXloNXk4bUg3VjVJNldqb1hTbEdrQmxEdTdpcEVOUmF3UHBJZm9uWkFDMS1LcjA5YjVZV0E0Z1A2d9IBqwFBVV95cUxPOFJNdXhpcmVnb0RGRFo2bjFGWnpVcl9FY2c2eldIV196Y2hSV2tEWTZnLVh4eml2NlNzc1hObkxzMmM2VFlqek9YT25DOGdRdUctV2lEV1QyM1NSa0o4WUFSNEszTC0tNm9NVFViV3N2dzBDbmtIRDVxN3RmV2JaWm9lb3BOYnExUGo1RDloWWtpY2pLYlEyMEFIRWFmdWhrYzFKazJqNmEwMFU",
-   "source_id": "gnews_online",
-   "source_name": "Esquire India",
-   "domain": "esquireindia.co.in",
-   "published": "2026-11-21T05:15:48Z",
-   "fetched": "2026-11-21T11:26:53Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "online",
-    "pc",
-    "data"
-   ],
-   "score": 60,
-   "lang": "en",
-   "also_on": [
-    "thesun.co.uk"
-   ],
-   "priority": null
-  },
-  {
-   "id": "671f5a9071860ff61024a66bc7baff5f8c70c3f9",
-   "title": "GTA 6 Is Reportedly Tackling the Male Loneliness Epidemic — and What New Research Says About It",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWi01QUdvZzR3X0hoX1lVVE12enYtVktqUTFoNW9MRFRMV2s4clJ4RFpreW5iSjFNZmJDcTBELTNPR2J2aTlLVnY0TDBLMk1kdXZDOGRWd3NZNTZWTHRrbUQ0NE8xcnFvZnc5enJ4U0VQWkVtdG93UE5TZzhxdkhfQU1PZEFVVmgy",
-   "source_id": "gnews_online",
-   "source_name": "Latin Times",
-   "domain": "latintimes.com",
-   "published": "2026-11-21T04:26:21Z",
-   "fetched": "2026-11-21T11:26:53Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "04e10a9d84e06ee6c37da00612f37ee6754a07cd",
    "title": "Official PlayStation Podcast Episode 553: Peak Gaming",
    "url": "https://blog.playstation.com/2026/11/20/official-playstation-podcast-episode-553-peak-gaming",
@@ -8572,6 +8552,23 @@
    "domain": "rockstargames.com",
    "published": "2026-11-19T08:00:00Z",
    "fetched": "2026-12-23T20:53:12Z",
+   "excerpt": "",
+   "tag": "OFICIAL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": 4
+  },
+  {
+   "id": "e0232250d6929f0d27a9f5d9df303522bddfc167",
+   "title": "Grand Theft Auto VI is Now Set to Launch November 19, 2026",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSF9TN0lKZGxUMkdlSlpmV0Z2OTNoaWJUcGdfWm9ORnYwODFlMGdVTTZFeFhqMzlNdVl0X1NkRU1pWW9uNTRlRXBhVTdHMDZ4OFNpdVBoQWJDWFVDVGxyV291bk8xUkZlVm1yZnZzT0xpdzlTMXJLQmRFV2NTZm9LVUJFZFRxZ2N3WmNhLVVHemhpT0x1NFpUUkJvNkw3Qnc1UzVzbThhWHhUMUVjUW93R0pPVjNGYVhCVExFX3h4TnpoNlNYeEpzbVhWbE5tWkMzMTdB",
+   "source_id": "rockstar_gnews",
+   "source_name": "Rockstar Games",
+   "domain": "rockstargames.com",
+   "published": "2026-11-19T08:00:00Z",
+   "fetched": "2026-12-24T07:30:10Z",
    "excerpt": "",
    "tag": "OFICIAL",
    "topics": [],
