@@ -2,33 +2,10 @@
  "version": 1,
  "push_ready": true,
  "cache": {
-  "discourse:https://forum.cfx.re:announcements": "https://forum.cfx.re/c/cfxre-announcements/66.rss"
+  "discourse:https://forum.cfx.re:announcements": "https://forum.cfx.re/c/cfxre-announcements/66.rss",
+  "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "fcfd69f575fd54064be41a25a92e4ebd634341d6": {
-   "t": "GTA 6 no PC | Rockstar derruba projeto pirata de port",
-   "first_seen": "2026-11-24T14:46:55Z",
-   "p": null,
-   "pending": false
-  },
-  "b3f513009349a55b0e6bdee8b0f36b34edd4054b": {
-   "t": "Criador de port de GTA 6 para PC abandona projeto após suposta intervenção da Rockstar",
-   "first_seen": "2026-11-24T14:46:55Z",
-   "p": null,
-   "pending": false
-  },
-  "b7b5fd0a9cc85ca929f809da3c96ed0607c69b7f": {
-   "t": "Rockstar derruba servidor que tentava criar port de GTA 6 para PC",
-   "first_seen": "2026-11-24T14:46:55Z",
-   "p": null,
-   "pending": false
-  },
-  "bc28fbe62c6a5ecad165f970ccb16cc20398b5c1": {
-   "t": "'Grand Theft Auto 6' somehow exceeds expectations",
-   "first_seen": "2026-11-24T14:46:55Z",
-   "p": null,
-   "pending": false
-  },
   "21f142aad64fe1f16d4057c827b9a2ed70c6f058": {
    "t": "'GTA 6' on PC update: What we know about when it releases",
    "first_seen": "2026-11-24T23:40:15Z",
@@ -2853,6 +2830,30 @@
    "t": "Grand Theft Auto VI is Now Set to Launch November 19, 2026",
    "first_seen": "2026-12-24T07:30:10Z",
    "p": 4,
+   "pending": false
+  },
+  "3b7f7a19d347f909a00203489b470d3637c2ecbd": {
+   "t": "GTA 6: SixM marca para hoje beta de roleplay com até 512 por servidor",
+   "first_seen": "2026-12-24T15:03:14Z",
+   "p": null,
+   "pending": false
+  },
+  "9012d9c7af93ad18104c19f4b1b20e5688c20ea0": {
+   "t": "GTA 5 PS3 online shutdown and GTA 6",
+   "first_seen": "2026-12-24T15:03:14Z",
+   "p": null,
+   "pending": false
+  },
+  "7eacaccd3149cbf0f14070f8087883e503e9a15b": {
+   "t": "What is SixM? Unofficial GTA 6 multiplayer mod promises FiveM-style 512-player roleplay before GTA Online",
+   "first_seen": "2026-12-24T15:03:14Z",
+   "p": null,
+   "pending": false
+  },
+  "dbb376f17638f094e999e2e356b66cfadfb4a939": {
+   "t": "SixM GTA 6 multiplayer mod starts beta ahead of official online launch",
+   "first_seen": "2026-12-24T15:03:14Z",
+   "p": null,
    "pending": false
   }
  },

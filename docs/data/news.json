@@ -1,7 +1,26 @@
 {
- "generated_at": "2026-12-24T07:30:10Z",
+ "generated_at": "2026-12-24T15:03:14Z",
  "count": 500,
  "items": [
+  {
+   "id": "3b7f7a19d347f909a00203489b470d3637c2ecbd",
+   "title": "GTA 6: SixM marca para hoje beta de roleplay com até 512 por servidor",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBeXNfejJoeGczNFRuazdxM1hLVzdwSHFIdlFMcXRTY083M1FLMklWYUpwOWpaUFhIdG9FZTBxNDhndDE3RnN1WmZmSEN1MXpjdndrbm1Qckw3bmUweGM4WEp5R1NWTnh4YkJ5bmRuNU11RU11Q0JsSEFRTQ",
+   "source_id": "gnews_pt",
+   "source_name": "Mobile Bit",
+   "domain": "mobilebit.com.br",
+   "published": "2026-12-24T10:46:28Z",
+   "fetched": "2026-12-24T15:03:14Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "rp"
+   ],
+   "score": 40,
+   "lang": "pt",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "cbcd333bd28f51169da81707fa5d24b730c8af46",
    "title": "Unofficial GTA VI PC layer Vodka gets a 0.9.2 launcher with mod profiles, one day after Take-Two's takedown",
@@ -15,6 +34,46 @@
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "9012d9c7af93ad18104c19f4b1b20e5688c20ea0",
+   "title": "GTA 5 PS3 online shutdown and GTA 6",
+   "url": "https://www.msn.com/en-us/news/other/gta-5-ps3-online-shutdown-and-gta-6/vi-AA2k2x2Y",
+   "source_id": "bing_rp",
+   "source_name": "SomeOrdinaryGamers on MSN",
+   "domain": "msn.com",
+   "published": "2026-12-24T02:41:41Z",
+   "fetched": "2026-12-24T15:03:14Z",
+   "excerpt": "Mutahar looks at Grand Theft Auto 5's PlayStation 3 online shutdown and what it suggests about Rockstar's next game. He also talks about GTA 5's sales run, the role-play community, and why GTA 6 still ...",
+   "tag": "RUMOR",
+   "topics": [
+    "rp"
+   ],
+   "score": 40,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "7eacaccd3149cbf0f14070f8087883e503e9a15b",
+   "title": "What is SixM? Unofficial GTA 6 multiplayer mod promises FiveM-style 512-player roleplay before GTA Online",
+   "url": "https://timesofindia.indiatimes.com/sports/esports/gta/what-is-sixm-unofficial-gta-6-multiplayer-mod-promises-fivem-style-512-player-roleplay-before-gta-online/articleshow/137009432.cms",
+   "source_id": "bing_rp",
+   "source_name": "The Times of India",
+   "domain": "timesofindia.indiatimes.com",
+   "published": "2026-12-24T01:11:00Z",
+   "fetched": "2026-12-24T15:03:14Z",
+   "excerpt": "Hosts run servers on Windows, Linux or a virtual private server. Lua scripts let owners create missions and role-play activities. Players register for an account and use a launcher to join.",
+   "tag": "RUMOR",
+   "topics": [
+    "rp",
+    "servidores",
+    "online"
+   ],
+   "score": 100,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -34,6 +93,25 @@
     "pc"
    ],
    "score": 20,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "dbb376f17638f094e999e2e356b66cfadfb4a939",
+   "title": "SixM GTA 6 multiplayer mod starts beta ahead of official online launch",
+   "url": "https://arynews.tv/sixm-gta-6-multiplayer-mod-starts-beta-ahead-of-official-online-launch",
+   "source_id": "bing_rp",
+   "source_name": "ARY News",
+   "domain": "arynews.tv",
+   "published": "2026-12-23T23:37:00Z",
+   "fetched": "2026-12-24T15:03:14Z",
+   "excerpt": "Many Rockstar fans are excited about the rumored next GTA Online. Some unofficial GTA 6 PC projects are already trying out ...",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 60,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -689,26 +767,6 @@
    "also_on": [
     "androidheadlines.com"
    ],
-   "priority": null
-  },
-  {
-   "id": "6f7d8dc8f91f89ec0bb939737129a62e63a8ac8e",
-   "title": "GTA 6 Online Release Date: 6+ Months Away?",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWlXMncwa3JVZl9ILXZydXg5SmxjTFpCNFd2Z3RaQmxYaVZVTGFXSXIySVJuNklHRk5uRlkzOE9CXy10S0dzZV96RklJUm5jYk5zSFVlY2JlVndYb1BtWWF2eXdRYUg1ekNva0pHWkhlaHE0RnB0S19RNktyTUNzQ0thUlVUOW90UnVMbUVWYmp0QQ",
-   "source_id": "gnews_online",
-   "source_name": "shattered.io",
-   "domain": "shattered.io",
-   "published": "2026-12-21T08:00:00Z",
-   "fetched": "2026-12-23T15:35:40Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "online",
-    "data"
-   ],
-   "score": 40,
-   "lang": "en",
-   "also_on": [],
    "priority": null
   },
   {
@@ -1451,8 +1509,8 @@
    "source_id": "rockstar_gnews",
    "source_name": "Rockstar Games",
    "domain": "rockstargames.com",
-   "published": "2026-12-18T08:54:47Z",
-   "fetched": "2026-12-24T01:13:34Z",
+   "published": "2026-12-18T08:54:46Z",
+   "fetched": "2026-12-24T15:03:14Z",
    "excerpt": "",
    "tag": "OFICIAL",
    "topics": [],
@@ -2199,6 +2257,26 @@
     "online"
    ],
    "score": 30,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "6f7d8dc8f91f89ec0bb939737129a62e63a8ac8e",
+   "title": "GTA 6 Online Release Date: 6+ Months Away?",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWlXMncwa3JVZl9ILXZydXg5SmxjTFpCNFd2Z3RaQmxYaVZVTGFXSXIySVJuNklHRk5uRlkzOE9CXy10S0dzZV96RklJUm5jYk5zSFVlY2JlVndYb1BtWWF2eXdRYUg1ekNva0pHWkhlaHE0RnB0S19RNktyTUNzQ0thUlVUOW90UnVMbUVWYmp0QQ",
+   "source_id": "gnews_online",
+   "source_name": "shattered.io",
+   "domain": "shattered.io",
+   "published": "2026-12-15T08:00:00Z",
+   "fetched": "2026-12-24T15:03:14Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online",
+    "data"
+   ],
+   "score": 40,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -8280,74 +8358,6 @@
    "fetched": "2026-11-22T03:17:24Z",
    "excerpt": "",
    "tag": "CREDIVEL",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "3a461531253049fd6d775de1aa612743ba7b7a50",
-   "title": "Get ready for the GTA 6 launch. Discover release times, preload details, and if you can play early.",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeXVqXzhqQVJQWk5hZDVHWU9yTXBBbkZaYmlJVUFaWFE5OFQ1ZkpXaUh4c1lUVWJZQUtpWHZaX2ZTLVdER18wbGRTVkZ3MjE4UnlvNlR3VzlXSVQyb254ZU9OREdtMEMwRU5ZYXpyZWlJSXBFRlN2LUJNOUU4dkVKSHpyUjRHUVNYZ0ZxbHdhenl5Qk1xU3FXRnQ0czVSUTRneFcxSlpfLTZHTmJfTXk1ZkIzVERnd3NxbHBFSVBVSVg2WHczTFBUd25HdVVNVWtXNzZHR01lRU5mUGM",
-   "source_id": "gnews_online",
-   "source_name": "Facebook",
-   "domain": "facebook.com",
-   "published": "2026-11-21T15:22:11Z",
-   "fetched": "2026-11-21T18:09:57Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "4e9361e9844058505415c4f00dbf40599e24d124",
-   "title": "GTA 6 fans list every 'legitimate' complaint as GOTY gets reviewbombed",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVU1MOWFWWEFPYUFxX09FWS1sUGV4ZERFNC1VRUl2RGp6Ukc2VURod0p4SXNuaGFjMGx1T09BbDhLZWJBR3RmTFBPaVBFQ2h4bG9jbkR1NUthQVZvNXI2c3BJNE90dmRSa2I3eU83V0VfckdaZElRWGNMYWRMOUtKSGV4ajl4MFVrRlBuUUVxSTRxbGd2RTRCcGFDSkZBaW81WXNMZFRlak5zWE93M0R2Sm1PVXdpb1Fr",
-   "source_id": "gnews_online",
-   "source_name": "GAMINGbible",
-   "domain": "gamingbible.com",
-   "published": "2026-11-21T12:00:01Z",
-   "fetched": "2026-11-21T18:09:57Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "4c70a06a40758f88446cd39c6587b2387c12e162",
-   "title": "Your teen wants to play 'GTA 6'. Here's what to know.",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5La1NxNHM2U1dZUGh6WTlEMExnYU12RnFCejhwNkNqeUdqLXZGVXkyTGRYX2tFQnBHV3ZxNDRnQ2FTM1lzRWpPcC1IaVZEMnNYZjlVbGhVTDdtUmNjd2NKX3dwOVJia2piRUpNaXFIdEpnRTRJ",
-   "source_id": "gnews_online",
-   "source_name": "Mashable",
-   "domain": "mashable.com",
-   "published": "2026-11-21T10:09:37Z",
-   "fetched": "2026-11-24T04:04:53Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "370a9ea8acf7def9d6c7eac763998acbb62e387d",
-   "title": "GTA 6 guide: A full walkthrough of all our tips and advice on Vice City systems",
-   "url": "https://www.msn.com/en-us/news/other/gta-6-guide-a-full-walkthrough-of-all-our-tips-and-advice-on-vice-city-systems/ar-AA1xKIOG",
-   "source_id": "bing_fivem",
-   "source_name": "PC Gamer on MSN",
-   "domain": "msn.com",
-   "published": "2026-11-21T08:49:25Z",
-   "fetched": "2026-11-26T18:52:24Z",
-   "excerpt": "Everything we've learned after digging into GTA 6 for over 100 hours.",
-   "tag": "RUMOR",
    "topics": [],
    "score": 0,
    "lang": "en",
