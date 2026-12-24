@@ -1,7 +1,26 @@
 {
- "generated_at": "2026-12-23T20:53:12Z",
+ "generated_at": "2026-12-24T01:13:34Z",
  "count": 500,
  "items": [
+  {
+   "id": "c2bec0951d737e944e67907a96c164ba54da6363",
+   "title": "Take-Two's Latest DMCA Notice Knocks GTA 6 PC Port \"Vodka\" Off GitHub",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc2w0aVFrdzhMT2kxUFBVbDR6SjdDaTJJQWtfcWRwLTg2dFBEemdRU2R6SWxSOWIyZGZNNFBIaVAwTW9faVhwOC1iQkc4eVNCb2oyMHRkNXpKcWQ2QnRwYjRvbEk4UC1Jd05KZ0ZOWkZTOWNmQzhfby1RbWxhVGExZXU1NVU2QTNDS2xWcnc0Ukx0UmFfcGJkMkdtSk9XNVRreGkw0gGoAUFVX3lxTE1kWUgyalg1aTdPWTVsdWl2RjBDa3NGcnVHdFBZRTJuMFFVU1hZME8zcnJRMlNtbE01eEhYX051Qk00UWpLVDdUaUhqSEkyV3pJS1ZtdGkxRGFFemY2azJDOVVkZHNiOWpPSXV0YUxKeXZrTWV6RGh5SldueUtjQ1NHMkdYNEV2a2hCR0FhN09UTXNWSUNBeGdNR3g3N1VxWURXeUFvYW80Wg",
+   "source_id": "gnews_online",
+   "source_name": "TechPowerUp",
+   "domain": "techpowerup.com",
+   "published": "2026-12-23T23:38:35Z",
+   "fetched": "2026-12-24T01:13:34Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "pc"
+   ],
+   "score": 20,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "c1eef273464170ff19cc52096ea7bd83d955548d",
    "title": "GTA 6 PC port emerges online as Rockstar Games wages war against unofficial projects",
@@ -39,6 +58,27 @@
     "opencritic.com",
     "imdb.com"
    ],
+   "priority": null
+  },
+  {
+   "id": "8b30dc50891c831fd5bccfbd51557418816a1b3a",
+   "title": "SixM GTA 6 multiplayer mod to release before GTA Online, with FiveM-like role-playing",
+   "url": "https://www.notebookcheck.net/SixM-GTA-6-multiplayer-mod-to-release-before-GTA-Online-with-FiveM-like-role-playing.1487509.0.html",
+   "source_id": "bing_rp",
+   "source_name": "Notebookcheck",
+   "domain": "notebookcheck.net",
+   "published": "2026-12-23T16:17:00Z",
+   "fetched": "2026-12-24T01:13:34Z",
+   "excerpt": "GTA 6 PC ports are gaining more advantages like support for multiplayer mods. The beta SixM builds on FiveM, with role-playing gameplay defined by custom scripts. Releasing on December 24th, its ...",
+   "tag": "RUMOR",
+   "topics": [
+    "rp",
+    "creator",
+    "online"
+   ],
+   "score": 100,
+   "lang": "en",
+   "also_on": [],
    "priority": null
   },
   {
@@ -1327,6 +1367,23 @@
    "lang": "en",
    "also_on": [],
    "priority": null
+  },
+  {
+   "id": "bfe42cbd4de27ef0a7b7f91cefa7f2f37c3e383e",
+   "title": "Grand Theft Auto VI Pre-Load Begins on November 10",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV01qNWxTR05wcEJVRnRuNHJTNHlfOGE3Sm1lZmRrLURpQm1HM3hPWURENVZUS0ZBak9tMkdEbExRMHJpNC1WYVAxcFZGX0RBOFhsRGd1aXpVa1ZXTDBENXlLWEFfOEZNQzRsMFpTUHZPVkNLSUhldEJBdnlwUjFyMkY1Zk1hdERHejVRcGk5WlJkNUM5T1Q2a0FtLVdfNnFWZGlHXzlLTndza2ljaF9mUmxTdEI",
+   "source_id": "rockstar_gnews",
+   "source_name": "Rockstar Games",
+   "domain": "rockstargames.com",
+   "published": "2026-12-18T08:54:47Z",
+   "fetched": "2026-12-24T01:13:34Z",
+   "excerpt": "",
+   "tag": "OFICIAL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": 4
   },
   {
    "id": "b9a061cf1f106fc03c738544c9986c6f74c100ba",
@@ -8335,40 +8392,6 @@
    "priority": null
   },
   {
-   "id": "2cc6d470bcd31d7845d8b7ece87d70ed09b1f5fa",
-   "title": "GTA 6 Has a Blockbuster Launch, Already Sold At Least 32.5 Million Copies",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeHVwR1BlamNmaFRqWjNlR3IzWlBoSWhXZDZWdTNiNTVJWndKQXRfenVOSzY4bVQ0S3E3U0xJT0hLelNqMTl6YlJRV3JCUGZtQjJJOU9mb0JQc3N1MlBEUkZSLTFHMHV1Q1RPQ0tTOHliaERyU3JGQkh0NDd4TEs3cnlGellTVmtjNXVuMEloT3p0VGRoM2RQZmRNTkNsTThPREUtckp5NXRPTnc",
-   "source_id": "gnews_online",
-   "source_name": "PCMag Middle East",
-   "domain": "me.pcmag.com",
-   "published": "2026-11-21T04:03:38Z",
-   "fetched": "2026-11-21T11:26:53Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "a015b8315f0acd723d0c6135fdb8d5f95953c670",
-   "title": "Streaming GTA 6? Turn this setting on so you don't get copyright strikes.",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhSlMtczVSbUdmbjcxaDRSc05PaFJQTnlkc0ZDNy1LTjNQTHp5Q2VHNERDRTl3UzlqYmluV0NMWl9zZDRWdkF0bmNNN0xCYjBYNTZuWjdnS09aLUZYbEhoRjlBM2hPeTNGNDFJSTdjcGYwcmF3SDVhakJxanM",
-   "source_id": "gnews_online",
-   "source_name": "Mashable",
-   "domain": "mashable.com",
-   "published": "2026-11-20T20:42:19Z",
-   "fetched": "2026-11-25T16:10:24Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "04e10a9d84e06ee6c37da00612f37ee6754a07cd",
    "title": "Official PlayStation Podcast Episode 553: Peak Gaming",
    "url": "https://blog.playstation.com/2026/11/20/official-playstation-podcast-episode-553-peak-gaming",
@@ -8384,25 +8407,6 @@
    "lang": "en",
    "also_on": [],
    "priority": 4
-  },
-  {
-   "id": "046937ae05cd99bae38f4e137394b6623f84604f",
-   "title": "GTA VI Roleplay – Future FiveM Support, Server Hosting & Requirements?",
-   "url": "https://forum.cfx.re/t/gta-vi-roleplay-future-fivem-support-server-hosting-requirements/5439461",
-   "source_id": "cfx_latest",
-   "source_name": "GTA VI Roleplay – Future FiveM Support, Server Hosting & Requirements?",
-   "domain": "forum.cfx.re",
-   "published": "2026-11-20T15:08:00Z",
-   "fetched": "2026-11-20T15:28:03Z",
-   "excerpt": "Hello Cfx.re Team and Community, My name is Joel, and I’m part of the project management team at ROAD66RP , a German roleplay community. We are currently developing our own RedM roleplay server for Red Dead Redemption 2. Alongside this project, we have already started planning…",
-   "tag": "RUMOR",
-   "topics": [
-    "rp"
-   ],
-   "score": 100,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
   },
   {
    "id": "7cd978246821a56531b16b51401898e638777d30",

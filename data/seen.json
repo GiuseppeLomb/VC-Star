@@ -2941,6 +2941,24 @@
    "first_seen": "2026-12-23T20:53:12Z",
    "p": 4,
    "pending": false
+  },
+  "c2bec0951d737e944e67907a96c164ba54da6363": {
+   "t": "Take-Two's Latest DMCA Notice Knocks GTA 6 PC Port \"Vodka\" Off GitHub",
+   "first_seen": "2026-12-24T01:13:34Z",
+   "p": null,
+   "pending": false
+  },
+  "8b30dc50891c831fd5bccfbd51557418816a1b3a": {
+   "t": "SixM GTA 6 multiplayer mod to release before GTA Online, with FiveM-like role-playing",
+   "first_seen": "2026-12-24T01:13:34Z",
+   "p": null,
+   "pending": false
+  },
+  "bfe42cbd4de27ef0a7b7f91cefa7f2f37c3e383e": {
+   "t": "Grand Theft Auto VI Pre-Load Begins on November 10",
+   "first_seen": "2026-12-24T01:13:34Z",
+   "p": 4,
+   "pending": false
   }
  },
  "initialized_at": "2026-11-03T19:40:10Z"
