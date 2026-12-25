@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:43:39Z",
+ "generated_at": "2026-12-25T20:15:42Z",
  "count": 500,
  "items": [
   {
@@ -20,18 +20,41 @@
    "priority": null
   },
   {
-   "id": "501a93f5629c577593008ab6c2f6bcfe4ee272b6",
-   "title": "'GTA 6' has snow, but there's a catch",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ia3pkN2xtdkpWMmRwMkJNMEFQdWF5LUNya3RueVRPMkdUSnNvY2F4T2xBOTczS1hyTVcwc1JQZVA5X0lMQ05tOFBlZHg2UTgyU3FMdDIySkYtcXktNnhkS0VHVzlvVEtyUlhtbQ",
-   "source_id": "gnews_online",
-   "source_name": "Mashable",
-   "domain": "mashable.com",
-   "published": "2026-12-25T12:54:30Z",
-   "fetched": "2026-12-25T14:43:39Z",
-   "excerpt": "",
+   "id": "3b3991d1272101160aa1e10ab30f1937f77e6827",
+   "title": "New Rockstar Trademark Hints at Major GTA 6 Online Features",
+   "url": "https://www.vice.com/en/article/gta-6-online-features-sixm-rockstar-trademark",
+   "source_id": "bing_online",
+   "source_name": "VICE",
+   "domain": "vice.com",
+   "published": "2026-12-25T06:09:00Z",
+   "fetched": "2026-12-25T20:15:42Z",
+   "excerpt": "A new Rockstar Games trademark for SixM hints at potential GTA 6 Online features, including custom multiplayer servers, mods and an online marketplace.",
    "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
+   "topics": [
+    "creator",
+    "online"
+   ],
+   "score": 100,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "b7867fa39fedfaba5f72e277009163605e0f014a",
+   "title": "Take-Two files SixM trademark, as GTA 6 Online PC mod with same name releases",
+   "url": "https://www.notebookcheck.net/Take-Two-files-SixM-trademark-as-GTA-6-Online-PC-mod-with-same-name-releases.1488529.0.html",
+   "source_id": "bing_rp",
+   "source_name": "Notebookcheck",
+   "domain": "notebookcheck.net",
+   "published": "2026-12-24T22:31:00Z",
+   "fetched": "2026-12-25T20:15:42Z",
+   "excerpt": "Take-Two could follow up on its FiveM acquisition with a role-playing sequel. Trademarks appeared in the US and UK for user-managed SixM servers. Before the rumored GTA 6 Online launch, multiplayer ...",
+   "tag": "RUMOR",
+   "topics": [
+    "rp",
+    "online"
+   ],
+   "score": 100,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -8341,25 +8364,6 @@
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "cc9b0c14c7ecfe36c3e0885f64e2be06bba83cef",
-   "title": "Rockstar’s GTA 6 modding rules: what is permitted and what is off limits",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTXVKQnpGSVY4TmViTWtCVUlUamFXRjdiRzA0YTZEbUpzMUtZYU9vVnI3cllQZGtzRjVDMnozYlhRZkRhYjR5eHZaQkk2YktWNzNYYlh6TndmODJlQm5pQnJoU3doMjBRX25BZVFiTWw5RzF4SXF2S0R3R3lvdm8weGtBcDlzSmlQQnZPZnpfTkNlaTQ1",
-   "source_id": "gnews_rp",
-   "source_name": "eGamers.io",
-   "domain": "egamers.io",
-   "published": "2026-11-22T08:00:00Z",
-   "fetched": "2026-12-23T20:53:12Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "creator"
-   ],
-   "score": 40,
    "lang": "en",
    "also_on": [],
    "priority": null
