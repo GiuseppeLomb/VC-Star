@@ -1,7 +1,48 @@
 {
- "generated_at": "2026-12-26T13:26:37Z",
+ "generated_at": "2026-12-26T18:16:43Z",
  "count": 500,
  "items": [
+  {
+   "id": "1d7431d41249543b31571b1c44cffe3401c1941a",
+   "title": "Take-Two registra marca SixM ligada a possíveis servidores de GTA 6 Online",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR3pNeGczOFNnWW1ZRjNuU0E0bml3UXlRVERMVmJKTWhIam9PN3MyZ2lPbnFnaFdqTXdHbDVlM20wbHBINTRNS1c2elV6OXp1XzI1RmtFOGlya3cxMS1vc3VhVF94Z0IyeTlrNmt6bjJZdFI4QUdVRGwtV1FzU25tVm9qT1F4M3c4QTJfNXUzMUlUbmRacjJWeU1pbnYwREJzUXBNUGJ2eTFONEdVU3c",
+   "source_id": "gnews_pt",
+   "source_name": "Critical Hits",
+   "domain": "criticalhits.com.br",
+   "published": "2026-12-26T14:08:47Z",
+   "fetched": "2026-12-26T18:16:43Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "pt",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "4b52cb0871b12b3ae5a9e37c017834d8db76a533",
+   "title": "Rockstar Games and Take-Two raise hopes for GTA 6 Online's roleplay servers after trademarking \"SixM\"",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZGMwSEk2a1lnWFhucVEzcFROZXJUSFdBQ1NjU3NWT3RJZlZzcnM2YnR5QjctUjFDR1h4VWNhc0xpcTFSaDdvNUV0Zm0wRTNXaXJ0MUV2M3VZT3dSX25kUUdHQ3hGNVI5dmdBSUt4cTVSa2F6bjlXcmJwX2ppR05lYmV5N1B4MTlRZHhiSGFaUUc1SmNCYVk5anh1NzRtV3lYWFdlR1EtaDhaekJock05R2Z3azlfQTBobGtQU0V4YmZ5bXNSR2ZjVXdfTDhxYk5uRXoyZUNEeTUyazY5NkVlQVhqRQ",
+   "source_id": "gnews_rp",
+   "source_name": "GamesRadar+",
+   "domain": "gamesradar.com",
+   "published": "2026-12-26T13:50:19Z",
+   "fetched": "2026-12-26T18:16:43Z",
+   "excerpt": "",
+   "tag": "CREDIVEL",
+   "topics": [
+    "rp",
+    "online"
+   ],
+   "score": 84,
+   "lang": "en",
+   "also_on": [
+    "msn.com"
+   ],
+   "priority": 3
+  },
   {
    "id": "501a93f5629c577593008ab6c2f6bcfe4ee272b6",
    "title": "'GTA 6' has snow, but there's a catch",
@@ -56,6 +97,70 @@
    "score": 40,
    "lang": "en",
    "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "796ae3f9dfd95dfe0bd68b74af3de0bf3435cfa9",
+   "title": "Rockstar's latest trademark confirms GTA 6 online is launching with a colossal new feature",
+   "url": "https://www.msn.com/en-gb/news/other/rockstars-latest-trademark-confirms-gta-6-online-is-launching-with-a-colossal-new-feature/ar-AA2knKwe",
+   "source_id": "bing_rp",
+   "source_name": "gamingbible.com on MSN",
+   "domain": "msn.com",
+   "published": "2026-12-26T08:00:02Z",
+   "fetched": "2026-12-26T18:16:43Z",
+   "excerpt": "GTA 6 Online is set to launch with a feature that took 10 years for GTA 5 to add!",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [
+    "gamingbible.com"
+   ],
+   "priority": null
+  },
+  {
+   "id": "1501da8fc797338bc7389c8f4ba8f6430f1a62d1",
+   "title": "GTA 6 Online Roleplay Gets Major Boost With New Trademark Filing",
+   "url": "https://www.techjuice.pk/gta-6-online-roleplay-gets-major-boost-with-new-trademark-filing",
+   "source_id": "bing_rp",
+   "source_name": "TechJuice",
+   "domain": "techjuice.pk",
+   "published": "2026-12-26T07:19:00Z",
+   "fetched": "2026-12-26T18:16:43Z",
+   "excerpt": "New SixM trademark hints at GTA 6 Online Roleplay and support for mods. Could Rockstar bring RP to consoles for the first time?",
+   "tag": "RUMOR",
+   "topics": [
+    "rp",
+    "creator",
+    "online"
+   ],
+   "score": 100,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "8cc3c43baa8470209aaa1b5c33b78e94042f4f52",
+   "title": "GTA 6 Online RP Gets Encouraging Update",
+   "url": "https://gamerant.com/gta-6-online-rp-trademark",
+   "source_id": "bing_rp",
+   "source_name": "Game Rant",
+   "domain": "gamerant.com",
+   "published": "2026-12-26T06:30:00Z",
+   "fetched": "2026-12-26T18:16:43Z",
+   "excerpt": "GTA 6 Online RP has received a very encouraging update, courtesy of a new trademark filed by Take-Two Interactive over the holiday period. Players have long speculated that GTA 6 Online would feature ...",
+   "tag": "RUMOR",
+   "topics": [
+    "rp",
+    "online"
+   ],
+   "score": 70,
+   "lang": "en",
+   "also_on": [
+    "opencritic.com"
+   ],
    "priority": null
   },
   {
@@ -171,6 +276,27 @@
    "score": 30,
    "lang": "en",
    "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "16824f7290cd43e6bccba9a74dcffadc8169fc11",
+   "title": "GTA 6 Online Features Potentially Uncovered In New Trademark Filing",
+   "url": "https://opencritic.com/news/42167/gta-6-online-features-potentially-uncovered-in-new-trademark-filing",
+   "source_id": "bing_rp",
+   "source_name": "opencritic",
+   "domain": "opencritic.com",
+   "published": "2026-12-25T16:01:00Z",
+   "fetched": "2026-12-26T18:16:43Z",
+   "excerpt": "Rockstar Games may have something rather interesting in store for GTA 6 players, and it could change how we spend our time in Leonida online.",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [
+    "screenrant.com"
+   ],
    "priority": null
   },
   {
@@ -1757,23 +1883,6 @@
    "priority": null
   },
   {
-   "id": "82cc654e7481d39c3dfe06e89f343da0552bbf96",
-   "title": "Best Mobile Games Like GTA 6—Open-World Mobile Games, Explained",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EQzlNYnF1QXg4ZGl5dHJ4UTQwQl9XME9FZWxiQmJUN2NRMlRrX1hDZDB6N28wdnlNVk4zbDNxQVBKaUZHSDhLTTRqeW5EZFVKdHFnU3htME9JZXd2RThLRDFPUmZUMVpRLWRMcVpnb0thcXZt",
-   "source_id": "gnews_rp",
-   "source_name": "Insider Gaming",
-   "domain": "insider-gaming.com",
-   "published": "2026-12-18T12:04:56Z",
-   "fetched": "2026-12-18T15:38:36Z",
-   "excerpt": "",
-   "tag": "CREDIVEL",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "dfe080c1df7314d43120a0288c54278f3f0e0340",
    "title": "GTA 6 Players May Have Found Evidence Of A Map Expansion",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tUlBteGNHaUhJcVZSSGs5VmZDRDB2WWpLZ202dG5Ock1GaC0xazgwZTFFaEFOVllaQ3JLRUc0MHA0Y2hhRkI4UzE3NUhIYU5CcUhkRFpEZVhOTDM2bVdoNm5oaGVGTHpKdWN0dXdrNDJDb2wz",
@@ -1823,6 +1932,23 @@
    "lang": "en",
    "also_on": [],
    "priority": 4
+  },
+  {
+   "id": "82cc654e7481d39c3dfe06e89f343da0552bbf96",
+   "title": "Best Mobile Games Like GTA 6—Open-World Mobile Games, Explained",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1EQzlNYnF1QXg4ZGl5dHJ4UTQwQl9XME9FZWxiQmJUN2NRMlRrX1hDZDB6N28wdnlNVk4zbDNxQVBKaUZHSDhLTTRqeW5EZFVKdHFnU3htME9JZXd2RThLRDFPUmZUMVpRLWRMcVpnb0thcXZt",
+   "source_id": "gnews_rp",
+   "source_name": "Insider Gaming",
+   "domain": "insider-gaming.com",
+   "published": "2026-12-18T08:00:00Z",
+   "fetched": "2026-12-26T18:16:43Z",
+   "excerpt": "",
+   "tag": "CREDIVEL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
   },
   {
    "id": "b9a061cf1f106fc03c738544c9986c6f74c100ba",
@@ -5976,6 +6102,23 @@
    "priority": null
   },
   {
+   "id": "043c66747e6022280598c56036b95441682ffcdb",
+   "title": "Digital Foundry busts myth of GTA 6 graphics downgrade after first patch",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUUEzbnJHS2plOXFyT1FQZ2VwdWd4aGxFUmpBWHR0U0c5Tm1BOHdYTGJ5QVZkQUVhckdqYkExODhZYmozOXRKd0RpWUwzVTdrbnRxSjdkYnJ2cG5abEhuZC1Na1hqSHlpMUY5UGNuTVQzRWdYbE12aWFpYkx4TjEtelJ3RTVZUTVpZ19Oa2J2RG5DTV9CZWp2Qm9DRGZydlYwZWg4OTdhajg2dFp0NWxCNW5jLTVSclJweEdKN2FR",
+   "source_id": "gnews_rp",
+   "source_name": "TweakTown",
+   "domain": "tweaktown.com",
+   "published": "2026-12-02T08:00:00Z",
+   "fetched": "2026-12-26T18:16:43Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
    "id": "ef75a912b648b88da89021360e09e40ed524a58c",
    "title": "GTA 6 Online may feature RVs and police raids on players.",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVkhSU2M2N25mc21Uck1oaWxoLTFob1RxUzNYbDRFUDhMbk5BcVZTVWdSRVh6VFNvOTdCYWxGNDg2VTZ3RWFoTnNmelZhX2F5TmRETGtsRWFSclE5Q1Y0bFJ1c0FGRlJIcnJrVV9NbnFsampGWkpFcDR4dU83Y09IcDhWQ3NvenlWMTdLbVptUmpteU5tUzNZY3ZmZnVjUVpoeUdVX2NCQVpJNWlyRl93",
@@ -8182,23 +8325,6 @@
    "priority": null
   },
   {
-   "id": "52fc56cc59936f2feb31d29c83b61f98b5cbf23f",
-   "title": "Is There a Casino in GTA 6? Gambling Explained",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PcUh0WlFYM1BNSDdDSjJ1dlZ4ckVKdmJTYVVmLVA4dnBrdjdhTG8xOS1HX1NLTVVnTC1JVmFlSEVteWpZcm1lNXNjY3JUb0UzblI5dEtHNnJ4VC1PbHVjN0hqZEZWZ29LbmsxQTJqbWZITW0wbTNzNXliZ21RX00",
-   "source_id": "gnews_online",
-   "source_name": "VICE",
-   "domain": "vice.com",
-   "published": "2026-11-23T21:58:58Z",
-   "fetched": "2026-11-24T04:04:53Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "5a98f05b0d74c6985f0d593d1f7ba8906bc193a1",
    "title": "How to Play Grand Theft Auto VI in the Cloud and with Remote Play",
    "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play",
@@ -8214,112 +8340,6 @@
    "lang": "en",
    "also_on": [],
    "priority": 4
-  },
-  {
-   "id": "19dab6403253b1bcb92fd4f37a1f29f1f4c7b217",
-   "title": "Analyst: GTA 6 made $4 billion opening weekend with 45 million copies sold",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNnJIOGNqcW9SUXh5ZE9vbU9XYU1tUU5IRUpnYzE4aGxmaDk3OXZ1d0NFcDlaV3VpaTNBd2hnT2tXQjJsNm5Edno0WWtpOWktUU05S09UdDdjdzNkOGJJNk1GMjR1SEpUM09fYWdXUjBVVWxGR0ZrclRGZGlCSDZnRVoxTFNDV0xSZGJ2dnA3MHl2WjZQTDVfVEQ2Q3haMDVESzVTZlJMbnB4cmJCTEowUnN5MVRQbzFKbzd4eW1IZzFjbTNPak5N",
-   "source_id": "gnews_online",
-   "source_name": "TweakTown",
-   "domain": "tweaktown.com",
-   "published": "2026-11-23T20:32:13Z",
-   "fetched": "2026-11-25T05:41:20Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "db76031949db4586768a8509fa89be32bfd49425",
-   "title": "Will GTA 6 easily win Game of the Year 2026?",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTVdHai1ZWDhfckUyOTRYZFNwQXhodGMybU4zZ3lKMzZhWkxJejJ6eVFzV09OMTNzcXpMQzFPdDdLWTBsX0tBMlcwRGhsZmQxVWtPNE5pbnBWNWE2OGZ3Q2pyN3BVYmt6VUNubzBOUzBmMmF5UWpEZ1RHcGNzNHhqTGVuRm16ZkU",
-   "source_id": "gnews_online",
-   "source_name": "Vietnam.vn",
-   "domain": "vietnam.vn",
-   "published": "2026-11-23T18:23:10Z",
-   "fetched": "2026-11-23T18:30:24Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "f3b278a9078e85164171a8cf825cd5066b2b5040",
-   "title": "Players Are Roasting GTA 6's Romance. Here's Why Jason and Lucia's Love Story Won Me Over",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONW1mZ2NpN1o3azF3RGtQeHpwNEwzVlhUSjVKT2VyTTdvRE4xVWtiZlRGcC1GYll2VlRqcXpZeEZxYXhJZTRYM0g2VEMwR00wckhnRUFxQTdmT0E5dEpURXhwN0FTd1BQSjJJQmhNNnhhUDEwazZMbjdKSzBlX0E2Wkw4cWZtM2RuVGhPQjZLU1I4TkZLRE4zUjRtX1JnZjZHeUNZejln",
-   "source_id": "gnews_online",
-   "source_name": "PCMag Australia",
-   "domain": "au.pcmag.com",
-   "published": "2026-11-23T18:21:31Z",
-   "fetched": "2026-11-25T16:10:24Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "5ccdf59eb449f732475b490045ce56fa184b2841",
-   "title": "Unofficial GTA 6 PC Port Lists Ryzen 5 5600X, 8GB RTX 30",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWtOLTU3YV9hSkxIMUozczU1V2pla2ZqTl9NOEo2U05na1ZHMjZfcTFkaE84Q09TSDIxV3V5WGZWZzJmMDhSckJuemh1QkFGcWlQbV9WbU42ZGhuWGlNd2ttX1lIWHl3VE93TDRRMUhZbmNUSW5EUEFWWDVMQkkwc19LNTQwTGlJMXdoOWJR",
-   "source_id": "gnews_online",
-   "source_name": "shattered.io",
-   "domain": "shattered.io",
-   "published": "2026-11-23T15:57:40Z",
-   "fetched": "2026-11-24T23:40:15Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "pc"
-   ],
-   "score": 20,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "04b5736ca45ed8955802d26e365d1b69c63137f9",
-   "title": "You Don't Need a PS5 Pro. GTA 6 Still Stuns on the Xbox Series S",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd2hPV0MxZUNGV2tfdl95eHlyUUpmZlN5dm5reGtjYVl3c0ZrWkNtb08zblZQbDEzWUlsQnpNUUNJM0p4QzZoUWlkbVEzREVGMl9rdTJPYnk4b0l5YWM0LVludnM4X1h4YW1NbzY2RTdBa1lfeXNZUnB1X0taeHRzVldUT25DaUstUm1Nd1N2cUdCN3Iw",
-   "source_id": "gnews_online",
-   "source_name": "PCMag Australia",
-   "domain": "au.pcmag.com",
-   "published": "2026-11-23T15:20:16Z",
-   "fetched": "2026-11-25T16:10:24Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "74125a7f79810ddb386f662e5cd02152cd6b4ae2",
-   "title": "GTA 6 Online Could Be Bigger Than Fortnite, Bank Of America Stock Analyst Says",
-   "url": "https://www.gamespot.com/articles/gta-6-online-could-be-bigger-than-fortnite-bank-of-america-stock-analyst-says",
-   "source_id": "bing_online",
-   "source_name": "GameSpot",
-   "domain": "gamespot.com",
-   "published": "2026-11-23T12:28:00Z",
-   "fetched": "2026-11-24T04:04:53Z",
-   "excerpt": "In fact, SeekingAlpha reported that Dessouky said he is so bullish that he believes GTA Online along “can become a multibillion-dollar franchise, potentially larger than Fortnite.” He said Fortnite ...",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 30,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
   },
   {
    "id": "1373f2d069b853689e7774e85f3a8e95f98ffd83",
