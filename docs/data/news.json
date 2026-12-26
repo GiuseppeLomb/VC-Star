@@ -1,7 +1,26 @@
 {
- "generated_at": "2026-12-26T00:14:38Z",
+ "generated_at": "2026-12-26T06:13:12Z",
  "count": 500,
  "items": [
+  {
+   "id": "8ad0d98d44458ad4b89dfc952793423680319a10",
+   "title": "Can SixM be connected to GTA 6? Rockstar trademark filing raises questions",
+   "url": "https://www.sportskeeda.com/gta/can-sixm-connected-gta-6-rockstar-trademark-filing-raises-questions",
+   "source_id": "bing_rp",
+   "source_name": "Sportskeeda",
+   "domain": "sportskeeda.com",
+   "published": "2026-12-25T21:11:00Z",
+   "fetched": "2026-12-26T06:13:12Z",
+   "excerpt": "We may now have an idea of what GTA 6 Online could look like thanks to a trademark filing by the parent company of GTA developer Rockstar, Take-Two Interactive.",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "98ef007ce486877b8ea14ad045a754867f5e6acb",
    "title": "SixM trademark filed as Rockstar prepares GTA 6 Online and PC port",
@@ -35,6 +54,27 @@
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "48a5cb988b5386eff759e09e6b1493f8b6d2bd6f",
+   "title": "GTA VI Publisher Take-Two Files SixM Trademark for Servers and Mods",
+   "url": "https://shiftdelete.net/en/take-two-sixm-trademark-gta-6-servers-mods",
+   "source_id": "bing_fivem",
+   "source_name": "ShiftDelete.Net",
+   "domain": "shiftdelete.net",
+   "published": "2026-12-25T10:04:00Z",
+   "fetched": "2026-12-26T06:13:12Z",
+   "excerpt": "Take-Two filed SixM trademark applications in the UK on December 21 and in the US on December 23. They cover multiplayer mods, dedicated server hosting ...",
+   "tag": "RUMOR",
+   "topics": [
+    "servidores",
+    "creator",
+    "online"
+   ],
+   "score": 100,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -8332,43 +8372,6 @@
    "also_on": [
     "tech.yahoo.com"
    ],
-   "priority": null
-  },
-  {
-   "id": "0dec83bb22ba159b12c1566c3d3e7b4822fe7f1c",
-   "title": "GTA 5 Steam player counts surge in anticipation of GTA 6 PC port release date",
-   "url": "https://www.notebookcheck.net/GTA-5-Steam-player-counts-surge-in-anticipation-of-GTA-6-PC-port-release-date.1456838.0.html",
-   "source_id": "bing_fivem",
-   "source_name": "Notebookcheck",
-   "domain": "notebookcheck.net",
-   "published": "2026-11-22T13:28:00Z",
-   "fetched": "2026-11-25T16:10:24Z",
-   "excerpt": "GTA 5 is enjoying a second life as Steam player counts reflect newfound support. The Enhanced and Legacy versions are more popular now than before the GTA 6 release date. Desktop and laptop gamers are ...",
-   "tag": "RUMOR",
-   "topics": [
-    "pc",
-    "data"
-   ],
-   "score": 30,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "bc28fbe62c6a5ecad165f970ccb16cc20398b5c1",
-   "title": "'Grand Theft Auto 6' somehow exceeds expectations",
-   "url": "https://www.msn.com/en-us/gaming/rockstar-games/grand-theft-auto-6-somehow-exceeds-expectations/ar-AA2hYGQb",
-   "source_id": "bing_rp",
-   "source_name": "Yardbarker on MSN",
-   "domain": "msn.com",
-   "published": "2026-11-22T09:45:09Z",
-   "fetched": "2026-11-24T14:46:55Z",
-   "excerpt": "It took 13 years for developer Rockstar Games to release Grand Theft Auto 6, and it’s not just a worthy follow-up to the landmark, yet still controversial, open-world action series, it’s also managed ...",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
    "priority": null
   },
   {

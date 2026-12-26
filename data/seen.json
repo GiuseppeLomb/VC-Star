@@ -6,24 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "8ac600ef705f3cc89715aaf272e0c5a49528a941": {
-   "t": "Someone counted all 5,588 buildings in GTA 6, and it turns out you can go inside 28% of them",
-   "first_seen": "2026-11-26T00:31:25Z",
-   "p": null,
-   "pending": false
-  },
-  "704409b781ce33fc05728879de95b3676fca249f": {
-   "t": "Now GTA 6 is finally out, how can Rockstar keep up the hype?",
-   "first_seen": "2026-11-26T00:31:25Z",
-   "p": null,
-   "pending": false
-  },
-  "24bcfc85488c632116fd38ad9590ce86ba0fcffd": {
-   "t": "Grand Theft Auto VI: An Extended Look",
-   "first_seen": "2026-11-26T00:31:25Z",
-   "p": 4,
-   "pending": false
-  },
   "9c84e072a1d7f1660331936eb115f057ef5df4f4": {
    "t": "Site lets gamers play GTA 6 for free, as alternative to PS5 or Xbox cloud gaming",
    "first_seen": "2026-11-26T08:52:46Z",
@@ -2709,6 +2691,18 @@
   "98ef007ce486877b8ea14ad045a754867f5e6acb": {
    "t": "SixM trademark filed as Rockstar prepares GTA 6 Online and PC port",
    "first_seen": "2026-12-26T00:14:38Z",
+   "p": null,
+   "pending": false
+  },
+  "8ad0d98d44458ad4b89dfc952793423680319a10": {
+   "t": "Can SixM be connected to GTA 6? Rockstar trademark filing raises questions",
+   "first_seen": "2026-12-26T06:13:12Z",
+   "p": null,
+   "pending": false
+  },
+  "48a5cb988b5386eff759e09e6b1493f8b6d2bd6f": {
+   "t": "GTA VI Publisher Take-Two Files SixM Trademark for Servers and Mods",
+   "first_seen": "2026-12-26T06:13:12Z",
    "p": null,
    "pending": false
   }
