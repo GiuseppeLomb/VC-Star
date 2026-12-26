@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-25T20:15:42Z",
+ "generated_at": "2026-12-26T00:14:38Z",
  "count": 500,
  "items": [
+  {
+   "id": "98ef007ce486877b8ea14ad045a754867f5e6acb",
+   "title": "SixM trademark filed as Rockstar prepares GTA 6 Online and PC port",
+   "url": "https://www.tweaktown.com/news/115462/sixm-trademark-filed-as-rockstar-prepares-gta-6-online-and-pc-port/index.html",
+   "source_id": "bing_fivem",
+   "source_name": "TweakTown",
+   "domain": "tweaktown.com",
+   "published": "2026-12-25T15:45:00Z",
+   "fetched": "2026-12-26T00:14:38Z",
+   "excerpt": "New trademarks for SixM point to custom multiplayer servers coming to GTA 6, but two things are missing: GTA 6 Online, and the game's anticipated PC version.",
+   "tag": "RUMOR",
+   "topics": [
+    "online",
+    "pc"
+   ],
+   "score": 80,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "77d5b5a51dae853a163008560e57be8eb9fef27e",
    "title": "GTA 6 Leak Reveals Hundreds of Vehicle Entries That May Point to Online or DLC Plans",
@@ -8344,23 +8364,6 @@
    "published": "2026-11-22T09:45:09Z",
    "fetched": "2026-11-24T14:46:55Z",
    "excerpt": "It took 13 years for developer Rockstar Games to release Grand Theft Auto 6, and it’s not just a worthy follow-up to the landmark, yet still controversial, open-world action series, it’s also managed ...",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "ab0953e70d253e8e188c9109b9b8f8c4fec0a502",
-   "title": "‘GTA 6’ Shows Brands What Happens When Creators Run With An Idea",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUFhtXzJFX05UdGE1aTIzc3hPSXg1ZGQ0TnZWZUUxak00dDdTVlhtd3JjRWd6aVhDVm0yeXUyV0dpcVh6blZKMjNCUEZmQll1YU1QRjhrNVNsenp5eEpZVno0eFgzSHJHUkFmalJWa19iUVNKSE9YZmpWM0loZGcyRkpnTm9LRHZQd0Fnem5SVmlHbHpzN2dBb2I4UzZodHpnOGdMUTNNVjRWVGthR3BIQ1pwLXRyYWM",
-   "source_id": "gnews_rp",
-   "source_name": "Forbes",
-   "domain": "forbes.com",
-   "published": "2026-11-22T08:00:00Z",
-   "fetched": "2026-12-16T03:56:18Z",
-   "excerpt": "",
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
