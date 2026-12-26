@@ -6,30 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "9c84e072a1d7f1660331936eb115f057ef5df4f4": {
-   "t": "Site lets gamers play GTA 6 for free, as alternative to PS5 or Xbox cloud gaming",
-   "first_seen": "2026-11-26T08:52:46Z",
-   "p": null,
-   "pending": false
-  },
-  "b5b5f220841b48dbab5c8f0e435a296f8f79cd5a": {
-   "t": "GTA 6 no PC: projetos não oficiais já conseguem arrancar o jogo",
-   "first_seen": "2026-11-26T08:52:46Z",
-   "p": null,
-   "pending": false
-  },
-  "2abde6d8d683adf66b5c65f08c3d045311250eed": {
-   "t": "Illegal GTA 6 PC port now has 3D models, rendering, shadows and physics, making incredibly fast progress",
-   "first_seen": "2026-11-26T08:52:46Z",
-   "p": null,
-   "pending": false
-  },
-  "ca1ee4bf6bcad0680888d17fba89ec3f2b04ddae": {
-   "t": "‘GTA 6 Online’ Release Date: Will ‘Grand Theft Auto VI’ Have Multiplayer at Launch?",
-   "first_seen": "2026-11-26T08:52:46Z",
-   "p": null,
-   "pending": false
-  },
   "1855cc09a66c9d6b160d81ae89c72f2707b5e9cb": {
    "t": "PS5 users report 'increased sudden shutdowns' while playing GTA 6, three major errors noted",
    "first_seen": "2026-11-26T18:52:24Z",
@@ -2703,6 +2679,72 @@
   "48a5cb988b5386eff759e09e6b1493f8b6d2bd6f": {
    "t": "GTA VI Publisher Take-Two Files SixM Trademark for Servers and Mods",
    "first_seen": "2026-12-26T06:13:12Z",
+   "p": null,
+   "pending": false
+  },
+  "6209a442a8a069081fc34d90c42de3f5f6f2d3b3": {
+   "t": "Take-Two Trademarks SixM For GTA 6, Expected To Be A Multiplayer Platform Like GTA 5's FiveM",
+   "first_seen": "2026-12-26T13:26:37Z",
+   "p": null,
+   "pending": false
+  },
+  "6b6ea383f28ef40a42a3ff8d873863adfccc2cbd": {
+   "t": "GTA 6 roleplay: Take-Two files for the SixM trademark",
+   "first_seen": "2026-12-26T13:26:37Z",
+   "p": null,
+   "pending": false
+  },
+  "1d74eb11c085b701e7ebe0311392677010c30911": {
+   "t": "Is the SixM beta official? No, the GTA 6 multiplayer mods using the name are fan projects",
+   "first_seen": "2026-12-26T13:26:37Z",
+   "p": null,
+   "pending": false
+  },
+  "e492422e4e6de077fa69a7a29fca54c136118229": {
+   "t": "What is SixM? Take-Two's new trademark fuels GTA 6 Online talk, but nothing is confirmed",
+   "first_seen": "2026-12-26T13:26:37Z",
+   "p": null,
+   "pending": false
+  },
+  "e0cbed2c6c630eb46b863298b49d9190add2929d": {
+   "t": "SixM Trademark Filed: What It Means for GTA 6 on PC",
+   "first_seen": "2026-12-26T13:26:37Z",
+   "p": null,
+   "pending": false
+  },
+  "a7a01e2f0c56af9d9bb6866aab452f72325d11db": {
+   "t": "GTA 6 ZexM online multiplayer server: Release time and what to expect",
+   "first_seen": "2026-12-26T13:26:37Z",
+   "p": null,
+   "pending": false
+  },
+  "5f334baec7be4992edd07af67959d964b2d33ae0": {
+   "t": "Take-Two Officially Confirms “SixM” Trademark Filing That Could Hint at GTA 6 Online",
+   "first_seen": "2026-12-26T13:26:37Z",
+   "p": null,
+   "pending": false
+  },
+  "a497c467a546f4155c8a3bd8ef185b433c7b81f4": {
+   "t": "GTA 6 Online Could Keep Players Waiting for Years",
+   "first_seen": "2026-12-26T13:26:37Z",
+   "p": null,
+   "pending": false
+  },
+  "bd426608a345f6b29c9fabc04545ef1468b124bc": {
+   "t": "New GTA 6 update fixes 3 more broken missions, graphical defects, and displayed languages",
+   "first_seen": "2026-12-26T13:26:37Z",
+   "p": null,
+   "pending": false
+  },
+  "31e809bd2556d58902ed0571f11c19cdcc4c62f7": {
+   "t": "GTA 6 can look like 120 FPS on PS5, but the downside makes it hard to recommend",
+   "first_seen": "2026-12-26T13:26:37Z",
+   "p": null,
+   "pending": false
+  },
+  "e2065fd42b2334ac1e184321e6e66ce528ca63d3": {
+   "t": "Clever GTA 6 gamer takes inspiration from the real-life Friday Night Bank Robber",
+   "first_seen": "2026-12-26T13:26:37Z",
    "p": null,
    "pending": false
   }
