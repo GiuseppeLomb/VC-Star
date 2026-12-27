@@ -6,12 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "48eeea9e02a432e0ebbc94c0149253d4d95509a8": {
-   "t": "GTA 6 Hacker Releases Full Xbox Build, And PC Modders Are Already Trying To Get It Running",
-   "first_seen": "2026-11-27T02:03:49Z",
-   "p": null,
-   "pending": false
-  },
   "991a28cdf4525af409754cdbbcd1517e8d6d8843": {
    "t": "Can you free-roam in GTA 6 after finishing the story?",
    "first_seen": "2026-11-27T10:47:25Z",
@@ -2788,6 +2782,12 @@
   "4137c5bb389d0ab79e518905e58eca4edadf434a": {
    "t": "SixM Trademark: 2 Filings, 3 Features, No GTA 6 Link",
    "first_seen": "2026-12-27T01:26:55Z",
+   "p": null,
+   "pending": false
+  },
+  "a7bf7ff4418a99aa8bb639b315306eaaddcefcec": {
+   "t": "Hidden GTA VI Setting Revealed, Rockstar To Fix A Major Complaint",
+   "first_seen": "2026-12-27T07:40:58Z",
    "p": null,
    "pending": false
   }

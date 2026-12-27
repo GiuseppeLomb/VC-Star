@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T01:26:55Z",
+ "generated_at": "2026-12-27T07:40:58Z",
  "count": 500,
  "items": [
   {
@@ -119,6 +119,23 @@
     "msn.com"
    ],
    "priority": 3
+  },
+  {
+   "id": "a7bf7ff4418a99aa8bb639b315306eaaddcefcec",
+   "title": "Hidden GTA VI Setting Revealed, Rockstar To Fix A Major Complaint",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR2t3eUR1WFozR1pCSlJGaE1ub1ZiQTJkN01RWGlxcy11NVBoaVNaMTU4V25VZDk5MFZsbF9CUlpTc3hURlUzTkp2VUNSbEJKVTNLZldqcjFkVmN6RFhTWjc4T2c4SjQxZDQwMTBvWTMtanJNUEoxU3JCMGp1d0xtdnJubUlJLWNsWEI1TlREWTZ3UV9SOHc",
+   "source_id": "gnews_rp",
+   "source_name": "RockstarINTEL",
+   "domain": "rockstarintel.com",
+   "published": "2026-12-26T12:42:04Z",
+   "fetched": "2026-12-27T07:40:58Z",
+   "excerpt": "",
+   "tag": "CREDIVEL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
   },
   {
    "id": "6209a442a8a069081fc34d90c42de3f5f6f2d3b3",
@@ -352,7 +369,8 @@
    "score": 30,
    "lang": "en",
    "also_on": [
-    "screenrant.com"
+    "screenrant.com",
+    "msn.com"
    ],
    "priority": null
   },
@@ -374,7 +392,8 @@
    "score": 70,
    "lang": "en",
    "also_on": [
-    "gamerant.com"
+    "gamerant.com",
+    "msn.com"
    ],
    "priority": null
   },
@@ -8297,23 +8316,6 @@
     "data"
    ],
    "score": 40,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "c6d85587d2854e347a6bc8d171b876114bde8556",
-   "title": "GTA 7 is already being teased by Rockstar Games in GTA 6 - I'm convinced",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaHBZbTFnZkFxMVdoYnVTcjFQVFE2dnpMTjBPeUxBSjAyajRTNmo1MHdRRmRNUE5XSjQ2aWY4aEhONEp3c0FpQmk1NDFCU2R4TkNlRmVUOVJYZUo4UnB0NjkyRVdISFdfMm1UeUgzMEJaS052RG9mV1hrOXNDeWhVaGI2eWdWUQ",
-   "source_id": "gnews_online",
-   "source_name": "GAMINGbible",
-   "domain": "gamingbible.com",
-   "published": "2026-11-24T03:00:01Z",
-   "fetched": "2026-11-24T04:04:53Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
    "lang": "en",
    "also_on": [],
    "priority": null
