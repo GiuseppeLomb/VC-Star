@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:28:11Z",
+ "generated_at": "2026-12-27T23:10:27Z",
  "count": 500,
  "items": [
   {
@@ -46,6 +46,23 @@
    "published": "2026-12-27T09:28:28Z",
    "fetched": "2026-12-27T19:28:11Z",
    "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "407d34114792676f25a5db95ffabb1795e2b0d8a",
+   "title": "GTA 6: Latest Leak Suggests Marketplace Feature Reserved for Online",
+   "url": "https://fandomwire.com/gta-6-leak-marketplace-feature-reserved-for-online",
+   "source_id": "bing_fivem",
+   "source_name": "FandomWire",
+   "domain": "fandomwire.com",
+   "published": "2026-12-27T07:24:00Z",
+   "fetched": "2026-12-27T23:10:27Z",
+   "excerpt": "Take-Two's SixM trademark application reveals plans for a potential GTA 6 marketplace covering creator-made game content and digital items.",
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
@@ -149,6 +166,23 @@
    "lang": "en",
    "also_on": [],
    "priority": null
+  },
+  {
+   "id": "322bfd4d1780c2cb74b816e1305e2b524e906919",
+   "title": "The Music of Grand Theft Auto VI: In-Game Radio Stations",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNclN5cGRTSEc0alp1OFhodmVnNjBGMlFKWFlvS3NzTUJWWGdSNVZBOUx1cVg5UzRLUHByVjlSTXBMVWpvMF9ZNEM5eDdQcEE0TVlIUExoSDBObkQ2MHRORVZSNWJKZnRHOGF1cVBtZWQzQkhJTGh3MDV0SEFLeGFudXhhc0ViQVZXX1pDZ2dZc2VHNUZ3eDI1emc1Z19Gel8ydTU3dm1jWTN6SV9kay1wbFBQR2l2SWZ1TUhWREhIZFNEdFE0Yy1OREQzSnlKZw",
+   "source_id": "rockstar_gnews",
+   "source_name": "Rockstar Games",
+   "domain": "rockstargames.com",
+   "published": "2026-12-26T17:39:08Z",
+   "fetched": "2026-12-27T23:10:27Z",
+   "excerpt": "",
+   "tag": "OFICIAL",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": 4
   },
   {
    "id": "a8e563374cbf4dc521af08c175500d1186a61b43",
@@ -8282,42 +8316,6 @@
    "also_on": [
     "einerd.com"
    ],
-   "priority": null
-  },
-  {
-   "id": "bfff7faa9c016117bb21ba673407aec8174eaab0",
-   "title": "Criador abandona port de GTA 6 para PC após avanço técnico",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaHJPcXVpTVhSSmxvVE9oY3owWmhYU1oyeS04VjJxejFlQTRKcGN6T0VxZUZhbWI1d0tnTWJoaC1UY2ZObGtkNDZvWFZEa09iWks4NmFSSnZMZlhLMWJxcFk0VUpiYWN5Y1JnRERlaWwtTlZDZFY3SzZ3SVhuSE15dHlCNlduNWdPVEhtRk5YelJJQVpjMnhueg",
-   "source_id": "gnews_pt",
-   "source_name": "Critical Hits",
-   "domain": "criticalhits.com.br",
-   "published": "2026-11-24T08:00:00Z",
-   "fetched": "2026-12-12T03:58:43Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "pc"
-   ],
-   "score": 20,
-   "lang": "pt",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "b2cb9aa29ce4f0d26c046ab76d953f1bb0861c23",
-   "title": "Keep It in the Game: Why Police Are Warning GTA VI Players, and What the Science Says",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jVlN5N3piWDdRMHktWWRHdnpGQV9RZjlLc09QZjNqZnAwOVVUNFRQQnFzUkNEQm5HQzhTRllJcFNqcElFTkw5TXlsU1dlWF9WY3pZcm5BN1dwdklHNkNtbmpzczNsVkFlU0VBVHVrQVl5Q1hyT1ZhSlE4d0tYU0U",
-   "source_id": "gnews_rp",
-   "source_name": "MNEEMO",
-   "domain": "mneemo.com",
-   "published": "2026-11-24T08:00:00Z",
-   "fetched": "2026-12-15T08:35:26Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
    "priority": null
   },
   {
