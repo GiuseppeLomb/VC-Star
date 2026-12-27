@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T22:04:44Z",
+ "generated_at": "2026-12-27T01:26:55Z",
  "count": 500,
  "items": [
   {
@@ -59,6 +59,27 @@
    "priority": null
   },
   {
+   "id": "b3ff5c7c1f33b49df6f0131341082b47799187a8",
+   "title": "Take-Two Applies for \"SixM\" Trademark Covering Multiplayer Mods and Servers",
+   "url": "https://www.techpowerup.com/356142/take-two-applies-for-sixm-trademark-covering-multiplayer-mods-and-servers",
+   "source_id": "bing_fivem",
+   "source_name": "TechPowerUp",
+   "domain": "techpowerup.com",
+   "published": "2026-12-26T15:24:00Z",
+   "fetched": "2026-12-27T01:26:55Z",
+   "excerpt": "As we have extensively covered before, the modding scene around GTA 6 has been pretty impressive to observe, even though GTA 6 has not even been officially confirmed for PC yet. Among those fan-made ...",
+   "tag": "RUMOR",
+   "topics": [
+    "creator",
+    "online",
+    "pc"
+   ],
+   "score": 90,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
    "id": "1d7431d41249543b31571b1c44cffe3401c1941a",
    "title": "Take-Two registra marca SixM ligada a possíveis servidores de GTA 6 Online",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOR3pNeGczOFNnWW1ZRjNuU0E0bml3UXlRVERMVmJKTWhIam9PN3MyZ2lPbnFnaFdqTXdHbDVlM20wbHBINTRNS1c2elV6OXp1XzI1RmtFOGlya3cxMS1vc3VhVF94Z0IyeTlrNmt6bjJZdFI4QUdVRGwtV1FzU25tVm9qT1F4M3c4QTJfNXUzMUlUbmRacjJWeU1pbnYwREJzUXBNUGJ2eTFONEdVU3c",
@@ -98,23 +119,6 @@
     "msn.com"
    ],
    "priority": 3
-  },
-  {
-   "id": "501a93f5629c577593008ab6c2f6bcfe4ee272b6",
-   "title": "'GTA 6' has snow, but there's a catch",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Ia3pkN2xtdkpWMmRwMkJNMEFQdWF5LUNya3RueVRPMkdUSnNvY2F4T2xBOTczS1hyTVcwc1JQZVA5X0lMQ05tOFBlZHg2UTgyU3FMdDIySkYtcXktNnhkS0VHVzlvVEtyUlhtbQ",
-   "source_id": "gnews_online",
-   "source_name": "Mashable",
-   "domain": "mashable.com",
-   "published": "2026-12-26T13:02:39Z",
-   "fetched": "2026-12-26T13:26:37Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
   },
   {
    "id": "6209a442a8a069081fc34d90c42de3f5f6f2d3b3",
@@ -519,6 +523,23 @@
    "domain": "shattered.io",
    "published": "2026-12-24T09:18:30Z",
    "fetched": "2026-12-25T00:45:03Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "4137c5bb389d0ab79e518905e58eca4edadf434a",
+   "title": "SixM Trademark: 2 Filings, 3 Features, No GTA 6 Link",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZGY5d2hwVWI3dkpQY1NOb2F1amN3d3RoMDlDbUVTWEpSaUZtaXhQU2ZwYWxtWVVKTjZsUU9FZFFLbzRXcldEelNaT1pnQVQwclFRTlV4U1R5WEFhZVBWSnRib1BnXzROMmY2WDBZREg3UkVBWjZyanhSTm8ySnlCNkZobGFUd2x0VDBVX2pJYk0wZnJoTDdNeGFDNA",
+   "source_id": "gnews_rp",
+   "source_name": "shattered.io",
+   "domain": "shattered.io",
+   "published": "2026-12-24T08:58:03Z",
+   "fetched": "2026-12-27T01:26:55Z",
    "excerpt": "",
    "tag": "RUMOR",
    "topics": [],
@@ -8289,23 +8310,6 @@
    "domain": "gamingbible.com",
    "published": "2026-11-24T03:00:01Z",
    "fetched": "2026-11-24T04:04:53Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "44d149e62b81cbbea942e9c44da6ef268123eefe",
-   "title": "9 Ways 'GTA 6' Actually Got Worse After 13 Years (Rockstar Needs To Fix #3 ASAP)",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1JRUdIU2w5UkxrZjdWVTZWQ3ZDTjVCYXkybEhsWmRDZ0pmU1BPSTl3aEpkYmJwTDJNejllZUZOZXUzYTdaS3NXaEg4SnVUVi1ZZmF4dHF6bw",
-   "source_id": "gnews_online",
-   "source_name": "MovieWeb",
-   "domain": "movieweb.com",
-   "published": "2026-11-24T01:00:00Z",
-   "fetched": "2026-11-25T16:10:24Z",
    "excerpt": "",
    "tag": "RUMOR",
    "topics": [],
