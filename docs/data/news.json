@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:51:23Z",
+ "generated_at": "2026-12-27T19:28:11Z",
  "count": 500,
  "items": [
   {
@@ -28,6 +28,23 @@
    "domain": "opencritic.com",
    "published": "2026-12-27T11:26:15Z",
    "fetched": "2026-12-27T14:51:23Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "2065e34f1604e18aa495752fc75d3c65a8d71604",
+   "title": "What did Michael Jai White say about video games? The GTA 6 actor called adult gaming 'wasted time'",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSE8zYkJxUEFpR2VxSGRwVW5TdnhjM3JoWHZmWDNnbGh6NDdJRlpCUk5ydmdtOFo2bTRLZXlxanU1alh1c3JrZG1fcFpVZ1FQQkx4UkdwLW5QVHhNbUNXakoyX2tVT1I4OXhkOGtYNGJvdjgzOU1rNkxrbXpaMUpRSDZlYVFhaGoxZmZvRVVSVjF2cUZiaWctaEU3RC1IWkFxaEV3WFVEVWZGMUJreDltQ3lxOUZNd2Q4aWc",
+   "source_id": "gnews_online",
+   "source_name": "Nacionale",
+   "domain": "nacionale.com",
+   "published": "2026-12-27T09:28:28Z",
+   "fetched": "2026-12-27T19:28:11Z",
    "excerpt": "",
    "tag": "RUMOR",
    "topics": [],
@@ -149,7 +166,9 @@
    ],
    "score": 30,
    "lang": "en",
-   "also_on": [],
+   "also_on": [
+    "gamerant.com"
+   ],
    "priority": null
   },
   {
@@ -8298,25 +8317,6 @@
    "topics": [],
    "score": 0,
    "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "51cbec9a457780b710da87f233ff0e6958e582b0",
-   "title": "GTA 6 no PC: port Project Leonida fecha por ação da Rockstar",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMFlhSG4yd3hOZEVKcUp5bmlGUWcyd1ZScDJVdXZnd090d2lMRC1CS1lJbW1LVF85dnQyY3RyR054S3ZhR0lOV2JkcmhkMjQ2UzBVbUdzTWZ5RWFlV2l1S1k1X1FEb3pWUXJiREVGakZHejBiZUVUTktHemI4UTRaZmdFcXlwYjFTRG1uVFlVWXk2dmRnaE5xZmdhRzVwdks1RUFmeWVIeTdDbUd3UFdqUWZB",
-   "source_id": "gnews_pt",
-   "source_name": "games.gg",
-   "domain": "games.gg",
-   "published": "2026-11-24T08:00:00Z",
-   "fetched": "2026-12-15T08:35:26Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "pc"
-   ],
-   "score": 20,
-   "lang": "pt",
    "also_on": [],
    "priority": null
   },
