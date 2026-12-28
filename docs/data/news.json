@@ -1,7 +1,67 @@
 {
- "generated_at": "2026-12-28T02:56:14Z",
+ "generated_at": "2026-12-28T11:00:05Z",
  "count": 500,
  "items": [
+  {
+   "id": "c0cd8b7d10312a20935024f15b0c5aebdad4e564",
+   "title": "Nexus Mods says GTA 6 PC release date is coming soon while promoting modathon",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQR1FVQTB6WmE3aVotWk5iNGVsNWF3RkpCMGFpLVZ4bTlCeVJ2Y3NYZFVYRmlPcFVKX3dDMGxDVE9xTnVzYURndjlNNF9VNEdOa2UtU1V0RjQxWkw3cUF1QUJIcldQT1Z3b01oVkhxaG5xY0EwY29hVk9IVThONVFlSXpQTHYtNFJLcDJpd1l0d1kyZmpydVJTcExsOXVCNVFFY1ZvdV9mQ2ZqUkhfdi04RVdLYVdGUV9EaGsxeXJxNA",
+   "source_id": "gnews_online",
+   "source_name": "Notebookcheck",
+   "domain": "notebookcheck.net",
+   "published": "2026-12-28T02:40:00Z",
+   "fetched": "2026-12-28T11:00:05Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "creator",
+    "pc",
+    "data"
+   ],
+   "score": 70,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "66b07095528025cbd72fc939342610c428ce025d",
+   "title": "GTA 6 Online release date: summer 2027 earliest, Rockstar silent",
+   "url": "https://el-balad.com/17080302",
+   "source_id": "bing_rp",
+   "source_name": "El-Balad",
+   "domain": "el-balad.com",
+   "published": "2026-12-28T00:09:00Z",
+   "fetched": "2026-12-28T11:00:05Z",
+   "excerpt": "GTA 6 Online release date: summer 2027 is the earliest reported window, Rockstar has confirmed no date, price or beta for GTA VI multiplayer.",
+   "tag": "RUMOR",
+   "topics": [
+    "online",
+    "data"
+   ],
+   "score": 70,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "f051e3c31b619f8473d3f628a57c6dc42706008a",
+   "title": "GTA 6 Online Could Get Its Own Marketplace for Player-Created Content",
+   "url": "https://www.techjuice.pk/gta-6-online-could-get-its-own-marketplace-for-player-created-content",
+   "source_id": "bing_rp",
+   "source_name": "TechJuice",
+   "domain": "techjuice.pk",
+   "published": "2026-12-27T16:00:00Z",
+   "fetched": "2026-12-28T11:00:05Z",
+   "excerpt": "The SixM trademark filing hints at a GTA 6 Online marketplace where players could sell custom cars, clothing, weapons, and even animations.",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "501a93f5629c577593008ab6c2f6bcfe4ee272b6",
    "title": "'GTA 6' has snow, but there's a catch",
@@ -560,7 +620,8 @@
    "lang": "en",
    "also_on": [
     "screenrant.com",
-    "msn.com"
+    "msn.com",
+    "imdb.com"
    ],
    "priority": null
   },
@@ -3914,27 +3975,6 @@
    "priority": null
   },
   {
-   "id": "011631f1bd131296bcbd678deba3f6cb40580d92",
-   "title": "GTA 6 Online Not Expected To Launch Until At Least Summer 2027",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tSDFHTTQ4TmhkMXZaLU0xdXh5Y1VZR0t2Q0syelJySWZENE9YVTR3Y0ltODd1ZXpnWTdoT3RjTE85dG9DQ0p2a1ZDZFhic25tMTVRRnhpa0xxR3F4ckwzTVYtR0xLUTg",
-   "source_id": "gnews_online",
-   "source_name": "Tech4Gamers",
-   "domain": "tech4gamers.com",
-   "published": "2026-12-10T08:06:03Z",
-   "fetched": "2026-12-10T21:03:58Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 30,
-   "lang": "en",
-   "also_on": [
-    "gameshub.com"
-   ],
-   "priority": null
-  },
-  {
    "id": "05a89c1dea52fde6a93338463acf5eaa251c24c6",
    "title": "GTA 6 Online Might Not Hit Until Summer 2027",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvYVRPS1JMczVkM0lORUctTFN4OWVnQkJIakxCMTJmbkxMcWozTmhqaXlTUmhwM0I5MFFMaWpJQk9Yb3dOSjNob1M5WXhjdy00dHpFRHc1Vk1PSXpSRVE",
@@ -4032,6 +4072,27 @@
    "score": 30,
    "lang": "en",
    "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "c1618eacd34305b26aed98e834bdb3c46fc5612d",
+   "title": "GTA 6 Online not expected until at least summer 2027, report says",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTXlzd3lwY0QwNUxIRkdNRFJ4TDFQWmxtcVp0X29JRC1SZDh1TjNNSjhfdVpOTWxXR3I2NUV0aFlCMG13Z21zdDhVeTZVZGtLNnVRMlpaVXlDMDBpLVpTUnZsYk1GRHlNNVNVODlfR2pTalVvTjAzWS1BNXFYTDBwX0p1STE",
+   "source_id": "gnews_online",
+   "source_name": "GamesHub",
+   "domain": "gameshub.com",
+   "published": "2026-12-10T08:00:00Z",
+   "fetched": "2026-12-28T11:00:05Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [
+    "tech4gamers.com"
+   ],
    "priority": null
   },
   {
@@ -8254,67 +8315,6 @@
    "score": 0,
    "lang": "pt",
    "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "859357566761d1738fdd4ae3e2e970c271f29adb",
-   "title": "GTA 6 começa a rodar no PC, mas Rockstar luta para evitar versão pirata",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPODZsRGpJVkVRSzZWVjJYR2dOc2UtYzRvblZqX09RdG9iVHhhMjBRQUM3NkgxX3RONUQzVHVxeVB4anlaTlg4dTZPTGRVbTZYMHN2STZUdVZVVWdLTDBpODRtMGs0eVZ2cnZUdzNZNFlBQW9LRllrS1ptUmNDRjctWmwtbzdnbzJkT2xKYzljVjNqY205RW9wbkNBeDRfNENiakRfU0hjMXlXUUM0OWJWT1plb9IBuAFBVV95cUxPdm9kTlRCTHFpNXh1YWdhMGd2QTVndy1fZnhlY0RCaVpNOUZFYldqVXRyQkVrU05yZUdWaVplUlFyVFVzeDhqZU1wSEZIcjF6S3FpWVVrS3NqVmJzMTl3ZzBRaElmUzY1Z2dOb2VoUG16RC1QSUc1TFBHcTlBSkFXMzFyWTh0ZVRoS2JrVmNXR084bUpQS050UlgxbGRVRnNIbndaakw5YWNwTXZ3Z0FoaVRIckhzY0lD",
-   "source_id": "gnews_pt",
-   "source_name": "Estadão",
-   "domain": "estadao.com.br",
-   "published": "2026-11-24T08:00:00Z",
-   "fetched": "2026-12-03T19:54:37Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "pc"
-   ],
-   "score": 20,
-   "lang": "pt",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "fcfd69f575fd54064be41a25a92e4ebd634341d6",
-   "title": "GTA 6 no PC | Rockstar derruba projeto pirata de port",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNczZrVG41cURSR1diOGNsOEdTcnJuT2UyOVl6S1ZUUF8wSGhUaW1PUW81LTN6ekFoZ2VhOXV4R2NScUlkQTl6OXpDUUNGbF9xdVFZTXZzaFlRYkRpOHpXUEZZT1ZzRGVkNFpXRWxHQVlnTnpZbW5XUm10MElpVWg1T3gzSFJwWkpE",
-   "source_id": "gnews_pt",
-   "source_name": "Omelete",
-   "domain": "omelete.com.br",
-   "published": "2026-11-24T08:00:00Z",
-   "fetched": "2026-12-03T19:54:37Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "pc"
-   ],
-   "score": 20,
-   "lang": "pt",
-   "also_on": [
-    "einerd.com"
-   ],
-   "priority": null
-  },
-  {
-   "id": "b3f513009349a55b0e6bdee8b0f36b34edd4054b",
-   "title": "Criador do port de GTA 6 para PC abandona o projeto Leonida",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN0JaU29Yc2RCM0UxVUUxOExUY0VhdW0wLTZrWmQtYmVFYmNfWEY3blVWa3A1TmVaUjJxTU1velVPWjNDOUN6SmktNUMwazY5ejczaC0xNXJFRENTVU5qU1BkTjBGbTlpNFJrVTJYVERGcDRhSXZDUmx5U1daNXBWRDRn",
-   "source_id": "gnews_pt",
-   "source_name": "GameVicio",
-   "domain": "gamevicio.com",
-   "published": "2026-11-24T08:00:00Z",
-   "fetched": "2026-12-03T19:54:37Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "pc"
-   ],
-   "score": 20,
-   "lang": "pt",
-   "also_on": [
-    "seriesemcena.com.br"
-   ],
    "priority": null
   },
   {
