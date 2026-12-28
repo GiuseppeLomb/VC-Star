@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T23:10:27Z",
+ "generated_at": "2026-12-28T02:56:14Z",
  "count": 500,
  "items": [
   {
@@ -90,6 +90,25 @@
    "also_on": [
     "ibtimes.co.uk"
    ],
+   "priority": null
+  },
+  {
+   "id": "8cf70775a42cc891b0c2f612656258b9ac387eb1",
+   "title": "GTA 6 PC Version Could Arrive as Early as Q1 2027, Breaking Rockstar's Pattern",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fSk1xM2J5YmxBdmZsR05nZHVwVGFnRTJxRHRXX3gzU3dFbUlBa0R0b2Q3ZzNNVTNLLURVQ0pObTJJMEtVMVpjRmZCeGtnZmZxbVI5MHpycVhwc0piN1VhbUlnbnZJTzRKTzlIZXkwb01UZkdFQ2c",
+   "source_id": "gnews_rp",
+   "source_name": "BigGo Finance",
+   "domain": "finance.biggo.com",
+   "published": "2026-12-26T22:55:27Z",
+   "fetched": "2026-12-28T02:56:14Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "pc"
+   ],
+   "score": 20,
+   "lang": "en",
+   "also_on": [],
    "priority": null
   },
   {
@@ -201,7 +220,8 @@
    "score": 30,
    "lang": "en",
    "also_on": [
-    "gamerant.com"
+    "gamerant.com",
+    "msn.com"
    ],
    "priority": null
   },
@@ -8294,27 +8314,6 @@
    "lang": "pt",
    "also_on": [
     "seriesemcena.com.br"
-   ],
-   "priority": null
-  },
-  {
-   "id": "b7b5fd0a9cc85ca929f809da3c96ed0607c69b7f",
-   "title": "Rockstar derruba servidor que tentava criar port de GTA 6 para PC",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOc1pSS3YzWDNZQXpBVzZsdHd1MWlOdHFQUXM1VkUtOUZHMEU1RlBpMzM5TmhsMkRCSmhnSjh0Mm9XVGFpMHQybG5IemMyZnE1RW5KRHZpVDlFQ1FGV3NJbUJxeDExa0Y4bG1DV1RRZWpqeHZzRlBTLUl6WmFTZUpLeno4cGJ2c0kzcy1XWFB4MlpMUFFYUTI0Wk9oUjVvUDFFbWc",
-   "source_id": "gnews_pt",
-   "source_name": "Critical Hits",
-   "domain": "criticalhits.com.br",
-   "published": "2026-11-24T08:00:00Z",
-   "fetched": "2026-12-03T19:54:37Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "pc"
-   ],
-   "score": 20,
-   "lang": "pt",
-   "also_on": [
-    "einerd.com"
    ],
    "priority": null
   },

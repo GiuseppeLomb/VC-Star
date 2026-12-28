@@ -6,30 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "ae4cfaae3050967713cabc87ca2a9bc92aa8384e": {
-   "t": "GTA 6 Players Get Online Multiplayer Working On PC Before the Non-Console Version Has Even Been Announced",
-   "first_seen": "2026-11-28T02:13:57Z",
-   "p": null,
-   "pending": false
-  },
-  "339bcdc57c84dfb51d7c63faecc6c087dc0a4603": {
-   "t": "Unofficial GTA 6 PC Mod Demo Shows Early Multiplayer Sync",
-   "first_seen": "2026-11-28T02:13:57Z",
-   "p": null,
-   "pending": false
-  },
-  "a50da57f345d1760e9622134b10217aff732b35a": {
-   "t": "GTA 6: Poor Metacritic scores? So what! Records are being broken on YouTube",
-   "first_seen": "2026-11-28T02:13:57Z",
-   "p": null,
-   "pending": false
-  },
-  "4831d01d242dce4955293f76a35b716cf774de3b": {
-   "t": "When is GTA 6 coming out on PC? All we know as fans await release",
-   "first_seen": "2026-11-28T02:13:57Z",
-   "p": null,
-   "pending": false
-  },
   "3d649435287f411926011e6c20e27a04d9ffb00f": {
    "t": "GTA 6 Florida Man: Satire, Influencers and Social Media",
    "first_seen": "2026-11-28T10:37:17Z",
@@ -2718,6 +2694,12 @@
    "p": 4,
    "pending": false,
    "notified": "2026-12-27T23:10:27Z"
+  },
+  "8cf70775a42cc891b0c2f612656258b9ac387eb1": {
+   "t": "GTA 6 PC Version Could Arrive as Early as Q1 2027, Breaking Rockstar's Pattern",
+   "first_seen": "2026-12-28T02:56:14Z",
+   "p": null,
+   "pending": false
   }
  },
  "initialized_at": "2026-11-03T19:40:10Z"
