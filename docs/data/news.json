@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T11:00:05Z",
+ "generated_at": "2026-12-28T21:26:57Z",
  "count": 500,
  "items": [
   {
@@ -1827,27 +1827,6 @@
    "priority": null
   },
   {
-   "id": "6c3579b9fd359030addf09f64c82c9103026ec75",
-   "title": "GTA 6 online leak teases multiplayer feature fans have wanted for years",
-   "url": "https://www.msn.com/en-ca/news/other/gta-6-online-leak-teases-multiplayer-feature-fans-have-wanted-for-years/ar-AA2k3p7o",
-   "source_id": "bing_online",
-   "source_name": "Screen Rant on MSN",
-   "domain": "msn.com",
-   "published": "2026-12-20T17:57:39Z",
-   "fetched": "2026-12-23T15:35:40Z",
-   "excerpt": "A new leak suggests that GTA 6 Online could finally give us one of the most-requested multiplayer features fans have been hoping for.",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 60,
-   "lang": "en",
-   "also_on": [
-    "screenrant.com"
-   ],
-   "priority": null
-  },
-  {
    "id": "46c1eb2dcf09bea91f4bcc9645fe34e230191bb4",
    "title": "Is It Snowing in GTA 6? Snow Weather Effect Explained",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnd1c4aUc2VXEwYldoYnI5NjBtTERaNWlzVnYxSUxYNGVvaUU1cFVhLWltSVFZbDZ0TWhvQTN2MXcxZVZ4eXRfWnVyR2EtdlFvWWFlUm9MWFpHSGtzY3B0YktfYVJxdw",
@@ -1980,29 +1959,6 @@
    "priority": null
   },
   {
-   "id": "4be0fcb489e006772d7bbfbbbad4e2e26d2c4a90",
-   "title": "GTA 6 Online leak includes PS5 Xbox crossplay, gambling, and subscription on release date",
-   "url": "https://www.notebookcheck.net/GTA-6-Online-leak-includes-PS5-Xbox-crossplay-gambling-and-subscription-on-release-date.1484592.0.html",
-   "source_id": "bing_online",
-   "source_name": "Notebookcheck",
-   "domain": "notebookcheck.net",
-   "published": "2026-12-20T10:22:00Z",
-   "fetched": "2026-12-20T20:10:14Z",
-   "excerpt": "The Xbox build hides clues about the inevitable GTA 6 Online mode. A dataminer found code teasing crossplay with PS5 players, set to launch on day one. Joining casino gambling, an additional in-game ...",
-   "tag": "RUMOR",
-   "topics": [
-    "online",
-    "data"
-   ],
-   "score": 40,
-   "lang": "en",
-   "also_on": [
-    "gadgetreview.com",
-    "tech.yahoo.com"
-   ],
-   "priority": null
-  },
-  {
    "id": "56189b203b3a6e8a59b4b7f1f1dfdf508251ec2f",
    "title": "Rockstar Games has delayed the launch of GTA 6 multiplayer to summer 2027.",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRnpzVE1JdjdoeGt1SWQzYUZ5NjVCZkw4dFFQaW1pSE9OTHR6UnVZOFN2cjVTMnR6UkVXbmw0aS1FbHRRUDRPSmp2c05vbEFkSk5xbGN0M0t0RW54a1F3SFVoc0tHTHNDY3JpTGdZQWpCM2tKWUFQUkpvWnpkQU5yRkplelktSTJjOUJvc3Vjb2hYV0RWODQ2clhROGZma3c2cUE",
@@ -2020,6 +1976,50 @@
    "score": 70,
    "lang": "en",
    "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "6a0ea6aa80288f75503e4b68442ea9edd4f2d81e",
+   "title": "GTA 6 Online leak includes PS5 Xbox crossplay, gambling, and subscription on release date",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV3JxckhVcHJUSW5nSGotOXdHWWpKTlhUVDNzeUh0cURnRGhBMFhtV2pIZm1qZl9PVjFPUnQ0U2VPaU51Ql9JMlhkaDAtMXJMOHdhUjdEUV9BeEhiZTFMT3BVLXhUZjdjRmlqakhlMDVRMUpqTDlnbWdCWTBCLU02OFc1S0RKQURyQWgwSnVSRV9TblBjTzNBM2Q0U0FpUk9lRTFScF9IX0UwZkpJd1lpX2VNQ09ZQTRIMG9vVHZiME5iSC1MZGpNa3pMSGk",
+   "source_id": "gnews_online",
+   "source_name": "Notebookcheck",
+   "domain": "notebookcheck.net",
+   "published": "2026-12-20T08:00:00Z",
+   "fetched": "2026-12-28T21:26:57Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online",
+    "data"
+   ],
+   "score": 40,
+   "lang": "en",
+   "also_on": [
+    "gadgetreview.com",
+    "tech.yahoo.com"
+   ],
+   "priority": null
+  },
+  {
+   "id": "1eb23dc382826466583ed1e9b325ce27bb8ca0af",
+   "title": "GTA 6 Online Leak Teases Multiplayer Feature Fans Have Wanted For Years",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxSjAwc29RNDdJV1RWZllLWWRJTzFuVXNpSXl2TVJ5LXNNcFRQQWpZUzdvam8xXzJia21EWEtsUXBsRkJ6NF9FcVp6Sjk1YkJXY1hHMU0zMVBJUnBieHloNUc2Z3pmRWlWMzlkNF93",
+   "source_id": "gnews_online",
+   "source_name": "ScreenRant",
+   "domain": "screenrant.com",
+   "published": "2026-12-20T08:00:00Z",
+   "fetched": "2026-12-28T21:26:57Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 60,
+   "lang": "en",
+   "also_on": [
+    "msn.com"
+   ],
    "priority": null
   },
   {
@@ -8318,6 +8318,23 @@
    "priority": null
   },
   {
+   "id": "b2cb9aa29ce4f0d26c046ab76d953f1bb0861c23",
+   "title": "Keep It in the Game: Why Police Are Warning GTA VI Players, and What the Science Says",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jVlN5N3piWDdRMHktWWRHdnpGQV9RZjlLc09QZjNqZnAwOVVUNFRQQnFzUkNEQm5HQzhTRllJcFNqcElFTkw5TXlsU1dlWF9WY3pZcm5BN1dwdklHNkNtbmpzczNsVkFlU0VBVHVrQVl5Q1hyT1ZhSlE4d0tYU0U",
+   "source_id": "gnews_rp",
+   "source_name": "MNEEMO",
+   "domain": "mneemo.com",
+   "published": "2026-11-24T08:00:00Z",
+   "fetched": "2026-12-28T21:26:57Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
    "id": "053599930b07822f33326c2d1b61a14ff9bdf298",
    "title": "Thank you for making Grand Theft Auto VI the biggest launch in PlayStation history",
    "url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history",
@@ -9211,25 +9228,6 @@
    "lang": "en",
    "also_on": [],
    "priority": 4
-  },
-  {
-   "id": "c433dddc14e18badefbb64c42ec7fdfe5a4d315d",
-   "title": "Community Spotlight: September 2026",
-   "url": "https://forum.cfx.re/t/community-spotlight-september-2026/5429244",
-   "source_id": "cfx_announcements",
-   "source_name": "Community Spotlight: September 2026",
-   "domain": "forum.cfx.re",
-   "published": "2026-09-29T13:55:10Z",
-   "fetched": "2026-11-03T19:40:10Z",
-   "excerpt": "Welcome to this month’s edition of the Cfx Community Spotlight. As autumn begins to change the world around us, we wanted to reflect some of this early-fall feeling in the Spotlight by focusing on maps and landscapes this month. We’re also excited to announce that a new wave of…",
-   "tag": "OFICIAL",
-   "topics": [
-    "rp"
-   ],
-   "score": 60,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
   }
  ]
 }
