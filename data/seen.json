@@ -2,22 +2,9 @@
  "version": 1,
  "push_ready": true,
  "cache": {
-  "discourse:https://forum.cfx.re:announcements": "https://forum.cfx.re/c/cfxre-announcements/66.rss",
-  "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
+  "discourse:https://forum.cfx.re:announcements": "https://forum.cfx.re/c/cfxre-announcements/66.rss"
  },
  "items": {
-  "6435fa8e789f3fdf7dc4fe484b50e45906ed8666": {
-   "t": "Grand Theft Auto 6 writer leaves social media following online harassment",
-   "first_seen": "2026-11-28T23:55:46Z",
-   "p": null,
-   "pending": false
-  },
-  "c91921a0b415e20f1d9e1c51ecf545711ecd95e8": {
-   "t": "‘GTA 6 Online’ Release Date: Will ‘Grand Theft Auto VI’ Have Multiplayer at Launch?",
-   "first_seen": "2026-11-28T23:55:46Z",
-   "p": null,
-   "pending": false
-  },
   "9f4c4b3778039d8fe7cf5451c71e693889b3624e": {
    "t": "GTA 6 PC Release Date And GTA 6 Online: What We Know So Far",
    "first_seen": "2026-11-29T06:24:11Z",
@@ -2704,6 +2691,24 @@
   "b2cb9aa29ce4f0d26c046ab76d953f1bb0861c23": {
    "t": "Keep It in the Game: Why Police Are Warning GTA VI Players, and What the Science Says",
    "first_seen": "2026-12-28T21:26:57Z",
+   "p": null,
+   "pending": false
+  },
+  "82cf4b8ffdb5aa7191eb17fd1f837048f1d9bda9": {
+   "t": "Shockwave 2.0 | founding team recruitment",
+   "first_seen": "2026-12-29T03:55:51Z",
+   "p": null,
+   "pending": false
+  },
+  "ebf539f65b51f81d013356fc34ef12c28369c38b": {
+   "t": "GTA 6 Online: Summer 2027 Report, 0 Rockstar Dates",
+   "first_seen": "2026-12-29T03:55:51Z",
+   "p": null,
+   "pending": false
+  },
+  "41879bd8a6a966fa87f70cea85a403f0dcbfaa7b": {
+   "t": "GitHub Disables Nearly 14,000 Repositories in GTA 6 Takedowns",
+   "first_seen": "2026-12-29T03:55:51Z",
    "p": null,
    "pending": false
   }
