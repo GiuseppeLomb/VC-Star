@@ -6,24 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "350ac0ee6234ac357b6765aeac181369cd310195": {
-   "t": "Jason Schreier says GTA 6 story and map expansions could arrive with online mode",
-   "first_seen": "2026-11-29T15:46:58Z",
-   "p": null,
-   "pending": false
-  },
-  "33e5674e19b5ed209924fd0b22abb8b45b64f969": {
-   "t": "When the heck is GTA 6 going to release on PC?",
-   "first_seen": "2026-11-29T15:46:58Z",
-   "p": null,
-   "pending": false
-  },
-  "d96e9bae052f5a665c9d116abb68d613fc6603a7": {
-   "t": "Grand Theft Auto 6 released after 13-year wait for gamers around the world",
-   "first_seen": "2026-11-29T15:46:58Z",
-   "p": null,
-   "pending": false
-  },
   "43d52d0509c819388efe8e27974e13075e20ea1f": {
    "t": "Rockstar plans 'sideways expansion' for GTA 6 to deliver 'more stuff faster'",
    "first_seen": "2026-11-29T22:17:39Z",
@@ -2728,6 +2710,48 @@
   "ef8271681d5ec27c5e210c4a71f47ef9e7ef8fe2": {
    "t": "GTA 6 Online Might Finally Bring PS5 and Xbox Players Together, Per Datamine",
    "first_seen": "2026-12-29T12:05:57Z",
+   "p": null,
+   "pending": false
+  },
+  "adbfeb5ab90b4521fce36718d6bf5626c443c306": {
+   "t": "GTA 6 Online: What Take-Two’s SixM Trademark Filing Reveals",
+   "first_seen": "2026-12-29T19:54:01Z",
+   "p": null,
+   "pending": false
+  },
+  "fc012695625857693d5a8ab1ce9fe624b13e3739": {
+   "t": "GTA 6 Crossplay on PS5 and Xbox: No Multiplayer Yet, Future Support Unconfirmed",
+   "first_seen": "2026-12-29T19:54:01Z",
+   "p": null,
+   "pending": false
+  },
+  "b2f355d40ec0e3529b6f88d1ef6855ca6764511e": {
+   "t": "GTA 6 Parents Guide: Age Rating, What’s in It and How to Block It",
+   "first_seen": "2026-12-29T19:54:01Z",
+   "p": null,
+   "pending": false
+  },
+  "2e834f53486f3d3bea6668e02e50d04828acba7b": {
+   "t": "Is GTA 6 Crossplay? PS5, Xbox and Playing With Friends",
+   "first_seen": "2026-12-29T19:54:01Z",
+   "p": null,
+   "pending": false
+  },
+  "2c46c575cf75eafe1a78e0fad8fa086f3b50169b": {
+   "t": "GTA 6 Online: Is It Out, When Is It Coming, What to Buy",
+   "first_seen": "2026-12-29T19:54:01Z",
+   "p": null,
+   "pending": false
+  },
+  "ab9c6f38159c8ad31c1805e35076cd5828e7c6f6": {
+   "t": "GTA 6 Patch Notes: Latest Update, Fixes and How to Get It",
+   "first_seen": "2026-12-29T19:54:01Z",
+   "p": null,
+   "pending": false
+  },
+  "b728b8717a66fb5bf8ba89e7abd0d0dcbdb7ce65": {
+   "t": "GTA 6 Twitch Viewers Fall Behind GTA 5",
+   "first_seen": "2026-12-29T19:54:01Z",
    "p": null,
    "pending": false
   }
