@@ -1,7 +1,24 @@
 {
- "generated_at": "2026-12-30T01:13:51Z",
+ "generated_at": "2026-12-30T08:01:32Z",
  "count": 500,
  "items": [
+  {
+   "id": "3bc0dcd1f9ce9371629a43e451058a87e10da33e",
+   "title": "GTA 6 tinha menos espectadores que GTA 5 na Twitch em recorte de dezembro",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQWt2cGNkS1c1ZFRIaUktd1dTUzhJclpDSC1Rb0ozQXdEWG5KQWtkRDBTOUV6dF9EWmNfT1l1eExRMWVNbnpqUi1FVmktd2o1cHVzZFRfZGc4anZiSzVOb2RMMmNzbGZlWVlXY1RtS2EwYUtsclRKTnV5bzh1NjkxX0dObjI2RXEwdl9FQVZocjZFUkpYUUZ3dUJnVXpod0x1aDdYOEwxZVVkdTFrSXBWc1Nn",
+   "source_id": "gnews_pt",
+   "source_name": "TecStudio",
+   "domain": "tecstudio.com.br",
+   "published": "2026-12-29T17:42:48Z",
+   "fetched": "2026-12-30T08:01:32Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "pt",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "adbfeb5ab90b4521fce36718d6bf5626c443c306",
    "title": "GTA 6 Online: What Take-Two’s SixM Trademark Filing Reveals",
@@ -70,6 +87,26 @@
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "870f827e3fc2c487ae15d6b2196303244dd59d3a",
+   "title": "GTA 6 PC Release Date: What’s Confirmed and What’s a Guess",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xMG1nZUUxV2J5Z3VtbXdZdVpzTHdZUzF4d1VNV3N4UTlUaDh6ZFBncW1uMklDQjd2X2xJT1h0SVByUGpiOEg4NU11RjJMOWhkRTA5SzhUX0JYTm9KMmUteTlDUGg",
+   "source_id": "gnews_online",
+   "source_name": "Digital Boom",
+   "domain": "adigitalboom.com",
+   "published": "2026-12-29T12:37:17Z",
+   "fetched": "2026-12-30T08:01:32Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "pc",
+    "data"
+   ],
+   "score": 30,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -173,6 +210,23 @@
    "published": "2026-12-29T09:03:42Z",
    "fetched": "2026-12-29T12:05:57Z",
    "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "385f2340ec69f401d70baadd9945041e424bf9d7",
+   "title": "GTA 6 has already fallen behind GTA 5 in a big way",
+   "url": "https://www.msn.com/en-us/gaming/rockstar-games/gta-6-has-already-fallen-behind-gta-5-in-a-big-way/ar-AA2kzG4I",
+   "source_id": "bing_rp",
+   "source_name": "Game Rant on MSN",
+   "domain": "msn.com",
+   "published": "2026-12-29T04:45:19Z",
+   "fetched": "2026-12-30T08:01:32Z",
+   "excerpt": "Despite breaking record after record, GTA 6 has already fallen behind GTA 5 in one major way.",
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
@@ -8245,64 +8299,6 @@
     "online"
    ],
    "score": 30,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "14fb72cdab97f62a8f9f93dca91e39c3655a977f",
-   "title": "GTA 6 Multiplayer Waits Until 2027, Twitch CEO Says [2026]",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54cnN2UFhTM1l2RW9fbkxZMUxMamxWQW9mTEdHcXg4VlN4Z19ZMS1Sdkt0bkJNdktBT2VIMGNkeGNxZlR6VGZfUXhHcElvOXZpb250UUlkTkp3OEtZbjRrQllLOUp5RnpLZ0p1dA",
-   "source_id": "gnews_online",
-   "source_name": "shattered.io",
-   "domain": "shattered.io",
-   "published": "2026-11-25T07:32:30Z",
-   "fetched": "2026-11-28T10:37:17Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 60,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "2abde6d8d683adf66b5c65f08c3d045311250eed",
-   "title": "Illegal GTA 6 PC port now has 3D models, rendering, shadows and physics, making incredibly fast progress",
-   "url": "https://www.tweaktown.com/news/114885/illegal-gta-6-pc-port-now-has-3d-models-rendering-shadows-and-physics-making-incredibly-fast-progress/index.html",
-   "source_id": "bing_fivem",
-   "source_name": "TweakTown",
-   "domain": "tweaktown.com",
-   "published": "2026-11-25T06:38:00Z",
-   "fetched": "2026-11-26T08:52:46Z",
-   "excerpt": "Modders are using Claude AI to reverse engineer an unofficial, illegal port of GTA 6 for PC, and the progress has been so rapid that it might be out soon.",
-   "tag": "RUMOR",
-   "topics": [
-    "pc"
-   ],
-   "score": 20,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "cea860f9449c35bd19ae1bbc8903591488c4ca81",
-   "title": "GTA 6 will be released on PC in March 2027, along with the launch of GTA 6 Online.",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQblROeWhYQmZhX0tZZEtRUFk0VEx1WlA1WXVpUU1YdDVrY3RjZndubTkzemp6TEpXMXRqNnJyRE9jOUdsbmhRNXhOOEVUVy1PNndjTmpnVzlFU0prSl85aVhzUEJNeDJuRmd6T1AyZnZNWjdUVkswQnB6MTFxZ1ptVkxUaUo4UWJMTUJiNUkwVEF2bXBVbUQwenZVbEJ5RGFzQ0E",
-   "source_id": "gnews_online",
-   "source_name": "GameGPU",
-   "domain": "en.gamegpu.com",
-   "published": "2026-11-25T03:40:53Z",
-   "fetched": "2026-11-25T05:41:20Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "online",
-    "pc"
-   ],
-   "score": 50,
    "lang": "en",
    "also_on": [],
    "priority": null

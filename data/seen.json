@@ -6,12 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "9bebd848a6e6857e911c001884c50413a3e30bfb": {
-   "t": "5 Best GTA 6 Characters, Ranked",
-   "first_seen": "2026-11-30T03:33:27Z",
-   "p": null,
-   "pending": false
-  },
   "1528f7f666993391868f3eca8bb74bf239b78f39": {
    "t": "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)",
    "first_seen": "2026-11-30T14:24:55Z",
@@ -2728,6 +2722,24 @@
   "b728b8717a66fb5bf8ba89e7abd0d0dcbdb7ce65": {
    "t": "GTA 6 Twitch Viewers Fall Behind GTA 5",
    "first_seen": "2026-12-29T19:54:01Z",
+   "p": null,
+   "pending": false
+  },
+  "3bc0dcd1f9ce9371629a43e451058a87e10da33e": {
+   "t": "GTA 6 tinha menos espectadores que GTA 5 na Twitch em recorte de dezembro",
+   "first_seen": "2026-12-30T08:01:32Z",
+   "p": null,
+   "pending": false
+  },
+  "870f827e3fc2c487ae15d6b2196303244dd59d3a": {
+   "t": "GTA 6 PC Release Date: What’s Confirmed and What’s a Guess",
+   "first_seen": "2026-12-30T08:01:32Z",
+   "p": null,
+   "pending": false
+  },
+  "385f2340ec69f401d70baadd9945041e424bf9d7": {
+   "t": "GTA 6 has already fallen behind GTA 5 in a big way",
+   "first_seen": "2026-12-30T08:01:32Z",
    "p": null,
    "pending": false
   }
