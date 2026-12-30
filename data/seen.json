@@ -6,37 +6,6 @@
   "youtube:RockstarGames": "https://www.youtube.com/feeds/videos.xml?channel_id=UC6VcWc1rAoWdBCM0JxrRQ3A"
  },
  "items": {
-  "1528f7f666993391868f3eca8bb74bf239b78f39": {
-   "t": "GTAVI Title Update 930.087.001 Notes (PS5 / XBOX Series X|S)",
-   "first_seen": "2026-11-30T14:24:55Z",
-   "p": 4,
-   "pending": false,
-   "notified": "2026-11-30T14:24:55Z"
-  },
-  "ee7f29b76947a57ff2d2f7cc5b52c0ef994f030b": {
-   "t": "GTA 6 has surpassed 53 million units sold in one week, already close to becoming an all-time Top 10 best-selling game",
-   "first_seen": "2026-11-30T14:24:55Z",
-   "p": null,
-   "pending": false
-  },
-  "bbb7dd29b622a62f4d90ca43d7ad0384fa2af994": {
-   "t": "Someone already made a multiplayer mod for an unofficial GTA 6 PC port, and it seems to run surprisingly smoothly",
-   "first_seen": "2026-11-30T14:24:55Z",
-   "p": null,
-   "pending": false
-  },
-  "4c36c0a8efab22e6b77e9c0ea1acedcf19388f15": {
-   "t": "Claiming GTA+ benefits in Grand Theft Auto VI",
-   "first_seen": "2026-11-30T14:24:55Z",
-   "p": 4,
-   "pending": false
-  },
-  "681722504a413fbe9c7e9b5bc87b7150f83253dc": {
-   "t": "GTA 6 Online might be closer than we thought",
-   "first_seen": "2026-11-30T14:24:55Z",
-   "p": null,
-   "pending": false
-  },
   "56867bed6ed7591c8ea3061d901a9dbc1d8cf3a3": {
    "t": "Schreier Says Rockstar Plans to Build Future Games on GTA 6 Foundation",
    "first_seen": "2026-12-01T04:52:56Z",
@@ -2740,6 +2709,24 @@
   "385f2340ec69f401d70baadd9945041e424bf9d7": {
    "t": "GTA 6 has already fallen behind GTA 5 in a big way",
    "first_seen": "2026-12-30T08:01:32Z",
+   "p": null,
+   "pending": false
+  },
+  "91c07cc21bb2b9a2ab6036791796deb65f1841c2": {
+   "t": "GTA 6 Players Are Making Maps and Studying Cut Content to Predict Potential Single-Player DLC",
+   "first_seen": "2026-12-30T16:00:16Z",
+   "p": null,
+   "pending": false
+  },
+  "77956e0af7cf58ba0aecd59135679b8e89a0dfa9": {
+   "t": "GTA 6 live: Rockstar Games makes major change to relationship system",
+   "first_seen": "2026-12-30T16:00:16Z",
+   "p": null,
+   "pending": false
+  },
+  "5d687f707b196e4bbdc248380bf6626a4c693ff4": {
+   "t": "GTA 6 just made me love Crimson Desert even more",
+   "first_seen": "2026-12-30T16:00:16Z",
    "p": null,
    "pending": false
   }
