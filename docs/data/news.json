@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:54:01Z",
+ "generated_at": "2026-12-30T01:13:51Z",
  "count": 500,
  "items": [
   {
@@ -3182,23 +3182,6 @@
    "priority": null
   },
   {
-   "id": "b728b8717a66fb5bf8ba89e7abd0d0dcbdb7ce65",
-   "title": "GTA 6 Twitch Viewers Fall Behind GTA 5",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zakxwSW50SXkydTI3M3N4ejNjdU9TSExuSGx5RTRyUVIwWWtZeDZLS3lQVUFNcmJSUERiMWgzVVVldDF2VFBCWGtGOFo2b1BUU0l0TmhmQ2RqZw",
-   "source_id": "gnews_rp",
-   "source_name": "GameByte",
-   "domain": "gamebyte.com",
-   "published": "2026-12-15T13:34:52Z",
-   "fetched": "2026-12-29T19:54:01Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "661123e93575206f08235fa099248506085de0d2",
    "title": "'GTA 6'-inspired tool lets you set your partner IRL quests",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPU0g1dEpRN05rNHAzM1ZUN05PdjVTTG8zV3RkTnVUVzNpZW5HX1E4WjIwU0IxNDc0T3NGRjRxdWs1V1JjWnV4WDA2aFo2cldiNnJCTk5nNVRGb252Rl81Vk1PUTZpbmYzX0RvcU5ZWDhkUnl4LVg4NVdTYl9KOTZvTlF3",
@@ -3328,6 +3311,23 @@
     "online"
    ],
    "score": 30,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "b728b8717a66fb5bf8ba89e7abd0d0dcbdb7ce65",
+   "title": "GTA 6 Twitch Viewers Fall Behind GTA 5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zakxwSW50SXkydTI3M3N4ejNjdU9TSExuSGx5RTRyUVIwWWtZeDZLS3lQVUFNcmJSUERiMWgzVVVldDF2VFBCWGtGOFo2b1BUU0l0TmhmQ2RqZw",
+   "source_id": "gnews_rp",
+   "source_name": "GameByte",
+   "domain": "gamebyte.com",
+   "published": "2026-12-15T08:00:00Z",
+   "fetched": "2026-12-30T01:13:51Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
    "lang": "en",
    "also_on": [],
    "priority": null
