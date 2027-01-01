@@ -1,7 +1,48 @@
 {
- "generated_at": "2027-01-01T03:34:13Z",
+ "generated_at": "2027-01-01T11:50:02Z",
  "count": 500,
  "items": [
+  {
+   "id": "a08993e09b1256bfebdf9bd82877191602d4470e",
+   "title": "GTA 6 Online may get an official FiveM equivalent called SixM with a trading platform",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOY2tUMGx5ZWVMdG11a0ZCVkJkVVplMFZwM0hTaFljY0hvemZ4LVAwSUNYaFluWkxVSWR6NTZEckZVZ09JaDE0dE40ZE1TWnJCbzJwXzJsMWx2Wm9XYVlfaWZhSVpnaV9SZUlNczFoSDJSSm9VcGNBelk3cVQ5Q1M5X0lWa0NKakZDMENrTXJaNTNRVWR0eUlkcEZsTkVYOTFneTJDRXFkY3QwdzN5Z3VNb3gtb2xsWnFsME13YlVubi1CR1JpQ2hBVw",
+   "source_id": "gnews_rp",
+   "source_name": "GameGPU",
+   "domain": "en.gamegpu.com",
+   "published": "2027-01-01T11:10:16Z",
+   "fetched": "2027-01-01T11:50:02Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "rp",
+    "online"
+   ],
+   "score": 70,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "47941fb4145ce58b0db7673d802d6e322062c5d2",
+   "title": "GTA 6 PC port leak suggests new release could be just weeks away as online mode gets fresh update",
+   "url": "https://www.msn.com/en-gb/gaming/gaming-platforms/gta-6-pc-port-leak-suggests-new-release-could-be-just-weeks-away-as-online-mode-gets-fresh-update/ar-AA2kJjXB",
+   "source_id": "bing_rp",
+   "source_name": "gamingbible.com on MSN",
+   "domain": "msn.com",
+   "published": "2027-01-01T02:00:03Z",
+   "fetched": "2027-01-01T11:50:02Z",
+   "excerpt": "GTA 6 is reportedly targeting a Q1 release for its PC port, as new trademarks hint at a GTA Online follow-up.",
+   "tag": "RUMOR",
+   "topics": [
+    "pc"
+   ],
+   "score": 20,
+   "lang": "en",
+   "also_on": [
+    "gamingbible.com"
+   ],
+   "priority": null
+  },
   {
    "id": "860526f0b634ab74b83a12248c61a13637a2297a",
    "title": "SixM: a marca da Take-Two que põe os fãs de GTA 6 a pensar em roleplay",
@@ -1389,26 +1430,6 @@
    "priority": null
   },
   {
-   "id": "4440121a48f0108a22a251fd198c7af74f0fa9bd",
-   "title": "GTA Online’s First Post-GTA 6 Christmas Update Has Officially Landed",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2OXViTGV4QUpsYl9yV0U2TENTOThiVHJvbkNJcTdRUTVWaWw5ZkRJQ1ZaSF9EUFJBUlAyR1Rfa2E0TTYzWjc4ZjJSUjFVeEhsZlNVeUt2anZFNkxzckxIUG1IMk5jMU1o",
-   "source_id": "gnews_rp",
-   "source_name": "ScreenRant",
-   "domain": "screenrant.com",
-   "published": "2026-12-23T17:59:53Z",
-   "fetched": "2026-12-23T20:53:12Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [
-    "opencritic.com",
-    "imdb.com"
-   ],
-   "priority": null
-  },
-  {
    "id": "c8bbd871e4a0fadb7baf38ae5239ba947f7376b6",
    "title": "GTA 6 İçin FiveM Benzeri SixM Modu Duyuruldu",
    "url": "https://www.merlininkazani.com/gta-6-icin-fivem-benzeri-sixm-modu-duyuruldu-haber-265307",
@@ -1465,6 +1486,26 @@
    "score": 30,
    "lang": "en",
    "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "4440121a48f0108a22a251fd198c7af74f0fa9bd",
+   "title": "GTA Online’s First Post-GTA 6 Christmas Update Has Officially Landed",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2OXViTGV4QUpsYl9yV0U2TENTOThiVHJvbkNJcTdRUTVWaWw5ZkRJQ1ZaSF9EUFJBUlAyR1Rfa2E0TTYzWjc4ZjJSUjFVeEhsZlNVeUt2anZFNkxzckxIUG1IMk5jMU1o",
+   "source_id": "gnews_rp",
+   "source_name": "ScreenRant",
+   "domain": "screenrant.com",
+   "published": "2026-12-23T08:00:00Z",
+   "fetched": "2027-01-01T11:50:02Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [
+    "opencritic.com",
+    "imdb.com"
+   ],
    "priority": null
   },
   {
@@ -3991,6 +4032,25 @@
    "lang": "en",
    "also_on": [],
    "priority": 4
+  },
+  {
+   "id": "88d52c95a95fc3117ed44ee26952ff80cd94087b",
+   "title": "GTA 6 online likely won't arrive until summer 2027, sources say",
+   "url": "https://www.msn.com/en-us/news/other/gta-6-online-likely-wont-arrive-until-summer-2027-sources-say/ar-AA2jny7D",
+   "source_id": "bing_online",
+   "source_name": "Clownfish TV on MSN",
+   "domain": "msn.com",
+   "published": "2026-12-11T17:37:29Z",
+   "fetched": "2027-01-01T11:50:02Z",
+   "excerpt": "GTA 6's multiplayer mode is still in development and probably won't launch before summer 2027, according to a new report.",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 60,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
   },
   {
    "id": "27774c64f0fc92ae8ace6fa1cce4e742c9d3f3ed",
@@ -8229,59 +8289,6 @@
    "score": 60,
    "lang": "en",
    "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "9c84e072a1d7f1660331936eb115f057ef5df4f4",
-   "title": "Site lets gamers play GTA 6 for free, as alternative to PS5 or Xbox cloud gaming",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMzk2STI0Ujd4dkVXYU8xX3VtdzlvUFljdmpRUkR5bmd4SjNxRkdpZ09oYXNjQ09STWhRZFRWX1AzVmNIMzBPb2F2RWhmQzdwQ1lFZWpJVGczNGFadkhJazE1NGluMkdwSGdfNXRfbjI5ODA0ZnhSaEt6SDFfTlM0WDJQMm5SV3dfSjc0OVk5VEhEcmdneVJZaGJibGtJeGpWUzI0YVV0c3l6T040dHFGa1U3eGRfSVNDeFRYVjZPNFhSZw",
-   "source_id": "gnews_online",
-   "source_name": "Notebookcheck",
-   "domain": "notebookcheck.net",
-   "published": "2026-11-26T02:26:00Z",
-   "fetched": "2026-11-26T08:52:46Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "8ac600ef705f3cc89715aaf272e0c5a49528a941",
-   "title": "Someone counted all 5,588 buildings in GTA 6, and it turns out you can go inside 28% of them",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTHJUMnpJdnRuamVXUXlHRkdHNXNGWGR6elRvNDdxcGlCUmVJNmo4T3Zvb0FNcEZDUkRzUlNBQ0ZwanN1RjVhcUdWTWpKcXM5ZndxZmxXWkFZZEZUTmlOcEFKRVQzM3pGc1pWVmpmb2hncFRXemtzMS1hWVVobVVYZVlhV09CYmV3SC1CNnJ3OW5KZ2wxWERrRjdKRmlpcGtIMEtaa294eWpzRVY0aHROWTNNSThkVjgxcmZ6c01ZWC1odDJJZU95WUtCUEIzVnF0SllMdkpDbElad25oRVpz",
-   "source_id": "gnews_online",
-   "source_name": "PC Gamer",
-   "domain": "pcgamer.com",
-   "published": "2026-11-25T16:24:15Z",
-   "fetched": "2026-11-26T00:31:25Z",
-   "excerpt": "",
-   "tag": "CREDIVEL",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "10f31c24ff590f9284c9cfe9cb19be4b9905000e",
-   "title": "GTA 6 Is Overrated, and the User Reviews Prove It",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMUZ4cHo1b1hXSHdvMVNZNmJKZ0Ytbjd3YTBfaU9LM1QtQ0VTSEJMRTJqREJCT3dFYlNSZFBqRTQwSU15SnFNYVlFNjJQYnVqSG05Z09lUGJwS0FTSFJSbGpQSWpXSFUzMHNXRHhmMXJMYjhOT3FxLXpxN3RfUmU0bGN4T3dtaVZjSFE",
-   "source_id": "gnews_online",
-   "source_name": "PCMag Australia",
-   "domain": "au.pcmag.com",
-   "published": "2026-11-25T14:02:42Z",
-   "fetched": "2026-11-25T16:10:24Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [
-    "pcmag.com"
-   ],
    "priority": null
   },
   {
