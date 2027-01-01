@@ -1,7 +1,81 @@
 {
- "generated_at": "2027-01-01T11:50:02Z",
+ "generated_at": "2027-01-01T19:08:22Z",
  "count": 500,
  "items": [
+  {
+   "id": "51f2f5b8bb40bab86de9db8c0e44f2bc97281365",
+   "title": "Fans hope for GTA 6 PC or Online news from Take-Two CEO at CES 2027 keynote",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTGpKcWtqQzlqV3dJR0ktaGhvUDk0NEFpMm5MMF9HLXQ2RU40bmJKWUJXUVM0eU5VcXo2YWlPWUNjaWZWYXJqVDlsYS1hZWVvZzdtekNhTXdSWkxvanBqRW1XcHpXVEROR01EckRkbG1ySFdMUUZrSHJVWFBsN3o1OHR0N09hbDQ5OWNVT2RKVVlKMElxY0xUWUhWWlJ5THNHR0Y1WTFTV2VYSmM4cFBVYUtSNmdlRXBZUE5CMw",
+   "source_id": "gnews_online",
+   "source_name": "Notebookcheck",
+   "domain": "notebookcheck.net",
+   "published": "2027-01-01T18:15:00Z",
+   "fetched": "2027-01-01T19:08:22Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "c1c92fabf1b4e3581f86d5da2138f33e3c441a43",
+   "title": "January 7 Could Be a Very Exciting Day for GTA 6 Players",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa3hPek9BcDdWYjVaTml4ZTZDV0RiVFhSSGE0VnhRUVoyOHV5bV9vajFpY0pYLV9McFB0RTV1ZFgyM0oyclNtcmlsWjJ4bHNRclp4Q1RoV2VRWFR3SlJuczZjTVUzS0w2M0RNU0VDTzhOSWRlS044UklzS0tsWndSRXFNTQ",
+   "source_id": "gnews_online",
+   "source_name": "GameRant",
+   "domain": "gamerant.com",
+   "published": "2027-01-01T15:20:08Z",
+   "fetched": "2027-01-01T19:08:22Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [
+    "opencritic.com"
+   ],
+   "priority": null
+  },
+  {
+   "id": "eb6354313679815c7fd5527da339459b50153def",
+   "title": "GTA 6 Online Files Hint at Cash Caps Tied to Owned Properties",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vczI4T3BZZk9ZanRFT0FueWV5SmxPQ2JSSWtZSTRIZ2dmOXNHQjlManRmcTJ0ZXhGRlpIQ3FBT1J4SDM5UThCNU9XdUlRal93NTJfS1prOVNMTjN6N1RSbjlQTVN1SWJWS0trVEVBbWhjNmRpeEtvdQ",
+   "source_id": "gnews_online",
+   "source_name": "NoobFeed",
+   "domain": "noobfeed.com",
+   "published": "2027-01-01T15:05:30Z",
+   "fetched": "2027-01-01T19:08:22Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online"
+   ],
+   "score": 30,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "158dba208b9ba0e46f4d123b690973a7c43c721c",
+   "title": "GTA 6 | Rockstar registra marca SixM, sugerindo roleplay para o Online do jogo",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wLTNINzRCeWdXT05FTDFiNXFwOUtnRmRsUGN5U3Q5QWtkREdPRFotRTMzeXc2LTF4RTFGRjdGaHNKQzAzTFRtem41MjdCRWROTXlCT2hKMGJMUnJCWGg3cjgtYUhoUGJ2TC14c2NfSXpaT2R5djh0dQ",
+   "source_id": "gnews_pt",
+   "source_name": "Omelete",
+   "domain": "omelete.com.br",
+   "published": "2027-01-01T14:42:49Z",
+   "fetched": "2027-01-01T19:08:22Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "rp"
+   ],
+   "score": 40,
+   "lang": "pt",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "a08993e09b1256bfebdf9bd82877191602d4470e",
    "title": "GTA 6 Online may get an official FiveM equivalent called SixM with a trading platform",
@@ -18,6 +92,26 @@
     "online"
    ],
    "score": 70,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "a7247a7887c563be10def543c5442d32b1990014",
+   "title": "GTA 6 PC port could be weeks away as Q1 2027 begins and Take-Two trademarks SixM for online multiplayer",
+   "url": "https://timesofindia.indiatimes.com/sports/esports/gta/gta-6-pc-port-could-be-weeks-away-as-q1-2027-begins-and-take-two-trademarks-sixm-for-online-multiplayer/articleshow/137223787.cms",
+   "source_id": "bing_rp",
+   "source_name": "The Times of India",
+   "domain": "timesofindia.indiatimes.com",
+   "published": "2027-01-01T04:05:00Z",
+   "fetched": "2027-01-01T19:08:22Z",
+   "excerpt": "Grand Theft Auto 6 could have another major release on the cards, with a reported PC launch window now entering its final stretch as Q1 2027 begins. An October report from GamesBeat claimed Rockstar ...",
+   "tag": "RUMOR",
+   "topics": [
+    "online",
+    "pc"
+   ],
+   "score": 50,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -8198,95 +8292,6 @@
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "0ff84b86ae7b4c5b69e9a1e0c15ffd6067da990d",
-   "title": "GTA 6 Fan Ports Climb to 20 FPS on PC, Still Rough Around the Edges",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEJzVy1lR29zMmNYb3pxT28xWHYzWG5LTm9ySHZuRGZfdXVPR0FrUmxFcVVoODZad2pSdGczc3lyOE55QjBfc3JLMW81Q0VlOEttOHMyT1ZJZHBUcTVmaFczc1FTWG5nQ05TeGRsSlhnVjZhN1dFbnZvclh1aXdmS3hpMFhIc2NIejRQVEE0MS12NmNfNFJKenV4Z0JpNUJPVFpj0gGoAUFVX3lxTFBDQVM2NkRFblJ1TGZqNkE5RTE1eHF3Z3J4cDJzYW51MnVJb0UzNUtsZXJQdTczTUJ5VjZ0WldaRFFaWExLRUgwYkZvUlJ6aUYzckR5ZGNZYWlPUF9ncl9jWkhOUGZseWxXVzRuVzE5aGxlNThWV3gtWjN5dVFueHhMVHFLU1FGb09BTE1PaHlMNXIxVW9tYkFiNlM2WlhqSkRIQTZJeWk5dQ",
-   "source_id": "gnews_online",
-   "source_name": "TechPowerUp",
-   "domain": "techpowerup.com",
-   "published": "2026-11-26T23:37:11Z",
-   "fetched": "2026-11-29T22:17:39Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "pc"
-   ],
-   "score": 20,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "991a28cdf4525af409754cdbbcd1517e8d6d8843",
-   "title": "Can you free-roam in GTA 6 after finishing the story?",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcno4V1lJaFJHdE1vMUhDQ2pqX2RNUmstX3ZfSXUyOU11Tm9wb1E0RFhRd3Q3RjVnTmxhcC1pcE54OFZEZ05VNEgycVYxU29ZN0Q3enlnc3pPQndsRWdmR2hpeEp3c1pOR0VLUHFrRUFvQmhNZUxHX0xmYlFCSlFOSkNVaGlMaUpk",
-   "source_id": "gnews_online",
-   "source_name": "Radio Times",
-   "domain": "radiotimes.com",
-   "published": "2026-11-26T15:17:04Z",
-   "fetched": "2026-11-30T03:33:27Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "1855cc09a66c9d6b160d81ae89c72f2707b5e9cb",
-   "title": "PS5 users report 'increased sudden shutdowns' while playing GTA 6, three major errors noted",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbXVORTljQU1fSFNUX0FTUkI0ME54bGljX1psWk9aY0h3bDNBRGsxQTZfMTN3bnl1MG9iQnZDZjV3MWNobWJtYW1fRHNFcVV1SDdrUVFUSGdLbDlkTXZNSlNobFpSczdyRmxDWGlfMjZWTVNQMG1JVnc2c2Vlb2lkWlNiZG1jYkhpMVdVcExpWkJrMVk",
-   "source_id": "gnews_online",
-   "source_name": "GAMINGbible",
-   "domain": "gamingbible.com",
-   "published": "2026-11-26T10:00:00Z",
-   "fetched": "2026-11-26T18:52:24Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "8cfcf43391c8ed8d34b4b9288d9ce28b6087cb09",
-   "title": "According to Rockstar’s head of development, realism is a GTA 6 mechanic because it’s fun",
-   "url": "https://en.softonic.com/articles/according-to-rockstars-head-of-development-realism-is-a-gta-6-mechanic-because-its-fun",
-   "source_id": "bing_rp",
-   "source_name": "Softonic",
-   "domain": "en.softonic.com",
-   "published": "2026-11-26T04:12:00Z",
-   "fetched": "2026-11-26T18:52:24Z",
-   "excerpt": "GTA 6 is proving controversial because it discourages being a criminal with no morals whatsoever. While it’s true that this isn’t the first game in th ...",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "dfa84f427a13ade0718a4043a24b267b8ec36f11",
-   "title": "GTA 6 Online: Will there be a GTA 6 multiplayer mode?",
-   "url": "https://www.radiotimes.com/technology/gaming/gta-6-online-mode",
-   "source_id": "bing_online",
-   "source_name": "Radio Times",
-   "domain": "radiotimes.com",
-   "published": "2026-11-26T02:49:00Z",
-   "fetched": "2026-11-26T18:52:24Z",
-   "excerpt": "There is currently no GTA Online in GTA 6. The launch version of GTA 6 is a single-player game. Taking place in the fictional state of Leonida, it follows two characters - Jason Duval and Lucia ...",
-   "tag": "RUMOR",
-   "topics": [
-    "online"
-   ],
-   "score": 60,
    "lang": "en",
    "also_on": [],
    "priority": null
