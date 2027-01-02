@@ -1,7 +1,24 @@
 {
- "generated_at": "2027-01-02T00:41:47Z",
+ "generated_at": "2027-01-02T07:15:38Z",
  "count": 500,
  "items": [
+  {
+   "id": "8ca4283b02cf9c1b6ea464a318db05adc0dd9c9c",
+   "title": "Take-Two CEO Joins CES 2027 Keynote Amid GTA 6 PC and Online Rumors",
+   "url": "https://www.macobserver.com/news/take-two-ceo-joins-ces-2027-keynote-amid-gta-6-pc-and-online-rumors",
+   "source_id": "bing_rp",
+   "source_name": "The Mac Observer",
+   "domain": "macobserver.com",
+   "published": "2027-01-01T21:49:00Z",
+   "fetched": "2027-01-02T07:15:38Z",
+   "excerpt": "Take-Two CEO Strauss Zelnick joins a CES 2027 keynote on January 7 with Geoff Keighley, sparking fresh hope for GTA 6 PC, Online, and AI industry updates.",
+   "tag": "RUMOR",
+   "topics": [],
+   "score": 0,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
   {
    "id": "51f2f5b8bb40bab86de9db8c0e44f2bc97281365",
    "title": "Fans hope for GTA 6 PC or Online news from Take-Two CEO at CES 2027 keynote",
@@ -37,6 +54,25 @@
    "lang": "en",
    "also_on": [],
    "priority": 4
+  },
+  {
+   "id": "9a77a8abe1c3fb2d77ee8e461f6c96619819083e",
+   "title": "GTA 6 PC Port Rumor points to Q1 2027, SixM filing",
+   "url": "https://www.el-balad.com/17082297",
+   "source_id": "bing_rp",
+   "source_name": "El-Balad",
+   "domain": "el-balad.com",
+   "published": "2027-01-01T16:34:00Z",
+   "fetched": "2027-01-02T07:15:38Z",
+   "excerpt": "GTA 6 PC port rumor now points to Q1 2027, while Tex2 spotted a late-December SixM filing that many read as a GTA Online follow-up.",
+   "tag": "RUMOR",
+   "topics": [
+    "pc"
+   ],
+   "score": 20,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
   },
   {
    "id": "c1c92fabf1b4e3581f86d5da2138f33e3c441a43",
@@ -5493,23 +5529,6 @@
    "priority": null
   },
   {
-   "id": "780a6087514e6ad352efc67ee51aee2e857fd630",
-   "title": "GTA 6 After Launch: How Rockstar Keeps the Hype",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZWNUaFJFSFZlNG82VnM1cHpvM2hDSkVlRU5XaXRyM2tKWElCM3hzbjVod2RBSnNDdDJHNUI4TE1WTXN5N0lEakpQaG44LTlxaDViOEd0X2xjbXFLMlZjTFpHNlVxdFY1RHF0M1pTTWRzLUgzemJZYXVGZVpRYWFTcGl0S3dwa0VzdW4wazI5a2Y",
-   "source_id": "gnews_online",
-   "source_name": "shattered.io",
-   "domain": "shattered.io",
-   "published": "2026-12-08T08:00:00Z",
-   "fetched": "2026-12-11T10:53:54Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "bdc83db2d84cd63a7f9c4f74bd41ee244a678841",
    "title": "The Grand Theft Auto 6 Online Wishlist",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeDR3NlBRRmNEb3U4QUlZTlI2SlhuVGFvekdyMWg0N2lkcHQ1QUU3czcyVlJvSm5WZ0lSM3VZSDdQV3A2RWc4eFdTNWt6aVZmUkxKWGxYWk1pMEVoR0w2T0FPOUJlTlpUd3Bra0pjSFBqX2R1Q1IzWGRYVm9RbGN5RVJVcmFhUHVPbFE",
@@ -5710,6 +5729,26 @@
    "priority": null
   },
   {
+   "id": "ff72526b068fb69632579f37677a5924e82a4508",
+   "title": "Everything We Know About GTA 6 Online: Expected Launch Date and Rumored Cost",
+   "url": "https://www.msn.com/en-us/news/other/everything-we-know-about-gta-6-online-expected-launch-date-and-rumored-cost/ar-AA2hAxNW",
+   "source_id": "bing_online",
+   "source_name": "PCMag on MSN",
+   "domain": "msn.com",
+   "published": "2026-12-07T10:33:30Z",
+   "fetched": "2027-01-02T07:15:38Z",
+   "excerpt": "For years, Grand Theft Auto Online has brought together millions for unforgettable multiplayer heists and hijinks. But you'll have to wait a bit longer to enjoy GTA 6 with friends.",
+   "tag": "RUMOR",
+   "topics": [
+    "online",
+    "data"
+   ],
+   "score": 70,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
    "id": "2d383d38deb114dc1ef424ea6c86046a8c100ed0",
    "title": "GTA 6 Online Price, Release Date, And Storyline Leaks Go Viral: Here's Everything You Need To Know",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb1ZYbEg5ekFrcWxLX0pOa0hzdTZXeXM5MjQ3YkZCb3BEeHlqdmhfdE1hUzd6U3I0dDJ6UUlVNXZfSkRkbkI5VDlTLTBSLVhFSEt0ZVVFT0ZsMkI1MkE0TW1hNnZZWjZUMDdKNl9wZ2o4c19MWmJXcEF5RjdVX25pa3FoUm95STByQkNEVS00NUV0ZU9wal9GLXpDUWJvei1qRUwtc1RvSExmRG1zWFNPZVEzSnRWM1RfWF94YW5R0gHLAUFVX3lxTE1OUXVLMVpGbEFUYW1jTnZXU3ZLTVkzMkxvcUlYdjZFQ000NzJ4ZlM3RWZ4NVZ0YVdJbFVlVEs5aC1ucWZhdmJUSTY1dmVvM1VYQzc3emNyNTdjTUVnM0pBYUxHR2JocTFzOVVJekx0NUttNFM3OF9mdTVKSGxReTY0VjJVRTV6Vm5MSjNGR05INi1ERHpETXdvYjQ5VXNMTWdoMWt6bmdXOFZhOWtFM3pFRUE3Zzk4Q0pKd0JOZDRWcEk4S3dJVkIyaTFj",
@@ -5727,28 +5766,6 @@
    "score": 40,
    "lang": "en",
    "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "6ed2ea33b91c159249a0fcf96d4c44dcafbedb51",
-   "title": "Everything We Know About GTA 6 Online: Expected Launch Date and Rumored Cost",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDV5T2JNN3d3bFpkZXFmV2xVeHpWV2VLMmVVVjR0emNPZTNoV2l4bi1jWndLazZ5Q3NKVmIzODZjY2U3VURmMXFGWFB4V2Y1OFhNWlNfUjEzTVN2c09jQlVnWEVYMWJaUWpxZm85aUdSLWtQcWw4bGdMc28xYmhfWjlUeXZwRmMzd3ZwaUhsOVJyZnRwVjB5N1VkNA",
-   "source_id": "gnews_online",
-   "source_name": "PCMag",
-   "domain": "pcmag.com",
-   "published": "2026-12-07T08:00:00Z",
-   "fetched": "2026-12-09T14:45:15Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [
-    "online",
-    "data"
-   ],
-   "score": 40,
-   "lang": "en",
-   "also_on": [
-    "msn.com"
-   ],
    "priority": null
   },
   {
@@ -8276,26 +8293,6 @@
    "tag": "RUMOR",
    "topics": [],
    "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
-   "id": "b1fd827809ddec34eb29147393217f910da641c3",
-   "title": "GTA 6 Online vor GTA 6 Online: PC-Port läuft schon im Multiplayer",
-   "url": "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/Online-Multiplayer-PC-Port-TeK-Voice-Chat-1561290",
-   "source_id": "bing_fivem",
-   "source_name": "PC Games Hardware",
-   "domain": "pcgameshardware.de",
-   "published": "2026-11-27T06:29:00Z",
-   "fetched": "2026-12-19T18:54:57Z",
-   "excerpt": "GTA 6 Online am PC? Ein Modder zeigt Multiplayer mit Voice-Chat im inoffiziellen PC-Port. Was bislang belegt ist und warum es keinen Download gibt.",
-   "tag": "RUMOR",
-   "topics": [
-    "online",
-    "pc"
-   ],
-   "score": 80,
    "lang": "en",
    "also_on": [],
    "priority": null
