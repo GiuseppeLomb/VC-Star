@@ -1,24 +1,7 @@
 {
- "generated_at": "2027-01-02T14:39:24Z",
+ "generated_at": "2027-01-02T19:40:52Z",
  "count": 500,
  "items": [
-  {
-   "id": "c569aea54e3685bc4ff7ff0947d7d4af0433baa5",
-   "title": "Take-Two CEO Strauss Zelnick to attend CES 2027 as GTA 6 PC and Online rumours continue",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNmNCMWtqeFMtUmd0R1EyUTlQNC1zenE3UEhVd1JPb0JaSkJnbjFBb1d3TEZ0TW5TdnRSd29LR21tdnFOLUJTY0VtSjA2aFBYemNucW5uOVBvVDQzQUdqLWpWeTRPenBoZWFzdEFFRUw1QU52cUZRWVhQNU5NX3d6dWRlNFB1TU5ILTVHRGZuQmdvSm5jeThPT1d6c0dtUFB0MF9RdENEbTBtekF2ZHI5eTdpWUFhOUNnVlZNZ05Uc3pHQdIBygFBVV95cUxNUFdFVDJKcUhzcmc0TnctQnQ0Y0h6a3VxMzhMYmRnS1BYZmNRR2M1ODI5aEF4QUlVYVFEYWFtNzFfSk1CQUlXc1pFb01iMWRUdkR3bFN5Zm9vUzMxVEVEM2M5amhBSkxsUzhoTjBDd0d6VHc3SmxQWEUyOU1uei1WelRKMXJGQ3RBeU5TTHJrUEFIeDNMRFE4T2dkZ0lUcDJpZVJGMlEzZWI4TzVicl9ONGxJeGtLQVQtNTJJczUtYThteENxSFJWaUR3",
-   "source_id": "gnews_online",
-   "source_name": "The Express Tribune",
-   "domain": "tribune.com.pk",
-   "published": "2027-01-02T11:14:32Z",
-   "fetched": "2027-01-02T14:39:24Z",
-   "excerpt": "",
-   "tag": "RUMOR",
-   "topics": [],
-   "score": 0,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
   {
    "id": "d7e740e7e7f48c09fcbec787d6c427a771eb9f89",
    "title": "GTA 6 pode trazer de volta um dos grandes atrativos do GTA 5: proprietários da Rockstar registraram uma marca que aponta nessa direção",
@@ -69,6 +52,25 @@
     "pc"
    ],
    "score": 50,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "cd8643e39dcbba517286822dad2e9086e0803eb6",
+   "title": "Take-Two CEO Strauss Zelnick to attend CES 2027 as GTA 6 PC and Online rumours continue",
+   "url": "https://tribune.com.pk/story/2648573/take-two-ceo-strauss-zelnick-to-attend-ces-2027-as-gta-6-pc-and-online-rumours-continue",
+   "source_id": "bing_rp",
+   "source_name": "The Express Tribune",
+   "domain": "tribune.com.pk",
+   "published": "2027-01-02T03:05:00Z",
+   "fetched": "2027-01-02T19:40:52Z",
+   "excerpt": "Take-Two Interactive CEO Strauss Zelnick is set to appear at CES 2027, prompting speculation among Grand Theft Auto 6 fans that the event could offer updates about a PC version or the game's future ...",
+   "tag": "RUMOR",
+   "topics": [
+    "pc"
+   ],
+   "score": 20,
    "lang": "en",
    "also_on": [],
    "priority": null
@@ -1379,26 +1381,6 @@
    "priority": null
   },
   {
-   "id": "98ef007ce486877b8ea14ad045a754867f5e6acb",
-   "title": "SixM trademark filed as Rockstar prepares GTA 6 Online and PC port",
-   "url": "https://www.tweaktown.com/news/115462/sixm-trademark-filed-as-rockstar-prepares-gta-6-online-and-pc-port/index.html",
-   "source_id": "bing_fivem",
-   "source_name": "TweakTown",
-   "domain": "tweaktown.com",
-   "published": "2026-12-25T15:45:00Z",
-   "fetched": "2026-12-26T00:14:38Z",
-   "excerpt": "New trademarks for SixM point to custom multiplayer servers coming to GTA 6, but two things are missing: GTA 6 Online, and the game's anticipated PC version.",
-   "tag": "RUMOR",
-   "topics": [
-    "online",
-    "pc"
-   ],
-   "score": 80,
-   "lang": "en",
-   "also_on": [],
-   "priority": null
-  },
-  {
    "id": "77d5b5a51dae853a163008560e57be8eb9fef27e",
    "title": "GTA 6 Leak Reveals Hundreds of Vehicle Entries That May Point to Online or DLC Plans",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wVDJxTVFJQ3F2dDFYbHdzekw3ZG9Fa1UyakZJUmE4eDU5aFVOSlBLRktsUWs5UDBIckhOeFZIS1QwTHc1cDlKSlNaWml4RFUwQ3JrTEhyMmZoUjNkRm5BS3I5VEpBRE41M0VZWHN4eEp0LUJVdGo4Z3h3Nmx0QkE",
@@ -1432,6 +1414,26 @@
     "online"
    ],
    "score": 100,
+   "lang": "en",
+   "also_on": [],
+   "priority": null
+  },
+  {
+   "id": "79183793fc45a3c112456b07311cc01902b15392",
+   "title": "SixM trademark filed as Rockstar prepares GTA 6 Online and PC port",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdm5oQW8zQWxkYk0xN2syOVA4TUYwV2tkRmhBRXl3WjhDME4xd3JUQjR3MDdHSGZTOFV4OVoySHFVclNjUmVqTFhQNG5yZFJ1RDZjMkplUXdNSXhsbDNUaDdfWGJmY0dwT3Qwc1YtVDV5eXNDLXp4XzRpbkRiZTZISE5HV1lvZFo0TEJ3ZDd1QjZTWi1CbkpjTkxEbmtBWjJsN3lVZk1IN1VaWnlpQnpEY21LeE9yZw",
+   "source_id": "gnews_rp",
+   "source_name": "TweakTown",
+   "domain": "tweaktown.com",
+   "published": "2026-12-25T08:00:00Z",
+   "fetched": "2027-01-02T19:40:52Z",
+   "excerpt": "",
+   "tag": "RUMOR",
+   "topics": [
+    "online",
+    "pc"
+   ],
+   "score": 50,
    "lang": "en",
    "also_on": [],
    "priority": null
