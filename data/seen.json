@@ -2572,6 +2572,19 @@
    "first_seen": "2027-01-01T19:08:22Z",
    "p": null,
    "pending": false
+  },
+  "e7163b3d559d3c69f984f839a257aa193bb8790b": {
+   "t": "Grand Theft Auto VI: Original Score by Justice Out Now",
+   "first_seen": "2027-01-02T00:41:47Z",
+   "p": 4,
+   "pending": false,
+   "notified": "2027-01-02T00:41:47Z"
+  },
+  "59b9ffa8718bf1865d85700c3f99f38ccca59ba2": {
+   "t": "Grand Theft Auto VI",
+   "first_seen": "2027-01-02T00:41:47Z",
+   "p": 4,
+   "pending": false
   }
  },
  "initialized_at": "2026-11-03T19:40:10Z"
